@@ -1,340 +1,308 @@
+# HabitatList (original plugin by eavenJungko) - ported 2026-09-23 to the PSDK 26.60 Pokedex
+# architecture (GamePlay::Dex now uses a Presenter + UI::Dex::DexListComposition + CreaturePage,
+# the single-creature page lives in GamePlay::DexInfo). The original replaced whole methods of
+# GamePlay::Dex with the old API (crash: "generate_selected_pokemon_array wrong number of
+# arguments"). This version only EXTENDS the engine's Dex through a prepended module and adds two
+# states on top of the engine's LIST(0) / INFO(1) / WORLDMAP(2):
+#   3 = habitat (zone) list, 4 = habitat detail (the creatures of the selected wild group).
+# Y on the creature list opens the habitat list (it used to toggle "seen only", as in the
+# original plugin), Y on the habitat list goes back.
 module GamePlay
   class Dex
+    # Maximum number of creature sprites shown for one wild group
     MAX_ENCOUNTERS = 12
-    def initialize(page_id = false)
-      super()
-      @pokemonlist = PFM::Pokemon.new(data_dex($pokedex.variant).creatures.first&.db_symbol || 1, 1)
-      @arrow_direction = 1
-      @state = page_id ? 1 : 0
-      @page_id = page_id.is_a?(PFM::Pokemon) ? page_id.id : page_id
-      @pkmn = page_id.is_a?(PFM::Pokemon) ? page_id.dup : nil
-      generate_selected_pokemon_array(page_id)
-      generate_group_list unless page_id #this is the new line
-      @unseen_visible = false
-      generate_pokemon_object
-      Mouse.wheel = 0
-    end
+    # Number of habitat buttons shown at once (same window as the creature list)
+    ZONE_BUTTON_COUNT = 6
+    # Interface state: habitat (zone / wild group) list
+    STATE_ZONE_LIST = 3
+    # Interface state: creatures of the selected habitat
+    STATE_ZONE_INFO = 4
 
-    # Create all the graphics
-    def create_graphics
-      create_viewport
-      create_base_ui
-      unless @page_id
-        create_list
-        create_grouplist_buttons #this is new
-        create_face_zone #this is new
-        create_face_zone_sprites #this is new
-        create_arrow
-        create_scroll_bar
-        create_progression
-        create_worldmap
+    # Habitat extension of the engine's Pokedex scene
+    module HabitatExtension
+      # Create the Pokedex scene and the list of habitats
+      def initialize(pokedex = $pokedex)
+        super
+        @zone_index = 0
+        generate_group_list
       end
-      create_face
-      create_frame
-      create_info
-      change_state(@state)
-    end
-    
-    
-    def action_Y #mode_switch is now completely uncalled
-      @pokemon_worldmap.on_next_worldmap if @state == 2
-      if @state == 0
-        change_state(3)
-      elsif @state == 3
-        change_state(0)
+
+      # Update the UI inputs
+      # @return [Boolean] false when an input was consumed
+      def update_navigation
+        return update_zone_list_navigation if @state == STATE_ZONE_LIST
+        return update_zone_info_navigation if @state == STATE_ZONE_INFO
+        return super
       end
-      $game_system.cry_play(@pokemon.id, form: @pokemon.form) if @state == 1 && $pokedex.creature_seen?(@pokemon.id, @pokemon.form)
-    end
-    def action_B
-      $game_system.se_play($data_system.decision_se)
-      return @running = false if @state == 0 || @state == 3 || @page_id
-      change_state(@state - 1) if @state > 0 
-    end
-    def action_A
-      return $game_system.se_play($data_system.buzzer_se) if @page_id
-      return $game_system.se_play($data_system.buzzer_se) unless @state != 2 && @state < 4 #this is new
-      $game_system.se_play($data_system.decision_se)
-      change_state(@state + 1)
-    end
-    def change_state(state)
-      @state = state
-      @base_ui.mode = state
-      @frame.set_bitmap((state == 1 || state == 4) ? 'frameinfos' : 'frame', :pokedex)
-      update_index unless @page_id || state == 2 #very different starting here
-      @pokeface.data = @pokemon if (@pokeface.visible = state < 2)
-      if @arrow
-        @arrow.visible = @seen_got.visible = (state == 0 || state == 3)
-        @pokemon_worldmap.set_pokemon(@pokemon) if (@pokemon_worldmap.visible = state == 2)
+
+      private
+
+      # @return [Boolean] whether the state is one of the habitat states
+      def zone_state?(state)
+        return state == STATE_ZONE_LIST || state == STATE_ZONE_INFO
       end
-      unless @page_id
-        MAX_ENCOUNTERS.times do |i| #we first remove all sprites
-          @spritelist[i].visible = false
+
+      # Button texts of the help bar: the engine's 3 states + habitat list + habitat detail
+      def button_texts
+        texts = super
+        texts[0] = [ext_text(9000, 6), nil, ext_text(9000, 170), ext_text(9000, 9)]
+        texts << [ext_text(9000, 6), nil, ext_text(9000, 171), ext_text(9000, 9)]
+        texts << [nil, nil, nil, ext_text(9000, 9)]
+        return texts
+      end
+
+      # Create the habitat UI right after the engine's own graphics (Graphics.sort_z and the first
+      # change_state run after this in Dex#create_graphics)
+      def create_worldmap
+        super
+        create_zone_ui
+      end
+
+      def create_zone_ui
+        @zone_buttons = Array.new(ZONE_BUTTON_COUNT) { |i| UI::DexButtonZone.new(@viewport, i) }
+        @zone_face = UI::DexWinZone.new(@viewport)
+        @zone_battlers = Array.new(MAX_ENCOUNTERS) { |i| UI::ZoneBattlers.new(@viewport, i) }
+        @zone_descr = UI::SpriteStack.new(@viewport, default_cache: :pokedex)
+        @zone_descr_text = @zone_descr.add_text(11, 151, 298, 16, nil.to_s, color: 10)
+        hide_zone_ui
+      end
+
+      def hide_zone_ui
+        return unless @zone_buttons
+
+        @zone_buttons.each { |button| button.visible = false }
+        @zone_face.visible = false
+        @zone_battlers.each { |battler| battler.visible = false }
+        @zone_descr.visible = false
+      end
+
+      def change_state(state)
+        return change_zone_state(state) if zone_state?(state)
+
+        hide_zone_ui
+        super
+      end
+
+      def change_zone_state(state)
+        @state = state
+        @base_ui.mode = state
+        @composition.change_state(state)
+        @composition.buttons.each { |button| button.visible = false }
+        frame = state == STATE_ZONE_INFO ? UI::Dex::DexListComposition::FRAME_INFO_BITMAP : UI::Dex::DexListComposition::FRAME_BITMAP
+        @composition.frame.set_bitmap(frame, :pokedex)
+        @creature_page.face_visible = false
+        @creature_page.details_visible = false
+        @pokemon_worldmap.visible = false
+        hide_zone_ui
+        if state == STATE_ZONE_LIST
+          show_zone_list
+        else
+          show_zone_info
         end
-        if (@zoneface.visible = state == 4) #before redrawing them
-          @zoneface.data = @allgroups[@index]
-          mons = index_to_mons(@index)
-          index_to_group(@index).encounters.size.times do |i|
-            puts "no sprite available bro, change MAX_ENCOUNTERS" if @spritelist[i].nil? #if this happens the game WILL crash on the following line. change the value of MAX_ENCOUNTERS or put less mons in your group to fix it.
-            @spritelist[i].data = mons[i]
-            if index_to_group(@index).encounters.size > 6
-              half = ((index_to_group(@index).encounters.size)/2.0).ceil
-              posx = (40 * (i % half))
-              posy = (i > (half - 1) ? 48 : 0)
-            else 
-              posx = 32 * i
-              posy = 24
-            end
-            @spritelist[i].set_position(posx, posy)
+      end
+
+      def show_zone_list
+        @composition.seen_got.visible = true
+        update_zone_list
+      end
+
+      def update_zone_list
+        size = @allgroups.size
+        scrollbar = @composition.scrollbar
+        scrollbar.visible = size > 1
+        if size > 1
+          scrollbar.max_index = size - 1
+          scrollbar.index = @zone_index
+        end
+        base_index = @composition.calc_base_index(size, @zone_index)
+        @zone_buttons.each_with_index do |button, slot|
+          position = base_index + slot
+          entry = position >= 0 ? @allgroups[position] : nil
+          button.visible = !entry.nil?
+          next unless entry
+
+          button.data = entry
+          button.selected = (position == @zone_index)
+          @composition.arrow.y = button.y + 11 if position == @zone_index
+        end
+        @composition.arrow.visible = !@allgroups.empty?
+        seen, caught = zone_counts(@allgroups[@zone_index]&.first)
+        @composition.update_seen_got(seen, caught)
+      end
+
+      # @param group [Studio::Group, nil]
+      # @return [Array<Integer>] number of creatures seen and caught in the group
+      def zone_counts(group)
+        return [0, 0] unless group
+
+        seen = group.encounters.count { |enc| $pokedex.creature_seen?(enc.specie, enc.form) }
+        caught = group.encounters.count { |enc| $pokedex.creature_caught?(enc.specie, enc.form) }
+        return [seen, caught]
+      end
+
+      def show_zone_info
+        entry = @allgroups[@zone_index]
+        return unless entry
+
+        group, zone = entry
+        @zone_face.visible = true
+        @zone_face.data = entry
+        show_zone_battlers(group)
+        @zone_descr.visible = true
+        @zone_descr_text.multiline_text = ext_text(100064, zone.id)
+      end
+
+      # @param group [Studio::Group]
+      def show_zone_battlers(group)
+        encounters = group.encounters.first(MAX_ENCOUNTERS)
+        half = (encounters.size / 2.0).ceil
+        encounters.each_with_index do |enc, i|
+          battler = @zone_battlers[i]
+          battler.data = PFM::Pokemon.generate_from_hash(id: enc.specie, level: 1, no_shiny: true, form: enc.form)
+          if encounters.size > 6
+            battler.set_position(40 * (i % half), i > (half - 1) ? 48 : 0)
+          else
+            battler.set_position(32 * i, 24)
           end
         end
-        if @seen_got.visible #this is regarding the number of mons seen and caught
-          group = state == 3 ? index_to_group(@index) : nil
-          @seen_got.update_progression(group)
+      end
+
+      def update_zone_list_navigation
+        return true if @allgroups.empty?
+
+        max_index = @allgroups.size - 1
+        return true unless index_changed(:@zone_index, :UP, :DOWN, max_index) || jump_zone_page(max_index)
+
+        update_zone_list
+        return false
+      end
+
+      def update_zone_info_navigation
+        return true if @allgroups.empty?
+        return true unless index_changed(:@zone_index, :UP, :DOWN, @allgroups.size - 1)
+
+        change_zone_state(STATE_ZONE_INFO)
+        return false
+      end
+
+      def jump_zone_page(max_index)
+        previous_index = @zone_index
+        @zone_index = (@zone_index - PAGE_JUMP).clamp(0, max_index) if Input.repeat?(:LEFT)
+        @zone_index = (@zone_index + PAGE_JUMP).clamp(0, max_index) if Input.repeat?(:RIGHT)
+        return @zone_index != previous_index
+      end
+
+      def update_mouse_wheel
+        return super unless @state == STATE_ZONE_LIST
+        return false if Mouse.wheel == 0 || @allgroups.empty?
+
+        @zone_index = (@zone_index - Mouse.wheel) % @allgroups.size
+        Mouse.wheel = 0
+        update_zone_list
+        return true
+      end
+
+      def action_a
+        case @state
+        when STATE_ZONE_LIST
+          return play_buzzer_se if @allgroups.empty?
+
+          play_decision_se
+          change_state(STATE_ZONE_INFO)
+        when STATE_ZONE_INFO
+          play_buzzer_se
+        else
+          super
         end
       end
-      @pokemon_info.visible = state == 1
-      if @pokemon_info.visible
-        @pokemon_info.data = @pokemon
-      end
-      @pokemon_descr.visible = (state == 1 || state == 4) #this shows the description of the zone. if you don't want it to, you can remove " || state == 4" and the parenthesis
-      if @pokemon_descr.visible
-        if $pokedex.creature_caught?(@pokemon.id, @pokemon.form)
-          @pokemon_descr.multiline_text = data_creature_form(@pokemon.db_symbol, @pokemon.form).form_description
+
+      def action_b
+        case @state
+        when STATE_ZONE_LIST
+          play_cancel_se
+          @running = false
+        when STATE_ZONE_INFO
+          play_cancel_se
+          change_state(STATE_ZONE_LIST)
         else
-          @pokemon_descr.multiline_text = ''
+          super
         end
-        @pokemon_descr.multiline_text = ext_text(100064, index_to_zone(@index).id) unless @pokemon_info.visible
       end
-    end
 
-    def index_to_mons(index)
-      mons = []
-      index_to_group(index).encounters.each_with_index do |enc, i|
-        mons << PFM::Pokemon.generate_from_hash(id: enc.specie, level: 1, no_shiny: true, form: enc.form) #this generates data for the sprites. for some reason Meowstic form is wrong.
-      end
-      return mons
-    end
-    # Update the UI inputs
-    def update_inputs
-      return action_A if Input.trigger?(:A)
-      return action_X if Input.trigger?(:X)
-      return action_Y if Input.trigger?(:Y)
-      return action_B if Input.trigger?(:B)
-      return false if @page_id
-      case @state
-      when 0
-        max_index = @selected_creatures.size - 1
-        list_input(max_index)
-      when 1
-        max_index = @selected_creatures.size - 1
-        update_index_descr if index_changed(:@index, :UP, :DOWN, max_index)
-      when 2
-        @pokemon_worldmap.update
-      when 3
-        max_index = @allgroups.size - 1
-        list_input(max_index)
-      when 4
-        max_index = @allgroups.size - 1
-        update_index_descr if index_changed(:@index, :UP, :DOWN, max_index)
-      end
-    end
+      def action_x
+        return if zone_state?(@state)
 
-    def list_input(max_index) #new method, but everything in it is old
-      if index_changed(:@index, :UP, :DOWN, max_index)
-        update_index
-      else
-        if index_changed!(:@index, :LEFT, :RIGHT, max_index)
-          9.times {index_changed!(:@index, :LEFT, :RIGHT, max_index) }
-          update_index
+        super
+      end
+
+      def action_y
+        case @state
+        when STATE_LIST
+          change_state(STATE_ZONE_LIST)
+        when STATE_ZONE_LIST
+          change_state(STATE_LIST)
+        when STATE_ZONE_INFO
+          nil
         else
-          if Mouse.wheel != 0
-            @index = (@index - Mouse.wheel) % (max_index + 1)
-            Mouse.wheel = 0
-            update_index
+          super
+        end
+      end
+
+      # Build the list of [group, zone] pairs of the visited zones
+      # @return [Array<Array(Studio::Group, Studio::Zone)>]
+      def generate_group_list
+        zones = each_data_zone.select { |zone| $env.visited_zone?(zone) }
+        unordered = []
+        each_data_group.each do |group|
+          condition = group.custom_conditions[0]
+          # skips the morning and evening groups to only keep day and night
+          next if condition && condition.type == :enabled_switch && (condition.value == 13 || condition.value == 14)
+
+          zones.each do |zone|
+            unordered << [group, zone] if zone.wild_groups.include?(group.db_symbol)
           end
         end
+        @allgroups = zones.flat_map { |zone| unordered.select { |entry| entry[1] == zone } }
+        @zone_index = current_zone_index
+      end
+
+      # @return [Integer] index in @allgroups of the zone the player is currently in (0 if none)
+      def current_zone_index
+        current = $env.get_current_zone_data&.db_symbol
+        return @allgroups.index { |entry| entry[1].db_symbol == current } || 0
       end
     end
 
-    def update_index #this is a bit sloppy.
-      @index = 0 if @index > @selected_creatures.size - 1 && @state == 0
-      if @state == 3
-        if @zoneindex #this makes the UI open on the zone you're actually on. only once, there are some improvements to be made.
-          @index = @zoneindex
-          @zoneindex = nil
-        else
-          @index = current_zone if @index > @allgroups.size - 1
-        end
-        @seen_got.update_progression(index_to_group(@index))
-      end
-      update_current_creature unless @state > 2
-      @pokeface.data = @pokemon unless @state > 2
-      @zoneface.data = @allgroups[@index] if @state == 4
-      update_list(@state == 0 || @state == 3)
-    end
-
-    def update_index_descr
-      if @state == 4
-        @zoneface.data = @allgroups[@index]
-      else
-        update_current_creature
-        @pokeface.data = @pokemon
-      end
-      change_state(@state)
-    end
-
-    def index_to_group(index) #this is simply convenience
-      return @allgroups[index][0]
-    end
-
-    def index_to_zone(index) #this is simply convenience
-      return @allgroups[index][1]
-    end
-    # Update the button list
-    # @param visible [Boolean]
-    def update_list(visible)
-      @scrollbar.visible = @scrollbut.visible = visible
-      @scrollbut.y = 41 + 150 * @index / (@selected_creatures.size - 1) if @selected_creatures.size > 1 unless @state == 3
-      @scrollbut.y = 41 + 150 * @index / (@allgroups.size - 1) if @allgroups.size > 1 if @state == 3
-      base_index = calc_base_index
-      if @state == 0
-        @list.each_with_index do |el, i| #this is the vanilla behavior
-          next unless (el.visible = visible)
-          pos = base_index + i
-          creature = @selected_creatures[pos]
-          next((el.visible = false)) unless creature && pos >= 0
-          @arrow.y = el.y + 11 if (el.selected = (pos == @index))
-          @pokemonlist.id = creature.db_symbol
-          @pokemonlist.form = $pokedex.national? ? first_or_prefered_form($pokedex.form_seen(creature.db_symbol), creature.form) : creature.form
-          el.data = @pokemonlist
-        end
-      else
-        @list.each_with_index do |el, i| #simply making sure the dex list is hidden when the zone list is shown
-          next unless (el.visible = false)
-        end
-      end
-      if @state == 3
-        @listgroup.each_with_index do |el, i|
-          next unless (el.visible = visible)
-          pos = base_index + i
-          arr = @allgroups[pos] #this is the important part
-          next((el.visible = false)) unless arr && pos >= 0
-          @arrow.y = el.y + 11 if (el.selected = (pos == @index))
-          el.data = arr
-        end
-      else
-        @listgroup.each_with_index do |el, i| #simply making sure the zone list is hidden when the dex list is shown
-          next unless (el.visible = false)
-        end
-      end
-    end
-    # Calculate the base index of the list
-    # @return [Integer]
-    def calc_base_index
-      return -1 if @selected_creatures.size < 5 unless @state == 3
-      return -1 if @allgroups.size < 5 if @state == 3
-      if @index >= 2
-        return @index - 2
-      else
-        if @index < 2
-          return -1
-        end
-      end
-    end
-    
-    # Get the button text for the generic UI
-    # @return [Array<Array<String>>]
-    def button_texts
-      return [[nil, nil, nil, ext_text(9000, 9)]] * 3 if @page_id
-      #text 170 is ": habitat" and text 171 is ": regional"
-      return [[ext_text(9000, 6), nil, ext_text(9000, 170), ext_text(9000, 9)], [ext_text(9000, 10), $pokedex.national? ? ext_text(9000, 11) : nil, ext_text(9000, 12), ext_text(9000, 13)], [ext_text(9000, 6), nil, ext_text(9000, 8), ext_text(9000, 9)], [ext_text(9000, 6), nil, ext_text(9000, 171), ext_text(9000, 9)], [nil, nil, nil, ext_text(9000, 9)]]
-    end
-
-    # @return [Array<Studio::Zone>]
-    def zone_list
-      return each_data_zone.select {|zone| $env.visited_zone?(zone)}
-    end
-
-    # @return [Array<Array<Studio::Group>, <Studio::Zone>>]
-    def generate_group_list
-      unordered = []
-      each_data_group.each do |group|
-        if c = group.custom_conditions[0]
-          next if c.type == :enabled_switch && (c.value == 13 || c.value == 14) #this skips over the morning and the evening groups to only keep day and night. remove this line if you don't want to.
-        end
-        zone_list.each do |zone|
-          unordered << [group, zone] if zone.wild_groups.include?(group.db_symbol) #this is probably the single most important line
-        end
-      end
-      ordered = []
-      zone_list.each do |zone|
-        unordered.each do |arr|
-          ordered << arr if arr[1] == zone
-        end
-      end
-      @allgroups = ordered
-      @zoneindex = current_zone
-    end
-
-    def current_zone
-      zoneindex = 0
-      @allgroups.each_with_index do |arr, i|
-        zoneindex = i
-        break if arr[1].db_symbol == $env.get_current_zone_data&.db_symbol
-        zoneindex = 0
-      end
-      return zoneindex
-    end
-
-    
-    # Create the Group list
-    def create_grouplist_buttons
-      @listgroup = Array.new(6) { |i| DexButtonZone.new(@viewport, i) }
-    end
-    # Create the face sprite ui
-    def create_face_zone
-      @zoneface = DexWinZone.new(@viewport)
-    end
-    # Create the (empty) sprites
-    def create_face_zone_sprites
-      @spritelist = Array.new(MAX_ENCOUNTERS) { |i| ZoneBattlers.new(@viewport, i) }
-    end
+    prepend HabitatExtension
   end
 end
 
 module UI
-  class DexSeenGot
-    def create_sprites
-      add_background('WinNum')
-      @seen_text = add_text(2, 0, 79, 26, ext_text(9000, 20), color: 10)
-      @seen_text.bold = true
-      @seen_nb = number_seen_text
-      @got_text = add_text(2, 28, 79, 26, ext_text(9000, 21), color: 10)
-      @got_text.bold = true
-      @got_nb = number_got_text
+  # Safe bitmap helpers shared by the habitat panels (missing pokedex images must never crash the scene)
+  module HabitatBitmap
+    private
+
+    # Show an image of graphics/pokedex in a sprite, hiding the sprite if the image does not exist
+    # @param sprite [Sprite]
+    # @param name [String, nil]
+    def show_pokedex_image(sprite, name)
+      name = name.to_s
+      exist = !name.empty? && RPG::Cache.pokedex_exist?(name)
+      sprite.set_bitmap(name, :pokedex) if exist
+      sprite.visible = exist
     end
-    def number_seen_text
-      text = add_text(@seen_text.real_width + 4, 0, 79, 26, :creature_seen, 0, type: SymText, color: 10)
-      return text
-    end
-    def number_got_text
-      text = add_text(@got_text.real_width + 4, 28, 79, 26, :creature_caught, 0, type: SymText, color: 10)
-      return text
-    end
-    # Define the Pokemon shown by the UI
-    # @param state [Integer]
-    def update_progression(group = nil) #brand new method, updates the text to tell how many mons you've seen or caught in a specific zone
-      if group
-        @seen_nb.text = (group.encounters.select {|mon| $pokedex.creature_seen?(mon.specie, mon.form) }).size.to_s
-        @got_nb.text = (group.encounters.select {|mon| $pokedex.creature_caught?(mon.specie, mon.form) }).size.to_s
-      else
-        @seen_nb.text = data.creature_seen.to_s
-        @got_nb.text = data.creature_caught.to_s
-      end
+
+    # @param group [Studio::Group]
+    # @return [Boolean]
+    def all_caught?(group)
+      return group.encounters.all? { |mon| $pokedex.creature_caught?(mon.specie, mon.form) }
     end
   end
+
+  # Button of the habitat list
   class DexButtonZone < SpriteStack
-    # Create a new dex button
+    include HabitatBitmap
+
     # @param viewport [Viewport]
     # @param index [Integer] index of the sprite in the viewport
     def initialize(viewport, index)
@@ -342,114 +310,121 @@ module UI
       create_sprites
       fix_position(index)
     end
-    # Change the data
-    # @param pokemon [PFM::Pokemon] the Pokemon shown by the button
+
+    # @param arr [Array(Studio::Group, Studio::Zone)]
     def data=(arr)
       super(arr)
       @group = arr[0]
       @zone = arr[1]
       update_text
     end
+
     # Tell the button if it's selected or not : change the obfuscator visibility & x position
     # @param value [Boolean] the selected state
     def selected=(value)
       @obfuscator.visible = !value
       set_position(value ? 147 : 163, y)
     end
+
     private
+
     def create_sprites
       add_background('But_List')
       @catch_icon = add_sprite(119, 9, 'Catch')
       @systag_icon = add_sprite(1, 1, 'Grass')
-      @name = symtext_is_dumb
+      @name = add_text(35, 16, 116, 16, '', color: 10)
       @obfuscator = add_foreground('But_ListShadow')
     end
-    def symtext_is_dumb
-      text = add_text(35, 16, 116, 16, '', color: 10)
-      return text
-    end
+
     def update_text
-      @name.text = @zone.name #duhh
-      @systag_icon.set_bitmap(@group.system_tag.to_s, :pokedex)
-      @systag_icon.set_bitmap(@group.tool.to_s, :pokedex) unless @group.tool.nil?
-      allcaught = (@group.encounters.select {|mon| $pokedex.creature_caught?(mon.specie, mon.form) }).size == @group.encounters.size
-      allseen = (@group.encounters.select {|mon| $pokedex.creature_seen?(mon.specie, mon.form) }).size == @group.encounters.size
-      @catch_icon.set_bitmap(allcaught ? 'Catch' : allseen ? 'Seen' : '', :pokedex)
+      @name.text = @zone.name
+      show_pokedex_image(@systag_icon, @group.tool.nil? ? @group.system_tag : @group.tool)
+      @catch_icon.visible = all_caught?(@group)
     end
+
     # Adjust the position according to the index
     # @param index [Integer] index of the sprite in the viewport
     def fix_position(index)
       set_position(index == 0 ? 147 : 163, y - 40 + index * 40)
     end
   end
+
+  # Panel showing the habitat (zone + wild group) information
   class DexWinZone < SpriteStack
-    # Create a new dex win sprite
+    include HabitatBitmap
+
+    # @param viewport [Viewport]
     def initialize(viewport)
       super(viewport, 3, 9, default_cache: :pokedex)
       create_sprites
     end
+
+    # @param arr [Array(Studio::Group, Studio::Zone)]
     def data=(arr)
       super(arr)
       @group = arr[0]
       @zone = arr[1]
       update_text
     end
+
     private
+
     def create_sprites
       add_background('WinZone')
       @catch_icon = add_sprite(285, 32, 'Catch')
       @systag_icon = add_sprite(277, 53, 'Grass')
       @vstype_icon = add_sprite(277, 89, 'simple')
-      @time_icon = add_sprite(277, 108, '')
-      @name = zone_name_method
+      @time_icon = add_sprite(277, 108, NO_INITIAL_IMAGE)
+      @name = add_text(3, 6, 116, 19, '', 1, color: 10)
       @name.bold = true
     end
-    def zone_name_method
-      text = add_text(3, 6, 116, 19, '', 1, color: 10)
-      return text
-    end
 
-    def update_text #shows group info, name is a bit misleading lol
-      @name.text = @zone.name.upcase #duhh
-      @systag_icon.set_bitmap(@group.system_tag.to_s, :pokedex) #this shows the system_tag the group is active on. the list can be found in system_tag_db_symbol.
-      @systag_icon.set_bitmap(@group.tool.to_s, :pokedex) unless @group.tool.nil? #this overwrites the previous line in case the group is fishing or rock smash.
-      @vstype_icon.set_bitmap(@group.vs_type.to_s, :pokedex)
-      @time_icon.set_bitmap('')
-      if c = @group.custom_conditions[0]
-        @time_icon.set_bitmap('daytime', :pokedex) if c.type == :enabled_switch && c.value == 11
-        @time_icon.set_bitmap('nighttime', :pokedex) if c.type == :enabled_switch && c.value == 12
+    def update_text
+      @name.text = @zone.name.upcase
+      show_pokedex_image(@systag_icon, @group.tool.nil? ? @group.system_tag : @group.tool)
+      show_pokedex_image(@vstype_icon, @group.vs_type)
+      time_image = nil
+      if (c = @group.custom_conditions[0]) && c.type == :enabled_switch
+        time_image = 'daytime' if c.value == 11
+        time_image = 'nighttime' if c.value == 12
       end
-
-      allcaught = (@group.encounters.select {|mon| $pokedex.creature_caught?(mon.specie, mon.form) }).size == @group.encounters.size
-      allseen = (@group.encounters.select {|mon| $pokedex.creature_seen?(mon.specie, mon.form) }).size == @group.encounters.size
-      @catch_icon.set_bitmap(allcaught ? 'Catch' : allseen ? 'Seen' : '', :pokedex)
+      show_pokedex_image(@time_icon, time_image)
+      @catch_icon.visible = all_caught?(@group)
     end
-
   end
+
+  # Sprite of one creature of a habitat
   class ZoneBattlers < SpriteStack
-    # Create a new dex win sprite
+    # @param viewport [Viewport]
+    # @param index [Integer] index of the sprite
     def initialize(viewport, index)
       super(viewport, 3, 9, default_cache: :pokedex)
       @index = index || 0
       create_sprites
     end
+
     # Update the graphics
     def update_graphics
       @sprite.update
     end
+
+    # @param pokemon [PFM::Pokemon]
     def data=(pokemon)
       super
       update_info_visibility(pokemon)
     end
+
     private
+
     def create_sprites
       @sprite = add_sprite(50, 100, NO_INITIAL_IMAGE, type: PokemonFaceSprite)
     end
+
     # Define if the Pokemon is displayed by the UI
     # @param creature [PFM::Pokemon]
     def update_info_visibility(creature)
       is_seen = creature && ($pokedex.creature_seen?(creature.id, creature.form) || $pokedex.creature_caught?(creature.id, creature.form))
-      @sprite.set_bitmap('000', :pokedex) unless is_seen #this shows the question mark
+      @sprite.set_bitmap('000', :pokedex) unless is_seen
       @sprite.visible = true
     end
   end

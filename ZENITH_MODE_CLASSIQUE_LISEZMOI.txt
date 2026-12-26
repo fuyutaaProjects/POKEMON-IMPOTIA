@@ -1,0 +1,354 @@
+================================================================================
+ LE ZENITH - MODE CLASSIQUE - GUIDE DU CREATEUR
+================================================================================
+
+Ce fichier explique comment fonctionne le tournoi du Zenith (mode Classique) et
+comment le configurer SANS toucher au code Ruby. Garde-le a portee de main si tu
+veux ajouter des dresseurs, changer la difficulte, ou retexter des dialogues.
+
+
+--------------------------------------------------------------------------------
+1. C'EST QUOI, LE ZENITH ?
+--------------------------------------------------------------------------------
+
+Un tournoi de combats enchaines, situe dans la ville "Zenith" (map076) et sa
+salle interieure (map108). Deux PNJ le gerent :
+
+  - L'Organisateur du Zenith (map108) : point d'entree unique. On lui parle pour
+    s'inscrire, reprendre un tournoi en pause, ou (plus tard) voir les regles.
+
+  - L'Assistante du Zenith : appelle les dresseurs un par un a l'arene, soigne
+    l'equipe du joueur entre deux combats, et gere le choix "Continuer / Faire
+    une pause".
+
+  - La Boutique du Zenith (map108, PNJ separe) : echange les ZP gagnes contre
+    des objets de combat (tenus) - pas de baies, pas de pierres d'evolution.
+
+DEROULEMENT D'UNE SESSION :
+  1. Le joueur parle a l'Organisateur -> transfert a l'arene (map076).
+  2. Boucle de combats : l'Assistante annonce un dresseur genere aleatoirement,
+     il marche jusqu'a sa place, le combat se lance.
+  3. Victoire -> le dresseur repart, l'Assistante soigne l'equipe (petite mise
+     en scene : elle se deplace, flash + jingle de soin), puis propose
+     "Continuer" (dresseur suivant) ou "Faire une pause" (elle part, il faudra
+     reparler a l'Organisateur pour reprendre).
+  4. Defaite -> le dresseur ET l'Assistante repartent, la serie s'arrete, retour
+     obligatoire vers l'Organisateur pour retenter sa chance.
+
+REGLES DU FORMAT CLASSIQUE (deja en place, pas configurable sans coder) :
+  - Equipe de 6 Pokemon, combats simples (1 contre 1, Pokemon par Pokemon).
+  - Pas d'XP gagnee, pas d'argent gagne/perdu.
+  - Pas d'acces au sac pendant ces combats.
+  - Pas de "switch gratuit" quand un Pokemon adverse tombe K.O. (mode "Set",
+    comme dans un vrai tournoi - contrairement au mode "Shift" ou l'on te
+    propose de changer de Pokemon a chaque fois).
+  - Une defaite ne fait PAS perdre d'argent et ne teleporte PAS a l'infirmerie
+    (comportement special active uniquement pour ces combats).
+
+
+--------------------------------------------------------------------------------
+2. LE PALIER DE DIFFICULTE (1 A 25)
+--------------------------------------------------------------------------------
+
+Chaque victoire fait monter le joueur d'un palier (1 a 25). Une defaite remet le
+palier a 1. Le palier pilote 5 curseurs qui montent progressivement :
+
+  Palier ............... 1        13 (milieu)   25 (max)
+  Niveau des Pokemon .... 60       60            60      <- FIXE, ne monte pas
+  Points d'EV distribues  0        254           508
+  Niveau d'IA dresseur .. 1        4             7
+  Chance d'objet tenu ... 0%       50%           100%
+  Recompense en ZP ...... 10       30            50
+
+-> Le niveau ne bouge JAMAIS (toujours 60) : la difficulte monte via les EV,
+   l'IA et les objets tenus, pas via le niveau. Si tu preferes une montee en
+   niveau, dis-le a l'assistant IA qui a code ce systeme, c'est un changement
+   simple.
+
+-> Le STADE D'EVOLUTION des adversaires suit une courbe progressive (pas
+   lineaire) : au palier 1, presque uniquement des pre-evolutions ; au palier
+   25, presque uniquement des formes finales ; melange progressif entre les
+   deux.
+
+-> A PARTIR DU PALIER 8 (reglable, voir "full_evolution_tier" ci-dessous) :
+   seuls des Pokemon "evolues au maximum" (formes finales OU especes qui
+   n'evoluent pas du tout, ex. un Pokemon a un seul stade) peuvent apparaitre -
+   fini les pre-evolutions/formes intermediaires passe ce palier.
+
+-> AUCUN DOUBLON D'ESPECE dans une meme equipe adverse (deux formes d'une meme
+   espece comptent comme un doublon).
+
+-> Deux garde-fous toujours actifs, a tous les paliers :
+     - Seuls les Fakemon du jeu (dex national) sont tires, jamais un Pokemon
+       officiel residuel.
+     - La liste "pokemon" de zenith_blacklist.json est toujours exclue
+       (legendaires/mascottes par defaut).
+
+TOUS CES CURSEURS SONT CONFIGURABLES sans toucher au code : voir section 4.
+
+
+--------------------------------------------------------------------------------
+3. OU SE TROUVE LE CODE (scripts/Zenith/)
+--------------------------------------------------------------------------------
+
+Le systeme Zenith est un plugin PSDK a part, range dans :
+
+    IMPOTIA RMXP/scripts/Zenith/
+    |-- config.yml                     (identite du plugin, ne pas toucher)
+    `-- scripts/
+        |-- 01 General/
+        |   |-- 001 Config.rb          (les curseurs numeriques de difficulte)
+        |   |-- 002 Content.rb         (charge les fichiers JSON, voir section 4)
+        |   `-- 003 Format.rb          (les formats Classique / Double)
+        `-- 40 Logic/
+            |-- 100 OpponentGenerator.rb  (genere les equipes adverses)
+            |-- 101 BattleLauncher.rb     (lance un combat Zenith)
+            |-- 102 BattleRestrictions.rb (bloque le sac pendant ces combats)
+            |-- 103 ArenaSequence.rb      (deroulement complet d'un combat :
+            |                               annonce, marche, soin, choix pause)
+            |-- 104 DebugTools.rb         (menu du PNJ de teleportation debug)
+            `-- 105 Shop.rb               (la boutique ZP)
+
+A QUOI SERT CHAQUE FICHIER, EN UNE PHRASE :
+
+  001 Config.rb        Definit les curseurs de difficulte et les formules qui
+                        en decoulent (progression, EV, IA, objets, ZP).
+
+  002 Content.rb        Lit les fichiers JSON (dresseurs/dialogues/blacklists)
+                        au demarrage du jeu, avec tolerance aux erreurs.
+
+  100 OpponentGenerator.rb   Tire un dresseur, genere son equipe de 6 Pokemon
+                        selon le palier actuel, applique les blacklists.
+
+  101 BattleLauncher.rb  Configure et lance le combat lui-meme (regles Set,
+                        pas d'argent/XP, pas de defaite "classique").
+
+  102 BattleRestrictions.rb  Desactive le bouton "Sac" pendant un combat Zenith.
+
+  103 ArenaSequence.rb  Le chef d'orchestre : annonce du dresseur, marche,
+                        dialogue de victoire/defaite, chorégraphie de soin,
+                        choix Continuer/Pause.
+
+  104 DebugTools.rb     Menu du PNJ de teleportation debug (teleporter, editer
+                        un Pokemon, donner de l'argent/des ZP).
+
+  105 Shop.rb           La boutique ZP (PNJ separe, map108) : objets de combat
+                        contre des ZP.
+
+IMPORTANT : ces fichiers .rb, c'est du CODE. Si tu les modifies toi-meme, il
+faut RECONSTRUIRE le plugin pour que ca prenne effet (voir section 5). Pour
+tout le reste (dresseurs, dialogues, blacklists, curseurs de difficulte), tu
+n'as PAS besoin de toucher a ces fichiers : tout passe par les fichiers JSON
+de la section 4.
+
+
+--------------------------------------------------------------------------------
+4. CONFIGURER SANS CODER (fichiers JSON)
+--------------------------------------------------------------------------------
+
+Tout ce qui suit se modifie avec le Bloc-notes (ou tout editeur de texte), dans
+ce dossier :
+
+    IMPOTIA RMXP/Data/configs/plugins/
+
+Apres une modification d'un de ces fichiers, il suffit de RELANCER LE JEU
+(pas besoin de reconstruire le plugin, ce sont de simples fichiers de donnees).
+
+--- zenith_config.json : les curseurs numeriques de difficulte -----------------
+
+    {
+      "tier_count": 25,          -> nombre de paliers
+      "level_cap": 60,           -> niveau fixe des Pokemon generes
+      "ev_total_max": 508,       -> total d'EV au palier max
+      "ai_tier_min": 1,          -> niveau d'IA au palier 1
+      "ai_tier_max": 7,          -> niveau d'IA au palier max
+      "full_evolution_tier": 8,  -> a partir de quel palier, evolution max obligatoire
+      "held_item_chance_max": 100,  -> % de chance d'objet tenu au palier max
+      "zp_reward_min": 10,       -> ZP gagnes au palier 1
+      "zp_reward_max": 50        -> ZP gagnes au palier max
+    }
+
+  Exemples de changements simples :
+    - Rendre le tournoi plus long : "tier_count": 40
+    - Forcer l'evolution max plus tot : "full_evolution_tier": 4
+    - Des dresseurs plus genereux en ZP : "zp_reward_max": 100
+
+--- zenith_trainers.json : la liste des dresseurs generes ----------------------
+
+  Un objet par dresseur :
+
+    { "name": "Nageur", "tag": "cool", "battler": "Nageur", "charset": "nageur_1" }
+
+    - name    : nom affiche au joueur.
+    - tag     : sa personnalite (voir zenith_dialogues.json ci-dessous). Tu
+                peux inventer un nouveau tag librement, du moment qu'il existe
+                aussi dans zenith_dialogues.json.
+    - battler : nom du sprite de COMBAT (fichier dans graphics/battlers/,
+                sans le suffixe _big/_sma).
+    - charset : nom du sprite de CARTE (fichier dans graphics/characters/,
+                sans l'extension .png).
+
+  Pour AJOUTER un dresseur : copie une ligne, change les 4 valeurs.
+  Pour RETAGGER un dresseur existant (garder son nom/sprite, changer sa
+  personnalite) : change juste la valeur "tag".
+  Pour EN RETIRER un : supprime son objet (n'oublie pas les virgules autour).
+
+--- zenith_dialogues.json : tous les textes ------------------------------------
+
+  Plusieurs sections :
+
+    "announce_lines"          -> lignes de l'Assistante annoncant un dresseur.
+                                  "[Nom]" est remplace par le nom du dresseur.
+
+    "assistant_heal_lines"    -> ligne(s) dites en soignant l'equipe.
+    "assistant_pause_lines"   -> ligne(s) dites en partant faire une pause.
+    "assistant_defeat_lines"  -> ligne(s) dites apres une defaite.
+                                  "[Nom]" = nom du dresseur vainqueur,
+                                  "[Streak]" = nombre de victoires de la serie.
+
+    "tags"                    -> un objet par tag (ex. "cool", "hautain"...),
+                                  chacun avec 3 listes : "intro" (avant le
+                                  combat), "defeat" (le dresseur PERD, donc le
+                                  joueur gagne), "victory" (le dresseur GAGNE,
+                                  donc le joueur perd).
+
+  Pour CREER UN NOUVEAU TAG : ajoute une entree dans "tags" avec ses 3 listes,
+  puis utilise son nom dans "tag" d'un dresseur de zenith_trainers.json. Aucun
+  code a toucher.
+
+  Quand une liste contient plusieurs lignes, le jeu en tire une au hasard a
+  chaque fois - plus tu en ajoutes, moins ca se repete.
+
+--- zenith_blacklist.json : Pokemon et sorts interdits -------------------------
+
+    {
+      "pokemon": ["fiscalis", "taxevade", ...],
+      "moves": []
+    }
+
+    - "pokemon" : especes qui ne doivent JAMAIS etre generees (legendaires,
+      mascottes...). Utilise le nom technique de l'espece (le nom du fichier
+      dans Data/Studio/pokemon/, sans .json), pas forcement son nom affiche.
+
+    - "moves" : sorts qui ne doivent jamais apparaitre dans un moveset genere.
+      Si un Pokemon devait apprendre un sort blackliste, il apprend a la place
+      une autre attaque qu'il peut legitimement connaitre (pas juste retire).
+
+--- zenith_shop.json : le catalogue de la boutique ZP --------------------------
+
+    {
+      "battle_items": [
+        { "item": "leftovers", "price": 450 },
+        ...
+      ]
+    }
+
+    - "battle_items" : objets de combat (tenus) en vente - PAS de baies, PAS
+      de pierres d'evolution.
+    - "item" : nom technique de l'objet (nom du fichier dans
+      Data/Studio/items/, sans .json).
+    - "price" : cout en ZP.
+
+  Pour AJOUTER un objet en vente : copie une ligne, change "item" (le nom du
+  fichier dans Data/Studio/items/) et "price". Pour EN RETIRER un : supprime
+  sa ligne (attention aux virgules). Pour changer un prix : modifie juste le
+  nombre.
+
+  ATTENTION : ces 4 fichiers doivent rester du JSON VALIDE (virgules entre
+  chaque element, pas de virgule apres le DERNIER element d'une liste). Une
+  seule virgule oubliee ou en trop rend TOUT le fichier illisible, et TOUT son
+  contenu disparait du jeu (dresseurs, dialogues ou blacklist selon le
+  fichier) sans message d'erreur visible en jeu. Si quelque chose disparait
+  d'un coup apres une modification, verifie d'abord la ponctuation JSON avant
+  de chercher plus loin. Astuce : coller le contenu du fichier dans un
+  validateur JSON en ligne permet de reperer l'erreur immediatement.
+
+
+--------------------------------------------------------------------------------
+5. TESTER / RECONSTRUIRE
+--------------------------------------------------------------------------------
+
+POUR TESTER (apres un changement JSON, ou juste pour jouer) :
+  Double-clique sur "Lancer_Test_Zenith.bat" a la racine du projet. Ca lance le
+  jeu directement en mode debug, sans passer par l'ecran-titre.
+
+SI TU AS MODIFIE UN FICHIER .rb (du code, pas du JSON) :
+  Il faut reconstruire et reinstaller le plugin pour que ca prenne effet,
+  sinon le jeu continue de tourner avec l'ancienne version compilee. C'est une
+  manipulation en ligne de commande (pas juste "enregistrer le fichier") -
+  demande a l'assistant IA de le faire pour toi si tu n'es pas a l'aise avec
+  ca, en pointant vers le fichier que tu as change.
+
+
+--------------------------------------------------------------------------------
+6. ETAT ACTUEL ET CE QUI RESTE (mis a jour le 2026-09-23)
+--------------------------------------------------------------------------------
+
+  FAIT : tournoi Classique complet, boutique ZP (objets de combat, descriptions
+  avec les vraies valeurs du moteur), statistiques, pause/abandon, digressions de
+  l Organisateur au talkie-walkie (tous les 5 combats gagnes, 40 pct) et ses
+  reproches apres une defaite (variable interne 482), affichage de la serie
+  apres chaque combat, menu debug complet (teleportation aller-retour salle de
+  debug / arene, donner un Pokemon par recherche de nom, editeur de Pokemon :
+  niveau, IV, EV, nature, talent, capacites, shiny).
+
+  Reglages supplementaires dans zenith_config.json : "pause_every" (5),
+  "organizer_tangent_chance" (40), "organizer_blame_chance" (30).
+
+  FORMAT DOUBLE (2 contre 2), ajoute le 2026-09-23 : meme tournoi, memes regles,
+  memes dresseurs/boutique/ZP (AUCUN bonus de ZP), mais chaque combat oppose deux
+  Pokemon a deux Pokemon (le dresseur a 6 Pokemon et en envoie 2). Chaque format a
+  son propre record, ses victoires et defaites. Un seul tournoi peut etre en pause
+  a la fois : pour changer de format, il faut d abord abandonner celui en cours.
+  Il faut au moins 2 Pokemon en forme pour s inscrire en Double. Les textes propres
+  au Double (presentation, regles, annonces) sont dans zenith_dialogues.json :
+  "format_presentation_lines", "format_rules_lines", "format_announce_lines".
+
+  CONFORT (2026-09-23) : la boutique utilise l interface officielle du jeu (icone
+  de l objet, nom, prix sur chaque ligne, description) payee en ZP ; chaque tournoi
+  demarre avec l equipe soignee silencieusement ; aucun EV n est gagne en combat
+  Zenith, tous formats.
+
+  CONFORT (suite) : "Mode rapide" (choix Continuer / Pause / Mode rapide apres
+  une victoire : l Assistante ne parle plus entre deux combats), rappel des records
+  et des ZP chez l Organisateur, rappel de la boutique apres une defaite (reglage
+  "shop_hint_chance" dans zenith_config.json, textes "assistant_shop_hint_lines"),
+  achat en quantite (1 a 6), confirmation des 2 Pokemon de tete en Double, et une
+  option debug "Regler le palier".
+
+  NIVEAU 60 / 100 : a l inscription, deux niveaux au choix (zenith_config.json :
+  "level_cap" = 60 et "level_cap_high" = 100) pour les deux formats. Tous les
+  adversaires ont ce niveau ; un avertissement previent le joueur si un de ses
+  Pokemon est en dessous. Un record par combinaison format + niveau.
+
+  MODE RAPIDE : plus aucun dialogue, le dresseur court, soin instantane et
+  silencieux, puis directement le menu Continuer / Pause / Mode rapide.
+
+  BONUS DE STATS (hauts paliers) : aux paliers 50/60/80/100 les adversaires gagnent
+  +5/+10/+15/+20 pour cent de stats de base, sauf la Vitesse. Reglable dans
+  zenith_config.json : "stat_boost_tiers": [50, 60, 80, 100],
+  "stat_boost_percents": [5, 10, 15, 20], "stat_boost_excluded": ["spd"]
+  (stats possibles : hp atk dfe spd ats dfs). Pour tester : menu debug, "Regler le palier".
+  ATTAQUES : chaque adversaire a au moins "min_attacking_moves" (4 par defaut)
+  attaques (4 par defaut : toutes les capacites sont des attaques), les capacites de
+  statut en trop sont remplacees par une bonne attaque de type varie.
+
+  CONFIGURATION (mise a jour) : la reference COMPLETE de chaque reglage (valeur par
+  defaut, plage, effet) est dans md/CONFIGURATION.md. TOUS les textes du jeu (menus,
+  questions, conversation de l Organisateur, noms des personnages) sont dans
+  zenith_dialogues.json ("ui_texts", "organizer_*") : changer un mot ne demande plus de
+  toucher aux cartes. En mode debug, le jeu verifie la configuration au demarrage et
+  ecrit les erreurs dans zenith_config_check.txt (aussi via le PNJ de debug).
+  Nouveaux reglages : ev_offensive_share, held_item_pool, unreliable_moves,
+  evolution_curve, couleurs des dialogues.
+
+  RESTE : 20e gabarit de dresseur (il en manque un), cinematique d escorte non
+  definie (volontairement laissee de cote), 3e format (Triple, 3 contre 3 : il
+  manque des images de combat *_3v3.png dans le projet), equilibrage general (prix,
+  ZP, difficulte) a affiner apres des parties reelles.
+
+  Pour installer le Zenith dans un AUTRE projet : voir TUTORIEL_INSTALLATION.md
+  dans le paquet Zenith_Package.
+
+Pour le detail technique complet (bugs corriges, architecture interne), voir
+le dossier "md/" - reserve a l assistant IA mais lisible si tu veux creuser.

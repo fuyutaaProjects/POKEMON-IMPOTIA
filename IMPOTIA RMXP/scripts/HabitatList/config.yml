@@ -1,0 +1,24 @@
+--- !ruby/object:PluginManager::Config
+name: HabitatList
+authors:
+- eavenJungko
+version: 1.1.0.0
+deps: []
+retry_psdk_compatibility_after_plugin_load: false
+added_files:
+- Data/Text/Dialogs/9000.csv
+- graphics/pokedex/winzone.png
+- graphics/pokedex/000.png
+- graphics/pokedex/daytime.png
+- graphics/pokedex/nighttime.png
+- graphics/pokedex/grass.png
+- graphics/pokedex/tall_grass.png
+- graphics/pokedex/mountain.png
+- graphics/pokedex/cave.png
+- graphics/pokedex/pond.png
+- graphics/pokedex/sea.png
+- graphics/pokedex/old_rod.png
+- graphics/pokedex/good_rod.png
+- graphics/pokedex/super_rod.png
+- graphics/pokedex/simple.png
+- graphics/pokedex/double.png

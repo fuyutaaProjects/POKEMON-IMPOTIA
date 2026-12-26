@@ -1,0 +1,385 @@
+{
+  "announce_lines": [
+    "Au suivant ! [Nom], a toi de jouer !",
+    "Pret ? J'appelle [Nom] !",
+    "[Nom], c'est ton tour, viens te frotter a notre challenger !",
+    "Et maintenant... [Nom], entre en piste !",
+    "[Nom], montre-nous ce que tu vaux !",
+    "Le prochain adversaire s'appelle [Nom], en piste !"
+  ],
+
+  "assistant_heal_lines": [
+    "Bien joue ! Attends, je m'occupe de soigner ton equipe.",
+    "Une victoire de plus ! Laisse-moi remettre tes Pokemon d'aplomb.",
+    "Beau combat ! Je te repare tout ca en un instant.",
+    "Et de un ! Je soigne ton equipe, ne bouge pas.",
+    "Impressionnant ! On repare les degats avant la suite."
+  ],
+
+  "assistant_pause_lines": [
+    "On fait une petite pause ! Reviens voir l'Organisateur quand tu voudras reprendre.",
+    "Pause bien meritee ! Je t'attendrai, reparle a l'Organisateur pour continuer.",
+    "D'accord, on s'arrete la pour l'instant. L'Organisateur se fera un plaisir de te faire reprendre le tournoi.",
+    "Tres bien, a plus tard ! Ta place est gardee, reviens voir l'Organisateur pour repartir."
+  ],
+
+  "assistant_continue_choice_lines": [
+    "Beau combat ! Tu veux continuer ou faire une pause ?",
+    "Alors, on enchaine ou tu preferes souffler un peu ?",
+    "Pret pour la suite, ou on s'arrete la pour aujourd'hui ?"
+  ],
+
+  "organizer_tangent_lines": [
+    "Ma voisine a encore gare sa voiture devant mon garage. DEVANT MON GARAGE. Je vais ecrire une lettre. Une vraie, avec un sceau.",
+    "Mon dentiste m'a reparle de mes dents de sagesse. Je lui ai dit que le Zenith passait avant.",
+    "J'ai refait le feng shui de mon bureau hier soir. Le hall a gagne en energie positive, tu ne trouves pas ?",
+    "Ma belle-mere m'a encore invite a diner dimanche. Je vais devoir inventer une urgence liee au tournoi.",
+    "J'ai relu mon horoscope ce matin. Grand jour pour l'autorite, apparemment. Ca tombe bien.",
+    "J'ai commande un ficus pour le bureau. Je l'ai appele Prestige."
+  ],
+
+  "assistant_tangent_reply_lines": [
+    "D'accord. On reprend ?",
+    "Tres bien, je note. On continue ?"
+  ],
+
+  "organizer_blame_single_lines": [
+    "Remarque, si le tableau des scores n'avait pas ete... reorganise par mon assistante, tu aurais peut-etre eu plus de reperes.",
+    "Entre nous, je soupconne un probleme dans l'ordre de passage. Ma sous-fifre s'en occupe, ca doit venir de la.",
+    "Curieux, mes calculs montraient une victoire assuree. Quelqu'un a du se tromper dans les chiffres. Je ne dis pas qui."
+  ],
+
+  "organizer_blame_repeated_lines": [
+    "ENCORE ? Non mais alors la, ca devient suspect. Je suis sur que c'est encore un reglage de mon assistante.",
+    "Deux fois de suite... Je vais devoir avoir une petite discussion avec elle sur la fiabilite de son travail. Pas devant toi, evidemment, faut garder les formes.",
+    "Ca recommence. Je vais lui demander de reverifier CHAQUE regle du tournoi. Chaque. Regle."
+  ],
+
+  "assistant_defeat_lines": [
+    "[Nom] t'a vaincu ! Ta serie s'arrete a [Streak] victoire(s). Reviens voir l'Organisateur pour retenter ta chance.",
+    "Aie, la defaite face a [Nom]... Ta serie de [Streak] victoire(s) s'acheve ici. L'Organisateur t'attend si tu veux retenter ta chance.",
+    "[Nom] etait trop fort cette fois. [Streak] victoire(s) au compteur, ce n'est deja pas mal ! Reparle a l'Organisateur pour recommencer.",
+    "Et voila, [Nom] met fin a ta serie de [Streak] victoire(s). Ne baisse pas les bras, reviens voir l'Organisateur !"
+  ],
+
+  "tags": {
+    "agressif": {
+      "intro": [
+        "Tiens, de la viande fraiche pour mon prochain combat.",
+        "T'as interet a pas etre aussi nul que le precedent.",
+        "Je vais pas y aller de main morte, prepare-toi.",
+        "Encore un qui croit pouvoir me battre...",
+        "Recule, j'ai pas envie de te faire trop mal.",
+        "On va voir ce que t'as dans le ventre.",
+        "Franchement, t'as l'air facile a plier.",
+        "J'espere que tu tiens plus longtemps que les autres.",
+        "Allez, montre-moi ce que tu vaux, si t'oses.",
+        "Un de plus a ecraser, ca me derange pas."
+      ],
+      "defeat": [
+        "Quoi... Impossible !",
+        "Ok, ok, t'as eu du bol, c'est tout.",
+        "Rah, j'aurais du frapper plus fort.",
+        "Bon sang... la prochaine fois sera differente.",
+        "Tch. Je me suis... sur-estime.",
+        "T'as gagne, mais c'est un coup de chance."
+      ],
+      "victory": [
+        "Ha ! Je savais que t'etais qu'un amateur.",
+        "Trop facile. Reviens quand tu seras pret.",
+        "Voila ce qui arrive quand on me sous-estime.",
+        "Ramasse tes affaires et degage.",
+        "C'est ca, ton fameux niveau ? Pathetique.",
+        "Reviens t'entrainer, gamin."
+      ]
+    },
+    "cool": {
+      "intro": [
+        "Yo ! Pret a te faire rincer ?",
+        "Un petit combat pour se detendre, ca te dit ?",
+        "J'espere que t'as autant la peche que moi !",
+        "Allez, on va bien s'amuser tous les deux.",
+        "Fais de ton mieux, je vais pas me retenir non plus.",
+        "Ca sent bon le combat epique, j'adore.",
+        "Pret ? C'est parti pour un bon moment.",
+        "J'ai hate de voir ton equipe a l'oeuvre.",
+        "On y va tranquille mais serieux, d'accord ?",
+        "Un combat de plus, une bonne humeur en plus."
+      ],
+      "defeat": [
+        "Ah, sympa ce combat, bien joue !",
+        "Bon, cette fois c'est pour toi. Beau match !",
+        "Pas mal du tout ! Tu m'as scotche.",
+        "Haha, je m'incline avec le sourire.",
+        "GG, vraiment. Reviens quand tu veux.",
+        "Tu merites cette victoire, chapeau !"
+      ],
+      "victory": [
+        "Bien joue quand meme, c'etait sympa !",
+        "Petite victoire pour moi, mais tu t'es bien battu.",
+        "Match sympa, on remet ca une prochaine fois ?",
+        "Ouf, ca passe ! Mais c'etait serre.",
+        "GG ! Reviens plus fort la prochaine fois.",
+        "Ce combat restera un bon souvenir, merci !"
+      ]
+    },
+    "hautain": {
+      "intro": [
+        "Oh, un challenger... Voyons si tu en vaux la peine.",
+        "Je n'ai pas l'habitude de perdre mon temps, alors depechons.",
+        "Divertis-moi, si tu en es capable.",
+        "Mes Pokemon coutent plus cher que tout ce que tu possedes.",
+        "Un petit combat avant le the, pourquoi pas.",
+        "J'espere que ce ne sera pas trop... mediocre.",
+        "Allons-y, mais ne t'attends pas a de la pitie.",
+        "Voyons si la classe suffit a gagner. Spoiler : oui.",
+        "Tu as de la chance que je daigne t'affronter.",
+        "Ce sera vite plie, je te previens."
+      ],
+      "defeat": [
+        "Quoi ?! C'est... inacceptable.",
+        "... je dois avoir ete distraite, voila tout.",
+        "Bon. Considere ceci comme une anomalie statistique.",
+        "Hmpf. Ne t'habitue pas a ce resultat.",
+        "Ma defaite ne restera pas dans les memoires, j'espere.",
+        "Bien. Bien joue. Ne le repete a personne."
+      ],
+      "victory": [
+        "Evidemment. Je m'attendais a rien de moins.",
+        "Un resultat somme toute logique.",
+        "Reviens quand tu auras un niveau digne de moi.",
+        "C'etait couru d'avance, mon cher.",
+        "La classe l'emporte toujours, tu vois.",
+        "Ce fut... acceptable, comme divertissement."
+      ]
+    },
+    "timide": {
+      "intro": [
+        "Euh... d'accord, on peut se battre, si tu veux...",
+        "Je... j'ai potasse la theorie, on verra en pratique.",
+        "S-Sois indulgent avec moi, s'il te plait.",
+        "J'ai calcule mes chances de victoire. Elles sont... bof.",
+        "D'accord, respire, tu as fait des experiences pour ca.",
+        "Un combat de plus pour ma these sur le stress.",
+        "Je ne suis pas tres doue en pratique, mais j'essaie.",
+        "Mes Pokemon sont plus courageux que moi, au moins.",
+        "On y va... doucement, si possible ?",
+        "Je prefere les livres, mais soit, allons-y."
+      ],
+      "defeat": [
+        "Ah... comme prevu par mes calculs, en fait.",
+        "Je... je vais noter ca dans mon carnet.",
+        "Bon, au moins j'ai des donnees interessantes.",
+        "C'est bon, je m'y attendais un peu.",
+        "Felicitations. Ma these s'ecrit toute seule.",
+        "D'accord, d'accord... la science a ses limites."
+      ],
+      "victory": [
+        "... ca a marche ? Incroyable !",
+        "Mes calculs etaient... justes, en fait !",
+        "Je n'en reviens pas, j'ai vraiment gagne !",
+        "C'est ma plus belle experience reussie !",
+        "Attends que je note ce resultat, c'est historique !",
+        "Je... je crois que je vais y arriver, en fait."
+      ]
+    },
+    "aventurier": {
+      "intro": [
+        "Un combat en pleine arene, ca change des sommets !",
+        "J'ai traverse des tempetes, ton equipe ne me fait pas peur.",
+        "Allez, montre-moi ce que la route t'a appris.",
+        "Chaque combat est une nouvelle aventure, pret ?",
+        "J'ai hate de raconter celui-la au feu de camp.",
+        "On se lance dans une nouvelle expedition, toi et moi.",
+        "Le vrai tresor, c'est le combat qu'on va avoir.",
+        "J'ai vu des paysages incroyables, voyons ton niveau.",
+        "Pret a explorer les limites de ton equipe ?",
+        "Un bon combat vaut tous les sommets du monde."
+      ],
+      "defeat": [
+        "Bien joue, l'aventure continue pour toi !",
+        "Defaite honorable, comme dans toute grande histoire.",
+        "Cette fois le sommet etait trop haut pour moi.",
+        "GG, je noterai cette rencontre dans mon carnet de route.",
+        "Tu as le niveau d'un vrai baroudeur, respect.",
+        "Une lecon de plus sur la route, merci pour le combat."
+      ],
+      "victory": [
+        "Une victoire de plus a mon tableau de chasse !",
+        "L'experience du terrain, ca ne s'improvise pas.",
+        "Reviens plus entraine, l'aventure t'attend encore.",
+        "Ce combat restera grave, en bien pour moi !",
+        "La route m'a rendu plus fort que toi, aujourd'hui.",
+        "Bon combat ! Prochaine etape : encore plus fort."
+      ]
+    }
+  },
+  "format_presentation_lines": {
+    "classic": [
+      "Bienvenue au tournoi du Zenith ! Ici, les dresseurs s'affrontent les uns apres les autres, sans repit.",
+      "Des challengers vont se succeder, de plus en plus forts. Gagne des ZP a chaque victoire pour la boutique !",
+      "Une seule regle : un combat, un seul Pokemon a la fois, jusqu'a la victoire ou la defaite. On tente le coup ?"
+    ],
+    "double": [
+      "Bienvenue au tournoi du Zenith, format Double ! Ici, les dresseurs s'affrontent les uns apres les autres, sans repit.",
+      "Des challengers vont se succeder, de plus en plus forts. Gagne des ZP a chaque victoire pour la boutique, les memes qu'en Classique !",
+      "Une seule regle : chaque combat se joue a deux Pokemon contre deux, jusqu'a la victoire ou la defaite. Ton adversaire a six Pokemon, comme toi, mais il n'en envoie que deux a la fois. On tente le coup ?"
+    ]
+  },
+
+  "format_rules_lines": {
+    "classic": [
+      "Le tournoi se deroule en configuration Classique : ton equipe de 6 Pokemon affronte des dresseurs generes aleatoirement, un par un.",
+      "Chaque combat est un contre un jusqu'a ce qu'un camp n'ait plus de Pokemon valide - et le sac est verrouille pendant le tournoi, pas de petit malin qui vient y piocher.",
+      "Pas d'experience ni d'argent en jeu ici - tu gagnes des ZP (Zenith Points) a la place, a depenser dans notre boutique.",
+      "Perds un combat et la serie s'arrete - mais tu peux toujours revenir retenter ta chance. Gagne, et les adversaires deviendront de plus en plus coriaces.",
+      "Tu peux faire une pause entre deux combats si le coeur t'en dit - je garderai ta place au chaud.",
+      "Au moment de t'inscrire, tu choisis aussi le niveau : 60 ou 100. Tous les adversaires auront ce niveau, tes Pokemon plus forts seront ramenes a ce niveau, et chaque combinaison format + niveau a son propre record. Je te previens si un de tes Pokemon n'a pas atteint le niveau choisi."
+    ],
+    "double": [
+      "Le tournoi Double reprend les memes regles que le Classique, sauf sur un point : chaque combat oppose DEUX Pokemon a DEUX Pokemon.",
+      "Chaque dresseur a 6 Pokemon et en envoie deux sur le terrain a la fois. Tu fais pareil avec ton equipe. Un camp perd quand il n'a plus de Pokemon valide - et le sac reste verrouille, comme en Classique.",
+      "Il te faut au moins deux Pokemon en forme pour t'inscrire. Pense aux capacites qui touchent plusieurs adversaires... ou ton propre partenaire, attention aux degats collateraux !",
+      "Pas d'experience ni d'argent en jeu ici - tu gagnes des ZP, exactement les memes qu'en Classique, a depenser dans la meme boutique. Aucun bonus pour la difficulte : c'est juste un autre mode.",
+      "Perds un combat et la serie s'arrete. Chaque format garde son propre record. Un seul tournoi peut etre en pause a la fois : pour changer de format, il faudra d'abord abandonner celui en cours.",
+      "Au moment de t'inscrire, tu choisis aussi le niveau : 60 ou 100. Tous les adversaires auront ce niveau, tes Pokemon plus forts seront ramenes a ce niveau, et chaque combinaison format + niveau a son propre record. Je te previens si un de tes Pokemon n'a pas atteint le niveau choisi."
+    ]
+  },
+
+  "format_announce_lines": {
+    "double": [
+      "Place au double ! [Nom], a toi de jouer !",
+      "[Nom] arrive avec ses Pokemon, deux par deux ! En piste !",
+      "Prepare-toi a affronter deux Pokemon a la fois. [Nom], c'est ton tour !",
+      "Et maintenant... [Nom], entre en piste pour un combat en double !"
+    ]
+  },
+
+  "assistant_shop_hint_lines": [
+    "Au fait, tu as [ZP] ZP de cote. Ca suffit pour t'offrir [Objet] a la boutique, si ca t'interesse !",
+    "Petit rappel : avec tes [ZP] ZP, tu peux acheter [Objet] chez nous. Pense a passer a la boutique !",
+    "Tes [ZP] ZP dorment dans ta poche... [Objet], ca te dirait ? La boutique est juste a cote de l'Organisateur."
+  ],
+
+  "ui_texts": {
+    "organizer_name": "Organisateur du Zenith",
+    "assistant_name": "Assistante du Zenith",
+    "format_label_classic": "Classique",
+    "format_label_double": "Double",
+    "cancel": "Annuler",
+    "back": "Retour",
+    "level_option": "Niveau [Niveau]",
+    "format_prompt": "Quel format ? Classique : 1 contre 1. Double : 2 contre 2.",
+    "level_prompt": "Quel niveau ? Adversaires et Pokemon seront au niveau choisi.",
+    "not_enough_pokemon": "Il te faut au moins [Nombre] Pokemon (pas des oeufs) pour ce format. Reviens quand ton equipe sera prete.",
+    "level_warning": "Attention, vous avez des Pokemon en dessous du niveau recommande ([Niveau]) : [Liste].",
+    "level_warning_more": "et [Nombre] autre(s)",
+    "level_confirm_prompt": "Face a des adversaires niveau [Niveau], ca risque d'etre dur. T'inscrire quand meme ?",
+    "level_confirm_yes": "Oui, m'inscrire",
+    "level_confirm_no": "Non, je vais m'entrainer",
+    "level_declined": "Sage decision. Reviens quand ton equipe sera prete.",
+    "lead_prompt": "Tes [Nombre] premiers Pokemon ouvriront chaque combat : [Liste]. C'est bon ?",
+    "lead_and": " et ",
+    "lead_yes": "Oui",
+    "lead_no": "Non, je change",
+    "lead_declined": "Prends ton temps, reorganise ton equipe et reviens me voir.",
+    "menu_prompt": "Alors, que veux-tu faire aujourd'hui ?",
+    "menu_start": "Participer au tournoi",
+    "menu_rules": "Regles du tournoi",
+    "menu_stats": "Statistiques",
+    "menu_close": "Fermer",
+    "resume_menu_continue": "Continuer",
+    "resume_menu_abandon": "Abandonner",
+    "abandon_line": "Abandonner, deja ? Bien... a une prochaine fois, peut-etre.",
+    "resume_status": "Tournoi [Mode] en pause : serie de [Serie] victoire(s).",
+    "resume_greeting": "Alors, on reprend ce tournoi [Mode] ?",
+    "organizer_status": "Records : [Records]. ZP : [ZP].",
+    "records_separator": " - ",
+    "rules_prompt": "Les regles de quel format ?",
+    "stats_title": "Statistiques du Zenith :",
+    "stats_line": "[Mode] : record [Record], [Victoires] V / [Defaites] D",
+    "stats_paused": "En pause ([Mode]) : [Serie] victoire(s)",
+    "stats_zp": "ZP actuels : [ZP]",
+    "continue_prompt": "Que veux-tu faire ?",
+    "continue_continue": "Continuer",
+    "continue_pause": "Faire une pause",
+    "continue_quick": "Mode rapide : [Etat] (changer)",
+    "quick_on": "OUI",
+    "quick_off": "NON",
+    "resume_welcome": "Alors, la pause etait bonne ? On continue ?",
+    "quick_defeat": "Serie terminee : [Serie] victoire(s).",
+    "tangent_intro": "(le talkie-walkie gresille)",
+    "zp_label": "ZP :",
+    "shop_not_enough": "Pas assez de ZP.",
+    "shop_buy": "Acheter",
+    "shop_quantity_prompt": "Combien ?",
+    "shop_confirm": "[Quantite] x [Objet] pour [Total] ZP ?",
+    "shop_done": "[Quantite] x [Objet] achete(s) ! Il te reste [ZP] ZP.",
+    "shop_bag_full": "Ton sac est plein pour cet objet."
+  },
+
+  "organizer_first_meeting": [
+    {
+      "who": "orga",
+      "text": "Ah ! Un nouveau visage. Bienvenue au Tournoi du Zenith..."
+    },
+    {
+      "who": "orga",
+      "text": "Je suis le fondateur, le directeur, et l'ame de cet endroit..."
+    },
+    {
+      "who": "orga",
+      "text": "Le concept ? Des dresseurs s'affrontent sans relache..."
+    },
+    {
+      "who": "narration",
+      "text": "Des cris se font entendre a l'exterieur de la tente..."
+    },
+    {
+      "who": "assist",
+      "text": "C'etait mon idee ! Vous vouliez organiser un concours du plus beau chapeau !"
+    },
+    {
+      "who": "orga",
+      "text": "...Une variante de mon idee, donc. Bref."
+    },
+    {
+      "who": "orga",
+      "text": "Si ce tournoi fonctionne aussi bien, c'est grace a ma direction irreprochable..."
+    },
+    {
+      "who": "assist",
+      "text": "Je n'ai jamais touche a rien ! ... Deux fois !"
+    },
+    {
+      "who": "orga",
+      "text": "Detail. Sache que je prends cette institution tres au serieux..."
+    },
+    {
+      "who": "orga",
+      "text": "Tant que tu es la... Bref ! Pret a te lancer ?"
+    }
+  ],
+
+  "organizer_start_lines": [
+    {
+      "who": "narration",
+      "text": "Il sort un talkie-walkie tout cabosse de sa poche..."
+    },
+    {
+      "who": "orga",
+      "text": "Parfait, un nouveau participant !"
+    },
+    {
+      "who": "orga",
+      "text": "Ici la Direction. Envoyez l'assistante en salle d'accueil, immediatement."
+    }
+  ],
+
+  "organizer_follow_lines": [
+    {
+      "who": "assist",
+      "text": "Suis-moi, je vais t'accompagner jusqu'a l'arene !"
+    }
+  ]
+}
