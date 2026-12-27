@@ -372,6 +372,1617 @@ events:
       walk_anime: true
     x: 95
     y: 24
+  11: !ruby/object:RPG::Event
+    id: 11
+    name: Organisateur du Zenith
+    pages:
+    - !ruby/object:RPG::Event::Page
+      always_on_top: false
+      condition: !ruby/object:RPG::Event::Page::Condition
+        self_switch_ch: A
+        self_switch_valid: false
+        switch1_id: 1
+        switch1_valid: false
+        switch2_id: 1
+        switch2_valid: false
+        variable_id: 1
+        variable_valid: false
+        variable_value: 0
+      direction_fix: false
+      graphic: !ruby/object:RPG::Event::Page::Graphic
+        blend_type: 0
+        character_hue: 0
+        character_name: presentateur_walk
+        direction: 2
+        opacity: 255
+        pattern: 0
+        tile_id: 0
+      list:
+      - !ruby/object:RPG::EventCommand
+        code: 355
+        indent: 0
+        parameters:
+        - Zenith::Organizer.interact
+      - !ruby/object:RPG::EventCommand
+        code: 111
+        indent: 0
+        parameters:
+        - 12
+        - Zenith::Organizer.outcome == :start
+      - !ruby/object:RPG::EventCommand
+        code: 111
+        indent: 1
+        parameters:
+        - 12
+        - Zenith::ArenaSequence.quick_mode?
+      - !ruby/object:RPG::EventCommand
+        code: 106
+        indent: 2
+        parameters:
+        - 20
+      - !ruby/object:RPG::EventCommand
+        code: 411
+        indent: 1
+        parameters: []
+      - !ruby/object:RPG::EventCommand
+        code: 106
+        indent: 2
+        parameters:
+        - 60
+      - !ruby/object:RPG::EventCommand
+        code: 355
+        indent: 2
+        parameters:
+        - Zenith::Organizer.follow_me
+      - !ruby/object:RPG::EventCommand
+        code: 412
+        indent: 1
+        parameters: []
+      - !ruby/object:RPG::EventCommand
+        code: 201
+        indent: 1
+        parameters:
+        - 0
+        - 76
+        - 72
+        - 11
+        - 6
+        - 0
+      - !ruby/object:RPG::EventCommand
+        code: 355
+        indent: 1
+        parameters:
+        - Zenith::ArenaSequence.present_tournament
+      - !ruby/object:RPG::EventCommand
+        code: 112
+        indent: 1
+        parameters: []
+      - !ruby/object:RPG::EventCommand
+        code: 111
+        indent: 2
+        parameters:
+        - 12
+        - Zenith::ArenaSequence.quick_mode?
+      - !ruby/object:RPG::EventCommand
+        code: 355
+        indent: 3
+        parameters:
+        - Zenith::ArenaSequence.prepare_challenger_quick
+      - !ruby/object:RPG::EventCommand
+        code: 106
+        indent: 3
+        parameters:
+        - 10
+      - !ruby/object:RPG::EventCommand
+        code: 355
+        indent: 3
+        parameters:
+        - Zenith::ArenaSequence.apply_trainer_sprite
+      - !ruby/object:RPG::EventCommand
+        code: 209
+        indent: 3
+        parameters:
+        - 21
+        - !ruby/object:RPG::MoveRoute
+          list:
+          - !ruby/object:RPG::MoveCommand
+            code: 29
+            parameters:
+            - 6
+          - !ruby/object:RPG::MoveCommand
+            code: 2
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 2
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 2
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 2
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 2
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 2
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 2
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 2
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 2
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 29
+            parameters:
+            - 3
+          - !ruby/object:RPG::MoveCommand
+            code: 0
+            parameters: []
+          repeat: false
+          skippable: false
+      - !ruby/object:RPG::EventCommand
+        code: 210
+        indent: 3
+        parameters: []
+      - !ruby/object:RPG::EventCommand
+        code: 355
+        indent: 3
+        parameters:
+        - Zenith::ArenaSequence.run_battle_quick([$game_variables[477], 1].max)
+      - !ruby/object:RPG::EventCommand
+        code: 106
+        indent: 3
+        parameters:
+        - 15
+      - !ruby/object:RPG::EventCommand
+        code: 355
+        indent: 3
+        parameters:
+        - Zenith::ArenaSequence.after_battle_quick
+      - !ruby/object:RPG::EventCommand
+        code: 209
+        indent: 3
+        parameters:
+        - 21
+        - !ruby/object:RPG::MoveRoute
+          list:
+          - !ruby/object:RPG::MoveCommand
+            code: 29
+            parameters:
+            - 6
+          - !ruby/object:RPG::MoveCommand
+            code: 3
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 3
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 3
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 3
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 3
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 3
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 3
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 3
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 3
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 29
+            parameters:
+            - 3
+          - !ruby/object:RPG::MoveCommand
+            code: 0
+            parameters: []
+          repeat: false
+          skippable: false
+      - !ruby/object:RPG::EventCommand
+        code: 210
+        indent: 3
+        parameters: []
+      - !ruby/object:RPG::EventCommand
+        code: 355
+        indent: 3
+        parameters:
+        - Zenith::ArenaSequence.hide_trainer
+      - !ruby/object:RPG::EventCommand
+        code: 111
+        indent: 3
+        parameters:
+        - 1
+        - 477
+        - 0
+        - 0
+        - 0
+      - !ruby/object:RPG::EventCommand
+        code: 355
+        indent: 4
+        parameters:
+        - Zenith::ArenaSequence.defeat_wrapup_quick
+      - !ruby/object:RPG::EventCommand
+        code: 355
+        indent: 4
+        parameters:
+        - Zenith::ArenaSequence.hide_assistant
+      - !ruby/object:RPG::EventCommand
+        code: 113
+        indent: 4
+        parameters: []
+      - !ruby/object:RPG::EventCommand
+        code: 0
+        indent: 4
+        parameters: []
+      - !ruby/object:RPG::EventCommand
+        code: 411
+        indent: 3
+        parameters: []
+      - !ruby/object:RPG::EventCommand
+        code: 355
+        indent: 4
+        parameters:
+        - Zenith::ArenaSequence.silent_heal
+      - !ruby/object:RPG::EventCommand
+        code: 111
+        indent: 4
+        parameters:
+        - 12
+        - Zenith::ArenaSequence.ask_continue
+      - !ruby/object:RPG::EventCommand
+        code: 0
+        indent: 5
+        parameters: []
+      - !ruby/object:RPG::EventCommand
+        code: 411
+        indent: 4
+        parameters: []
+      - !ruby/object:RPG::EventCommand
+        code: 355
+        indent: 5
+        parameters:
+        - Zenith::ArenaSequence.assistant_pause_quick
+      - !ruby/object:RPG::EventCommand
+        code: 355
+        indent: 5
+        parameters:
+        - Zenith::ArenaSequence.hide_assistant
+      - !ruby/object:RPG::EventCommand
+        code: 113
+        indent: 5
+        parameters: []
+      - !ruby/object:RPG::EventCommand
+        code: 0
+        indent: 5
+        parameters: []
+      - !ruby/object:RPG::EventCommand
+        code: 412
+        indent: 4
+        parameters: []
+      - !ruby/object:RPG::EventCommand
+        code: 412
+        indent: 3
+        parameters: []
+      - !ruby/object:RPG::EventCommand
+        code: 411
+        indent: 2
+        parameters: []
+      - !ruby/object:RPG::EventCommand
+        code: 355
+        indent: 3
+        parameters:
+        - Zenith::ArenaSequence.prepare_challenger
+      - !ruby/object:RPG::EventCommand
+        code: 106
+        indent: 3
+        parameters:
+        - 15
+      - !ruby/object:RPG::EventCommand
+        code: 355
+        indent: 3
+        parameters:
+        - Zenith::ArenaSequence.apply_trainer_sprite
+      - !ruby/object:RPG::EventCommand
+        code: 209
+        indent: 3
+        parameters:
+        - 21
+        - !ruby/object:RPG::MoveRoute
+          list:
+          - !ruby/object:RPG::MoveCommand
+            code: 2
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 2
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 2
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 2
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 2
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 2
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 2
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 2
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 2
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 0
+            parameters: []
+          repeat: false
+          skippable: false
+      - !ruby/object:RPG::EventCommand
+        code: 210
+        indent: 3
+        parameters: []
+      - !ruby/object:RPG::EventCommand
+        code: 106
+        indent: 3
+        parameters:
+        - 15
+      - !ruby/object:RPG::EventCommand
+        code: 355
+        indent: 3
+        parameters:
+        - Zenith::ArenaSequence.run_battle([$game_variables[477], 1].max)
+      - !ruby/object:RPG::EventCommand
+        code: 106
+        indent: 3
+        parameters:
+        - 15
+      - !ruby/object:RPG::EventCommand
+        code: 355
+        indent: 3
+        parameters:
+        - Zenith::ArenaSequence.after_battle
+      - !ruby/object:RPG::EventCommand
+        code: 209
+        indent: 3
+        parameters:
+        - 21
+        - !ruby/object:RPG::MoveRoute
+          list:
+          - !ruby/object:RPG::MoveCommand
+            code: 3
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 3
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 3
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 3
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 3
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 3
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 3
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 3
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 3
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 0
+            parameters: []
+          repeat: false
+          skippable: false
+      - !ruby/object:RPG::EventCommand
+        code: 210
+        indent: 3
+        parameters: []
+      - !ruby/object:RPG::EventCommand
+        code: 355
+        indent: 3
+        parameters:
+        - Zenith::ArenaSequence.hide_trainer
+      - !ruby/object:RPG::EventCommand
+        code: 111
+        indent: 3
+        parameters:
+        - 1
+        - 477
+        - 0
+        - 0
+        - 0
+      - !ruby/object:RPG::EventCommand
+        code: 355
+        indent: 4
+        parameters:
+        - Zenith::ArenaSequence.defeat_wrapup
+      - !ruby/object:RPG::EventCommand
+        code: 209
+        indent: 4
+        parameters:
+        - 20
+        - !ruby/object:RPG::MoveRoute
+          list:
+          - !ruby/object:RPG::MoveCommand
+            code: 1
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 3
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 3
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 3
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 3
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 3
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 3
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 3
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 3
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 3
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 3
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 3
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 3
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 3
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 0
+            parameters: []
+          repeat: false
+          skippable: true
+      - !ruby/object:RPG::EventCommand
+        code: 210
+        indent: 4
+        parameters: []
+      - !ruby/object:RPG::EventCommand
+        code: 355
+        indent: 4
+        parameters:
+        - Zenith::ArenaSequence.hide_assistant
+      - !ruby/object:RPG::EventCommand
+        code: 113
+        indent: 4
+        parameters: []
+      - !ruby/object:RPG::EventCommand
+        code: 0
+        indent: 4
+        parameters: []
+      - !ruby/object:RPG::EventCommand
+        code: 411
+        indent: 3
+        parameters: []
+      - !ruby/object:RPG::EventCommand
+        code: 355
+        indent: 4
+        parameters:
+        - Zenith::ArenaSequence.announce_heal
+      - !ruby/object:RPG::EventCommand
+        code: 209
+        indent: 4
+        parameters:
+        - 20
+        - !ruby/object:RPG::MoveRoute
+          list:
+          - !ruby/object:RPG::MoveCommand
+            code: 1
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 2
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 2
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 0
+            parameters: []
+          repeat: false
+          skippable: true
+      - !ruby/object:RPG::EventCommand
+        code: 210
+        indent: 4
+        parameters: []
+      - !ruby/object:RPG::EventCommand
+        code: 355
+        indent: 4
+        parameters:
+        - Zenith::ArenaSequence.flash_tone(-255, -255, -255, 0, 10)
+      - !ruby/object:RPG::EventCommand
+        code: 106
+        indent: 4
+        parameters:
+        - 20
+      - !ruby/object:RPG::EventCommand
+        code: 249
+        indent: 4
+        parameters:
+        - !ruby/object:RPG::AudioFile
+          name: ROSA_HealPokemon
+          pitch: 100
+          volume: 100
+      - !ruby/object:RPG::EventCommand
+        code: 106
+        indent: 4
+        parameters:
+        - 60
+      - !ruby/object:RPG::EventCommand
+        code: 106
+        indent: 4
+        parameters:
+        - 20
+      - !ruby/object:RPG::EventCommand
+        code: 355
+        indent: 4
+        parameters:
+        - Zenith::ArenaSequence.apply_heal
+      - !ruby/object:RPG::EventCommand
+        code: 355
+        indent: 4
+        parameters:
+        - Zenith::ArenaSequence.flash_tone(0, 0, 0, 0, 10)
+      - !ruby/object:RPG::EventCommand
+        code: 209
+        indent: 4
+        parameters:
+        - 20
+        - !ruby/object:RPG::MoveRoute
+          list:
+          - !ruby/object:RPG::MoveCommand
+            code: 3
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 3
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 4
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 0
+            parameters: []
+          repeat: false
+          skippable: true
+      - !ruby/object:RPG::EventCommand
+        code: 210
+        indent: 4
+        parameters: []
+      - !ruby/object:RPG::EventCommand
+        code: 209
+        indent: 4
+        parameters:
+        - 20
+        - !ruby/object:RPG::MoveRoute
+          list:
+          - !ruby/object:RPG::MoveCommand
+            code: 16
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 0
+            parameters: []
+          repeat: false
+          skippable: true
+      - !ruby/object:RPG::EventCommand
+        code: 210
+        indent: 4
+        parameters: []
+      - !ruby/object:RPG::EventCommand
+        code: 355
+        indent: 4
+        parameters:
+        - Zenith::ArenaSequence.maybe_organizer_tangent
+      - !ruby/object:RPG::EventCommand
+        code: 355
+        indent: 4
+        parameters:
+        - Zenith::ArenaSequence.announce_continue_choice
+      - !ruby/object:RPG::EventCommand
+        code: 111
+        indent: 4
+        parameters:
+        - 12
+        - Zenith::ArenaSequence.ask_continue
+      - !ruby/object:RPG::EventCommand
+        code: 0
+        indent: 5
+        parameters: []
+      - !ruby/object:RPG::EventCommand
+        code: 411
+        indent: 4
+        parameters: []
+      - !ruby/object:RPG::EventCommand
+        code: 355
+        indent: 5
+        parameters:
+        - Zenith::ArenaSequence.assistant_pause_exit
+      - !ruby/object:RPG::EventCommand
+        code: 209
+        indent: 5
+        parameters:
+        - 20
+        - !ruby/object:RPG::MoveRoute
+          list:
+          - !ruby/object:RPG::MoveCommand
+            code: 1
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 3
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 3
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 3
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 3
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 3
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 3
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 3
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 3
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 3
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 3
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 3
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 3
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 3
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 0
+            parameters: []
+          repeat: false
+          skippable: true
+      - !ruby/object:RPG::EventCommand
+        code: 210
+        indent: 5
+        parameters: []
+      - !ruby/object:RPG::EventCommand
+        code: 355
+        indent: 5
+        parameters:
+        - Zenith::ArenaSequence.hide_assistant
+      - !ruby/object:RPG::EventCommand
+        code: 113
+        indent: 5
+        parameters: []
+      - !ruby/object:RPG::EventCommand
+        code: 0
+        indent: 5
+        parameters: []
+      - !ruby/object:RPG::EventCommand
+        code: 412
+        indent: 4
+        parameters: []
+      - !ruby/object:RPG::EventCommand
+        code: 412
+        indent: 3
+        parameters: []
+      - !ruby/object:RPG::EventCommand
+        code: 412
+        indent: 2
+        parameters: []
+      - !ruby/object:RPG::EventCommand
+        code: 413
+        indent: 1
+        parameters: []
+      - !ruby/object:RPG::EventCommand
+        code: 411
+        indent: 0
+        parameters: []
+      - !ruby/object:RPG::EventCommand
+        code: 111
+        indent: 1
+        parameters:
+        - 12
+        - Zenith::Organizer.outcome == :resume
+      - !ruby/object:RPG::EventCommand
+        code: 201
+        indent: 2
+        parameters:
+        - 0
+        - 76
+        - 72
+        - 11
+        - 6
+        - 0
+      - !ruby/object:RPG::EventCommand
+        code: 355
+        indent: 2
+        parameters:
+        - Zenith::ArenaSequence.resume_welcome
+      - !ruby/object:RPG::EventCommand
+        code: 112
+        indent: 2
+        parameters: []
+      - !ruby/object:RPG::EventCommand
+        code: 111
+        indent: 3
+        parameters:
+        - 12
+        - Zenith::ArenaSequence.quick_mode?
+      - !ruby/object:RPG::EventCommand
+        code: 355
+        indent: 4
+        parameters:
+        - Zenith::ArenaSequence.prepare_challenger_quick
+      - !ruby/object:RPG::EventCommand
+        code: 106
+        indent: 4
+        parameters:
+        - 10
+      - !ruby/object:RPG::EventCommand
+        code: 355
+        indent: 4
+        parameters:
+        - Zenith::ArenaSequence.apply_trainer_sprite
+      - !ruby/object:RPG::EventCommand
+        code: 209
+        indent: 4
+        parameters:
+        - 21
+        - !ruby/object:RPG::MoveRoute
+          list:
+          - !ruby/object:RPG::MoveCommand
+            code: 29
+            parameters:
+            - 6
+          - !ruby/object:RPG::MoveCommand
+            code: 2
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 2
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 2
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 2
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 2
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 2
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 2
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 2
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 2
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 29
+            parameters:
+            - 3
+          - !ruby/object:RPG::MoveCommand
+            code: 0
+            parameters: []
+          repeat: false
+          skippable: false
+      - !ruby/object:RPG::EventCommand
+        code: 210
+        indent: 4
+        parameters: []
+      - !ruby/object:RPG::EventCommand
+        code: 355
+        indent: 4
+        parameters:
+        - Zenith::ArenaSequence.run_battle_quick([$game_variables[477], 1].max)
+      - !ruby/object:RPG::EventCommand
+        code: 106
+        indent: 4
+        parameters:
+        - 15
+      - !ruby/object:RPG::EventCommand
+        code: 355
+        indent: 4
+        parameters:
+        - Zenith::ArenaSequence.after_battle_quick
+      - !ruby/object:RPG::EventCommand
+        code: 209
+        indent: 4
+        parameters:
+        - 21
+        - !ruby/object:RPG::MoveRoute
+          list:
+          - !ruby/object:RPG::MoveCommand
+            code: 29
+            parameters:
+            - 6
+          - !ruby/object:RPG::MoveCommand
+            code: 3
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 3
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 3
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 3
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 3
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 3
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 3
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 3
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 3
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 29
+            parameters:
+            - 3
+          - !ruby/object:RPG::MoveCommand
+            code: 0
+            parameters: []
+          repeat: false
+          skippable: false
+      - !ruby/object:RPG::EventCommand
+        code: 210
+        indent: 4
+        parameters: []
+      - !ruby/object:RPG::EventCommand
+        code: 355
+        indent: 4
+        parameters:
+        - Zenith::ArenaSequence.hide_trainer
+      - !ruby/object:RPG::EventCommand
+        code: 111
+        indent: 4
+        parameters:
+        - 1
+        - 477
+        - 0
+        - 0
+        - 0
+      - !ruby/object:RPG::EventCommand
+        code: 355
+        indent: 5
+        parameters:
+        - Zenith::ArenaSequence.defeat_wrapup_quick
+      - !ruby/object:RPG::EventCommand
+        code: 355
+        indent: 5
+        parameters:
+        - Zenith::ArenaSequence.hide_assistant
+      - !ruby/object:RPG::EventCommand
+        code: 113
+        indent: 5
+        parameters: []
+      - !ruby/object:RPG::EventCommand
+        code: 0
+        indent: 5
+        parameters: []
+      - !ruby/object:RPG::EventCommand
+        code: 411
+        indent: 4
+        parameters: []
+      - !ruby/object:RPG::EventCommand
+        code: 355
+        indent: 5
+        parameters:
+        - Zenith::ArenaSequence.silent_heal
+      - !ruby/object:RPG::EventCommand
+        code: 111
+        indent: 5
+        parameters:
+        - 12
+        - Zenith::ArenaSequence.ask_continue
+      - !ruby/object:RPG::EventCommand
+        code: 0
+        indent: 6
+        parameters: []
+      - !ruby/object:RPG::EventCommand
+        code: 411
+        indent: 5
+        parameters: []
+      - !ruby/object:RPG::EventCommand
+        code: 355
+        indent: 6
+        parameters:
+        - Zenith::ArenaSequence.assistant_pause_quick
+      - !ruby/object:RPG::EventCommand
+        code: 355
+        indent: 6
+        parameters:
+        - Zenith::ArenaSequence.hide_assistant
+      - !ruby/object:RPG::EventCommand
+        code: 113
+        indent: 6
+        parameters: []
+      - !ruby/object:RPG::EventCommand
+        code: 0
+        indent: 6
+        parameters: []
+      - !ruby/object:RPG::EventCommand
+        code: 412
+        indent: 5
+        parameters: []
+      - !ruby/object:RPG::EventCommand
+        code: 412
+        indent: 4
+        parameters: []
+      - !ruby/object:RPG::EventCommand
+        code: 411
+        indent: 3
+        parameters: []
+      - !ruby/object:RPG::EventCommand
+        code: 355
+        indent: 4
+        parameters:
+        - Zenith::ArenaSequence.prepare_challenger
+      - !ruby/object:RPG::EventCommand
+        code: 106
+        indent: 4
+        parameters:
+        - 15
+      - !ruby/object:RPG::EventCommand
+        code: 355
+        indent: 4
+        parameters:
+        - Zenith::ArenaSequence.apply_trainer_sprite
+      - !ruby/object:RPG::EventCommand
+        code: 209
+        indent: 4
+        parameters:
+        - 21
+        - !ruby/object:RPG::MoveRoute
+          list:
+          - !ruby/object:RPG::MoveCommand
+            code: 2
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 2
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 2
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 2
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 2
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 2
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 2
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 2
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 2
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 0
+            parameters: []
+          repeat: false
+          skippable: false
+      - !ruby/object:RPG::EventCommand
+        code: 210
+        indent: 4
+        parameters: []
+      - !ruby/object:RPG::EventCommand
+        code: 106
+        indent: 4
+        parameters:
+        - 15
+      - !ruby/object:RPG::EventCommand
+        code: 355
+        indent: 4
+        parameters:
+        - Zenith::ArenaSequence.run_battle([$game_variables[477], 1].max)
+      - !ruby/object:RPG::EventCommand
+        code: 106
+        indent: 4
+        parameters:
+        - 15
+      - !ruby/object:RPG::EventCommand
+        code: 355
+        indent: 4
+        parameters:
+        - Zenith::ArenaSequence.after_battle
+      - !ruby/object:RPG::EventCommand
+        code: 209
+        indent: 4
+        parameters:
+        - 21
+        - !ruby/object:RPG::MoveRoute
+          list:
+          - !ruby/object:RPG::MoveCommand
+            code: 3
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 3
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 3
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 3
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 3
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 3
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 3
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 3
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 3
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 0
+            parameters: []
+          repeat: false
+          skippable: false
+      - !ruby/object:RPG::EventCommand
+        code: 210
+        indent: 4
+        parameters: []
+      - !ruby/object:RPG::EventCommand
+        code: 355
+        indent: 4
+        parameters:
+        - Zenith::ArenaSequence.hide_trainer
+      - !ruby/object:RPG::EventCommand
+        code: 111
+        indent: 4
+        parameters:
+        - 1
+        - 477
+        - 0
+        - 0
+        - 0
+      - !ruby/object:RPG::EventCommand
+        code: 355
+        indent: 5
+        parameters:
+        - Zenith::ArenaSequence.defeat_wrapup
+      - !ruby/object:RPG::EventCommand
+        code: 209
+        indent: 5
+        parameters:
+        - 20
+        - !ruby/object:RPG::MoveRoute
+          list:
+          - !ruby/object:RPG::MoveCommand
+            code: 1
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 3
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 3
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 3
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 3
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 3
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 3
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 3
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 3
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 3
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 3
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 3
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 3
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 3
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 0
+            parameters: []
+          repeat: false
+          skippable: true
+      - !ruby/object:RPG::EventCommand
+        code: 210
+        indent: 5
+        parameters: []
+      - !ruby/object:RPG::EventCommand
+        code: 355
+        indent: 5
+        parameters:
+        - Zenith::ArenaSequence.hide_assistant
+      - !ruby/object:RPG::EventCommand
+        code: 113
+        indent: 5
+        parameters: []
+      - !ruby/object:RPG::EventCommand
+        code: 0
+        indent: 5
+        parameters: []
+      - !ruby/object:RPG::EventCommand
+        code: 411
+        indent: 4
+        parameters: []
+      - !ruby/object:RPG::EventCommand
+        code: 355
+        indent: 5
+        parameters:
+        - Zenith::ArenaSequence.announce_heal
+      - !ruby/object:RPG::EventCommand
+        code: 209
+        indent: 5
+        parameters:
+        - 20
+        - !ruby/object:RPG::MoveRoute
+          list:
+          - !ruby/object:RPG::MoveCommand
+            code: 1
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 2
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 2
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 0
+            parameters: []
+          repeat: false
+          skippable: true
+      - !ruby/object:RPG::EventCommand
+        code: 210
+        indent: 5
+        parameters: []
+      - !ruby/object:RPG::EventCommand
+        code: 355
+        indent: 5
+        parameters:
+        - Zenith::ArenaSequence.flash_tone(-255, -255, -255, 0, 10)
+      - !ruby/object:RPG::EventCommand
+        code: 106
+        indent: 5
+        parameters:
+        - 20
+      - !ruby/object:RPG::EventCommand
+        code: 249
+        indent: 5
+        parameters:
+        - !ruby/object:RPG::AudioFile
+          name: ROSA_HealPokemon
+          pitch: 100
+          volume: 100
+      - !ruby/object:RPG::EventCommand
+        code: 106
+        indent: 5
+        parameters:
+        - 60
+      - !ruby/object:RPG::EventCommand
+        code: 106
+        indent: 5
+        parameters:
+        - 20
+      - !ruby/object:RPG::EventCommand
+        code: 355
+        indent: 5
+        parameters:
+        - Zenith::ArenaSequence.apply_heal
+      - !ruby/object:RPG::EventCommand
+        code: 355
+        indent: 5
+        parameters:
+        - Zenith::ArenaSequence.flash_tone(0, 0, 0, 0, 10)
+      - !ruby/object:RPG::EventCommand
+        code: 209
+        indent: 5
+        parameters:
+        - 20
+        - !ruby/object:RPG::MoveRoute
+          list:
+          - !ruby/object:RPG::MoveCommand
+            code: 3
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 3
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 4
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 0
+            parameters: []
+          repeat: false
+          skippable: true
+      - !ruby/object:RPG::EventCommand
+        code: 210
+        indent: 5
+        parameters: []
+      - !ruby/object:RPG::EventCommand
+        code: 209
+        indent: 5
+        parameters:
+        - 20
+        - !ruby/object:RPG::MoveRoute
+          list:
+          - !ruby/object:RPG::MoveCommand
+            code: 16
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 0
+            parameters: []
+          repeat: false
+          skippable: true
+      - !ruby/object:RPG::EventCommand
+        code: 210
+        indent: 5
+        parameters: []
+      - !ruby/object:RPG::EventCommand
+        code: 355
+        indent: 5
+        parameters:
+        - Zenith::ArenaSequence.maybe_organizer_tangent
+      - !ruby/object:RPG::EventCommand
+        code: 355
+        indent: 5
+        parameters:
+        - Zenith::ArenaSequence.announce_continue_choice
+      - !ruby/object:RPG::EventCommand
+        code: 111
+        indent: 5
+        parameters:
+        - 12
+        - Zenith::ArenaSequence.ask_continue
+      - !ruby/object:RPG::EventCommand
+        code: 0
+        indent: 6
+        parameters: []
+      - !ruby/object:RPG::EventCommand
+        code: 411
+        indent: 5
+        parameters: []
+      - !ruby/object:RPG::EventCommand
+        code: 355
+        indent: 6
+        parameters:
+        - Zenith::ArenaSequence.assistant_pause_exit
+      - !ruby/object:RPG::EventCommand
+        code: 209
+        indent: 6
+        parameters:
+        - 20
+        - !ruby/object:RPG::MoveRoute
+          list:
+          - !ruby/object:RPG::MoveCommand
+            code: 1
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 3
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 3
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 3
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 3
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 3
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 3
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 3
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 3
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 3
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 3
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 3
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 3
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 3
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 0
+            parameters: []
+          repeat: false
+          skippable: true
+      - !ruby/object:RPG::EventCommand
+        code: 210
+        indent: 6
+        parameters: []
+      - !ruby/object:RPG::EventCommand
+        code: 355
+        indent: 6
+        parameters:
+        - Zenith::ArenaSequence.hide_assistant
+      - !ruby/object:RPG::EventCommand
+        code: 113
+        indent: 6
+        parameters: []
+      - !ruby/object:RPG::EventCommand
+        code: 0
+        indent: 6
+        parameters: []
+      - !ruby/object:RPG::EventCommand
+        code: 412
+        indent: 5
+        parameters: []
+      - !ruby/object:RPG::EventCommand
+        code: 412
+        indent: 4
+        parameters: []
+      - !ruby/object:RPG::EventCommand
+        code: 412
+        indent: 3
+        parameters: []
+      - !ruby/object:RPG::EventCommand
+        code: 413
+        indent: 2
+        parameters: []
+      - !ruby/object:RPG::EventCommand
+        code: 412
+        indent: 1
+        parameters: []
+      - !ruby/object:RPG::EventCommand
+        code: 412
+        indent: 0
+        parameters: []
+      - !ruby/object:RPG::EventCommand
+        code: 0
+        indent: 0
+        parameters: []
+      move_frequency: 3
+      move_route: !ruby/object:RPG::MoveRoute
+        list:
+        - !ruby/object:RPG::MoveCommand
+          code: 0
+          parameters: []
+        repeat: true
+        skippable: false
+      move_speed: 3
+      move_type: 0
+      step_anime: false
+      through: false
+      trigger: 0
+      walk_anime: true
+    x: 53
+    y: 4
+  12: !ruby/object:RPG::Event
+    id: 12
+    name: Assistante du Zenith
+    pages:
+    - !ruby/object:RPG::Event::Page
+      always_on_top: false
+      condition: !ruby/object:RPG::Event::Page::Condition
+        self_switch_ch: A
+        self_switch_valid: false
+        switch1_id: 1
+        switch1_valid: false
+        switch2_id: 1
+        switch2_valid: false
+        variable_id: 1
+        variable_valid: false
+        variable_value: 0
+      direction_fix: false
+      graphic: !ruby/object:RPG::Event::Page::Graphic
+        blend_type: 0
+        character_hue: 0
+        character_name: ''
+        direction: 2
+        opacity: 255
+        pattern: 0
+        tile_id: 0
+      list:
+      - !ruby/object:RPG::EventCommand
+        code: 0
+        indent: 0
+        parameters: []
+      move_frequency: 3
+      move_route: !ruby/object:RPG::MoveRoute
+        list:
+        - !ruby/object:RPG::MoveCommand
+          code: 0
+          parameters: []
+        repeat: true
+        skippable: false
+      move_speed: 3
+      move_type: 0
+      step_anime: false
+      through: true
+      trigger: 0
+      walk_anime: true
+    - !ruby/object:RPG::Event::Page
+      always_on_top: false
+      condition: !ruby/object:RPG::Event::Page::Condition
+        self_switch_ch: A
+        self_switch_valid: false
+        switch1_id: 480
+        switch1_valid: true
+        switch2_id: 1
+        switch2_valid: false
+        variable_id: 1
+        variable_valid: false
+        variable_value: 0
+      direction_fix: false
+      graphic: !ruby/object:RPG::Event::Page::Graphic
+        blend_type: 0
+        character_hue: 0
+        character_name: riche_3_walk
+        direction: 8
+        opacity: 255
+        pattern: 0
+        tile_id: 0
+      list:
+      - !ruby/object:RPG::EventCommand
+        code: 0
+        indent: 0
+        parameters: []
+      move_frequency: 3
+      move_route: !ruby/object:RPG::MoveRoute
+        list:
+        - !ruby/object:RPG::MoveCommand
+          code: 0
+          parameters: []
+        repeat: true
+        skippable: false
+      move_speed: 3
+      move_type: 2
+      step_anime: false
+      through: false
+      trigger: 0
+      walk_anime: true
+    x: 53
+    y: 10
+  13: !ruby/object:RPG::Event
+    id: 13
+    name: Boutique du Zenith
+    pages:
+    - !ruby/object:RPG::Event::Page
+      always_on_top: false
+      condition: !ruby/object:RPG::Event::Page::Condition
+        self_switch_ch: A
+        self_switch_valid: false
+        switch1_id: 1
+        switch1_valid: false
+        switch2_id: 1
+        switch2_valid: false
+        variable_id: 1
+        variable_valid: false
+        variable_value: 0
+      direction_fix: false
+      graphic: !ruby/object:RPG::Event::Page::Graphic
+        blend_type: 0
+        character_hue: 0
+        character_name: employee_t2_2_walk
+        direction: 2
+        opacity: 255
+        pattern: 0
+        tile_id: 0
+      list:
+      - !ruby/object:RPG::EventCommand
+        code: 355
+        indent: 0
+        parameters:
+        - Zenith::Shop.open
+      - !ruby/object:RPG::EventCommand
+        code: 0
+        indent: 0
+        parameters: []
+      move_frequency: 3
+      move_route: !ruby/object:RPG::MoveRoute
+        list:
+        - !ruby/object:RPG::MoveCommand
+          code: 0
+          parameters: []
+        repeat: true
+        skippable: false
+      move_speed: 3
+      move_type: 0
+      step_anime: false
+      through: false
+      trigger: 0
+      walk_anime: true
+    x: 50
+    y: 4
   2: !ruby/object:RPG::Event
     id: 2
     name: !binary |-

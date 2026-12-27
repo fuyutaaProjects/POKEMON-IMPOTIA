@@ -61,7 +61,7 @@ load_se: !ruby/object:RPG::AudioFile
   name: select
   pitch: 100
   volume: 80
-magic_number: 98361311
+magic_number: 15144878
 party_members:
 - 1
 save_se: !ruby/object:RPG::AudioFile
@@ -561,7 +561,7 @@ switches:
 - ''
 - ''
 - ''
-- ''
+- zenith_organisateur_rencontre
 - ''
 - ''
 - ''
@@ -1083,8 +1083,8 @@ variables:
 - ''
 - ''
 - ''
-- ''
-- ''
+- zenith_classique_etat
+- zenith_classique_palier
 - ''
 - ''
 - ''

@@ -14,11 +14,18 @@
   scroll_x: 809
   scroll_y: 455
 92: !ruby/object:RPG::MapInfo
-  expanded: false
+  expanded: true
   name: !binary |-
     UGFzc2FnZSBDb3JvdcOnYQ==
-  order: 108
+  order: 110
   parent_id: 0
+  scroll_x: 0
+  scroll_y: 0
+129: !ruby/object:RPG::MapInfo
+  expanded: false
+  name: Red grass hideout
+  order: 112
+  parent_id: 92
   scroll_x: 0
   scroll_y: 0
 37: !ruby/object:RPG::MapInfo
@@ -39,12 +46,12 @@
 111: !ruby/object:RPG::MapInfo
   expanded: false
   name: Gate North Zephyrion
-  order: 103
+  order: 105
   parent_id: 93
   scroll_x: 0
   scroll_y: 0
 56: !ruby/object:RPG::MapInfo
-  expanded: false
+  expanded: true
   name: Verdentia
   order: 57
   parent_id: 0
@@ -54,8 +61,15 @@
   expanded: false
   name: !binary |-
     WsOpcGh5cmlvbg==
-  order: 100
+  order: 102
   parent_id: 0
+  scroll_x: 0
+  scroll_y: 0
+130: !ruby/object:RPG::MapInfo
+  expanded: false
+  name: Red grass cave
+  order: 111
+  parent_id: 92
   scroll_x: 0
   scroll_y: 0
 19: !ruby/object:RPG::MapInfo
@@ -75,7 +89,7 @@
 112: !ruby/object:RPG::MapInfo
   expanded: false
   name: Gate Left Hibiscus
-  order: 106
+  order: 108
   parent_id: 102
   scroll_x: 0
   scroll_y: 0
@@ -86,7 +100,7 @@
   order: 70
   parent_id: 0
   scroll_x: 809
-  scroll_y: 915
+  scroll_y: 455
 38: !ruby/object:RPG::MapInfo
   expanded: false
   name: !binary |-
@@ -99,8 +113,16 @@
   expanded: false
   name: !binary |-
     UGFzc2FnZSBMaWJlcnTDqQ==
-  order: 110
-  parent_id: 0
+  order: 113
+  parent_id: 92
+  scroll_x: 0
+  scroll_y: 0
+131: !ruby/object:RPG::MapInfo
+  expanded: false
+  name: !binary |-
+    QXLDqG5lIGRlIExhYm91cnNvbA==
+  order: 92
+  parent_id: 60
   scroll_x: 0
   scroll_y: 0
 20: !ruby/object:RPG::MapInfo
@@ -120,7 +142,7 @@
 113: !ruby/object:RPG::MapInfo
   expanded: false
   name: Gate Left Corouca
-  order: 109
+  order: 114
   parent_id: 92
   scroll_x: 0
   scroll_y: 0
@@ -137,14 +159,22 @@
     VmVyZGVudGlhIFBva8Opc2hvcA==
   order: 59
   parent_id: 56
-  scroll_x: 0
-  scroll_y: 0
+  scroll_x: 800
+  scroll_y: 463
 76: !ruby/object:RPG::MapInfo
-  expanded: false
+  expanded: true
   name: !binary |-
     WsOpbml0aA==
   order: 84
   parent_id: 0
+  scroll_x: 0
+  scroll_y: 0
+132: !ruby/object:RPG::MapInfo
+  expanded: false
+  name: !binary |-
+    QXLDqG5lIGRlIExhYm91cnNvbCBTT1VTIFNPTA==
+  order: 93
+  parent_id: 60
   scroll_x: 0
   scroll_y: 0
 21: !ruby/object:RPG::MapInfo
@@ -159,12 +189,12 @@
   name: Oasisville
   order: 25
   parent_id: 0
-  scroll_x: 1208
-  scroll_y: 683
+  scroll_x: 0
+  scroll_y: 0
 95: !ruby/object:RPG::MapInfo
   expanded: false
   name: Bois du Repos
-  order: 111
+  order: 115
   parent_id: 0
   scroll_x: 0
   scroll_y: 0
@@ -174,16 +204,16 @@
     U2FuY3R1YWlyZSBPdWJsacOp
   order: 67
   parent_id: 0
-  scroll_x: 822
-  scroll_y: 833
+  scroll_x: 809
+  scroll_y: 455
 40: !ruby/object:RPG::MapInfo
   expanded: false
   name: !binary |-
     VmVyZGVudGlhIFBva8OpbW9uIENlbnRlcg==
   order: 60
   parent_id: 56
-  scroll_x: 0
-  scroll_y: 0
+  scroll_x: 800
+  scroll_y: 463
 77: !ruby/object:RPG::MapInfo
   expanded: false
   name: Gate South Lumi
@@ -194,7 +224,7 @@
 114: !ruby/object:RPG::MapInfo
   expanded: false
   name: Gate South Soladelle
-  order: 114
+  order: 118
   parent_id: 98
   scroll_x: 0
   scroll_y: 0
@@ -211,12 +241,12 @@
     U2FsbGUgZGUgc8OpY3VyaXTDqSBERUJVR01BUA==
   order: 48
   parent_id: 5
-  scroll_x: 320
-  scroll_y: 320
+  scroll_x: 0
+  scroll_y: 0
 96: !ruby/object:RPG::MapInfo
   expanded: false
   name: Piste Soladelle
-  order: 112
+  order: 116
   parent_id: 0
   scroll_x: 0
   scroll_y: 0
@@ -245,7 +275,7 @@
 115: !ruby/object:RPG::MapInfo
   expanded: false
   name: Mines Zolta
-  order: 94
+  order: 96
   parent_id: 0
   scroll_x: 0
   scroll_y: 0
@@ -257,7 +287,7 @@
   scroll_x: 0
   scroll_y: 0
 60: !ruby/object:RPG::MapInfo
-  expanded: false
+  expanded: true
   name: Laboursol
   order: 88
   parent_id: 0
@@ -266,7 +296,7 @@
 97: !ruby/object:RPG::MapInfo
   expanded: true
   name: Victoria
-  order: 123
+  order: 128
   parent_id: 0
   scroll_x: 0
   scroll_y: 0
@@ -276,15 +306,15 @@
     TXVzw6llIGRlIE1lcm1lc2E=
   order: 44
   parent_id: 43
-  scroll_x: 560
-  scroll_y: 463
+  scroll_x: 0
+  scroll_y: 0
 42: !ruby/object:RPG::MapInfo
   expanded: false
   name: Route 01
   order: 29
   parent_id: 0
-  scroll_x: 809
-  scroll_y: 455
+  scroll_x: 950
+  scroll_y: 751
 79: !ruby/object:RPG::MapInfo
   expanded: false
   name: !binary |-
@@ -296,7 +326,7 @@
 116: !ruby/object:RPG::MapInfo
   expanded: false
   name: Gate Left Teneris
-  order: 118
+  order: 122
   parent_id: 105
   scroll_x: 0
   scroll_y: 0
@@ -313,11 +343,11 @@
   order: 69
   parent_id: 0
   scroll_x: 809
-  scroll_y: 455
+  scroll_y: 1088
 98: !ruby/object:RPG::MapInfo
   expanded: false
   name: Soladelle
-  order: 113
+  order: 117
   parent_id: 0
   scroll_x: 0
   scroll_y: 0
@@ -329,7 +359,7 @@
   scroll_x: 0
   scroll_y: 0
 43: !ruby/object:RPG::MapInfo
-  expanded: true
+  expanded: false
   name: Mermesa
   order: 43
   parent_id: 0
@@ -345,7 +375,7 @@
 117: !ruby/object:RPG::MapInfo
   expanded: false
   name: Gate North Teneris
-  order: 119
+  order: 123
   parent_id: 105
   scroll_x: 0
   scroll_y: 0
@@ -357,16 +387,16 @@
   scroll_x: 0
   scroll_y: 0
 62: !ruby/object:RPG::MapInfo
-  expanded: true
+  expanded: false
   name: Route 05
   order: 82
   parent_id: 0
-  scroll_x: 983
-  scroll_y: 455
+  scroll_x: 0
+  scroll_y: 0
 99: !ruby/object:RPG::MapInfo
   expanded: false
   name: Hill
-  order: 122
+  order: 127
   parent_id: 0
   scroll_x: 0
   scroll_y: 0
@@ -394,7 +424,7 @@
 118: !ruby/object:RPG::MapInfo
   expanded: false
   name: Gate Right Victoria
-  order: 124
+  order: 129
   parent_id: 97
   scroll_x: 0
   scroll_y: 0
@@ -416,7 +446,7 @@
 100: !ruby/object:RPG::MapInfo
   expanded: false
   name: Route Victoire
-  order: 125
+  order: 130
   parent_id: 0
   scroll_x: 0
   scroll_y: 0
@@ -444,7 +474,7 @@
 119: !ruby/object:RPG::MapInfo
   expanded: false
   name: Gate South Le Fisc
-  order: 127
+  order: 132
   parent_id: 101
   scroll_x: 0
   scroll_y: 0
@@ -460,12 +490,12 @@
   name: White Snakes Interiors
   order: 61
   parent_id: 56
-  scroll_x: 0
-  scroll_y: 0
+  scroll_x: 809
+  scroll_y: 455
 101: !ruby/object:RPG::MapInfo
   expanded: false
   name: Le Fisc.
-  order: 126
+  order: 131
   parent_id: 0
   scroll_x: 0
   scroll_y: 0
@@ -503,12 +533,12 @@
     QmFzZSBjYWNow6llIGRlcyBXaGl0ZSBTbmFrZXM=
   order: 62
   parent_id: 56
-  scroll_x: 0
-  scroll_y: 0
+  scroll_x: 809
+  scroll_y: 455
 102: !ruby/object:RPG::MapInfo
   expanded: false
   name: Hibiscus
-  order: 105
+  order: 107
   parent_id: 0
   scroll_x: 0
   scroll_y: 0
@@ -531,8 +561,8 @@
   name: Pochette Album 3
   order: 24
   parent_id: 44
-  scroll_x: 809
-  scroll_y: 455
+  scroll_x: 1600
+  scroll_y: 926
 10: !ruby/object:RPG::MapInfo
   expanded: false
   name: message_test
@@ -551,7 +581,7 @@
 103: !ruby/object:RPG::MapInfo
   expanded: false
   name: ZI de Soladelle
-  order: 115
+  order: 119
   parent_id: 0
   scroll_x: 0
   scroll_y: 0
@@ -568,13 +598,13 @@
     U2FsbGUgZGUgc8OpY3VyaXTDqQ==
   order: 49
   parent_id: 5
-  scroll_x: 320
-  scroll_y: 320
+  scroll_x: 0
+  scroll_y: 0
 122: !ruby/object:RPG::MapInfo
-  expanded: false
+  expanded: true
   name: !binary |-
     RMOpc2VydCBLaXBpaw==
-  order: 120
+  order: 124
   parent_id: 0
   scroll_x: 0
   scroll_y: 0
@@ -590,8 +620,8 @@
   name: Bar Avalons
   order: 33
   parent_id: 33
-  scroll_x: 272
-  scroll_y: 260
+  scroll_x: 480
+  scroll_y: 463
 85: !ruby/object:RPG::MapInfo
   expanded: false
   name: grottes sylveria
@@ -617,7 +647,7 @@
 104: !ruby/object:RPG::MapInfo
   expanded: false
   name: Route 06
-  order: 121
+  order: 126
   parent_id: 0
   scroll_x: 0
   scroll_y: 0
@@ -626,28 +656,28 @@
   name: Musee 4
   order: 47
   parent_id: 5
-  scroll_x: 640
-  scroll_y: 463
+  scroll_x: 0
+  scroll_y: 0
 49: !ruby/object:RPG::MapInfo
   expanded: false
   name: Bar Avalons Etage
   order: 34
   parent_id: 48
-  scroll_x: 272
-  scroll_y: 260
+  scroll_x: 480
+  scroll_y: 463
 86: !ruby/object:RPG::MapInfo
   expanded: false
   name: !binary |-
     QXLDqG5lLWNpbWV0acOocmUgZGUgTHVtaQ==
   order: 83
   parent_id: 62
-  scroll_x: 1973
-  scroll_y: 706
+  scroll_x: 0
+  scroll_y: 0
 123: !ruby/object:RPG::MapInfo
   expanded: false
   name: !binary |-
     WsOpcGh5cmlvbiBIb3VzZSBJbnRlcmlvcnM=
-  order: 102
+  order: 104
   parent_id: 93
   scroll_x: 0
   scroll_y: 0
@@ -656,20 +686,20 @@
   name: trailer map
   order: 21
   parent_id: 44
-  scroll_x: 809
-  scroll_y: 455
+  scroll_x: 0
+  scroll_y: 0
 68: !ruby/object:RPG::MapInfo
   expanded: false
   name: !binary |-
     QXLDqG5lIGRlIFZlcmRlbnRpYQ==
   order: 63
   parent_id: 56
-  scroll_x: 0
-  scroll_y: 0
+  scroll_x: 809
+  scroll_y: 455
 105: !ruby/object:RPG::MapInfo
-  expanded: false
+  expanded: true
   name: Teneris
-  order: 117
+  order: 121
   parent_id: 0
   scroll_x: 0
   scroll_y: 0
@@ -698,7 +728,7 @@
 124: !ruby/object:RPG::MapInfo
   expanded: false
   name: Somegon Interiors Houses
-  order: 97
+  order: 99
   parent_id: 88
   scroll_x: 0
   scroll_y: 0
@@ -714,12 +744,12 @@
   name: tuto layers
   order: 22
   parent_id: 44
-  scroll_x: 809
-  scroll_y: 455
+  scroll_x: 0
+  scroll_y: 0
 106: !ruby/object:RPG::MapInfo
   expanded: false
   name: Ombroises
-  order: 116
+  order: 120
   parent_id: 0
   scroll_x: 0
   scroll_y: 0
@@ -736,11 +766,11 @@
   order: 20
   parent_id: 44
   scroll_x: 480
-  scroll_y: 463
+  scroll_y: 480
 88: !ruby/object:RPG::MapInfo
   expanded: false
   name: Somegon
-  order: 95
+  order: 97
   parent_id: 0
   scroll_x: 0
   scroll_y: 0
@@ -748,7 +778,7 @@
   expanded: false
   name: !binary |-
     U29tZWdvbiBQb2vDqWNlbnRlcg==
-  order: 98
+  order: 100
   parent_id: 88
   scroll_x: 0
   scroll_y: 0
@@ -757,8 +787,8 @@
   name: Port Avalon
   order: 31
   parent_id: 0
-  scroll_x: 809
-  scroll_y: 455
+  scroll_x: 1107
+  scroll_y: 951
 70: !ruby/object:RPG::MapInfo
   expanded: false
   name: offices lumi
@@ -769,8 +799,15 @@
 107: !ruby/object:RPG::MapInfo
   expanded: false
   name: Gate south somegon
-  order: 96
+  order: 98
   parent_id: 88
+  scroll_x: 0
+  scroll_y: 0
+126: !ruby/object:RPG::MapInfo
+  expanded: false
+  name: Laboursol Pokecenter
+  order: 89
+  parent_id: 60
   scroll_x: 0
   scroll_y: 0
 15: !ruby/object:RPG::MapInfo
@@ -787,21 +824,14 @@
   order: 35
   parent_id: 33
   scroll_x: 640
-  scroll_y: 804
+  scroll_y: 463
 89: !ruby/object:RPG::MapInfo
   expanded: false
   name: Test EventEditor RMXP
   order: 23
   parent_id: 44
-  scroll_x: 809
-  scroll_y: 455
-126: !ruby/object:RPG::MapInfo
-  expanded: false
-  name: Laboursol Pokecenter
-  order: 89
-  parent_id: 60
-  scroll_x: 0
-  scroll_y: 0
+  scroll_x: 320
+  scroll_y: 160
 34: !ruby/object:RPG::MapInfo
   expanded: false
   name: SYLVEBRUME
@@ -822,13 +852,13 @@
     WsOpbml0aCBJbnRlcmlvcnM=
   order: 85
   parent_id: 76
-  scroll_x: 0
-  scroll_y: 0
+  scroll_x: 1600
+  scroll_y: 480
 127: !ruby/object:RPG::MapInfo
   expanded: false
   name: !binary |-
     WsOpcGh5cmlvbiBQb2vDqWNlbnRlcg==
-  order: 101
+  order: 103
   parent_id: 93
   scroll_x: 0
   scroll_y: 0
@@ -845,15 +875,15 @@
     UG9rw6lzaG9wIFBB
   order: 36
   parent_id: 33
-  scroll_x: 0
-  scroll_y: 0
+  scroll_x: 320
+  scroll_y: 240
 90: !ruby/object:RPG::MapInfo
   expanded: false
   name: Canal Carpia
-  order: 99
+  order: 101
   parent_id: 0
-  scroll_x: 809
-  scroll_y: 455
+  scroll_x: 0
+  scroll_y: 0
 35: !ruby/object:RPG::MapInfo
   expanded: false
   name: Route 02
@@ -871,8 +901,15 @@
 109: !ruby/object:RPG::MapInfo
   expanded: false
   name: Labo ???
-  order: 93
+  order: 95
   parent_id: 73
+  scroll_x: 0
+  scroll_y: 0
+128: !ruby/object:RPG::MapInfo
+  expanded: false
+  name: Sanctuaire du Fisc
+  order: 125
+  parent_id: 122
   scroll_x: 0
   scroll_y: 0
 17: !ruby/object:RPG::MapInfo
@@ -892,7 +929,7 @@
 91: !ruby/object:RPG::MapInfo
   expanded: false
   name: Prairie Flora
-  order: 107
+  order: 109
   parent_id: 0
   scroll_x: 0
   scroll_y: 0
@@ -901,19 +938,19 @@
   name: verdentia interiors
   order: 58
   parent_id: 56
-  scroll_x: 0
-  scroll_y: 0
+  scroll_x: 809
+  scroll_y: 455
 73: !ruby/object:RPG::MapInfo
-  expanded: false
+  expanded: true
   name: Grotte Gelume
-  order: 92
+  order: 94
   parent_id: 0
   scroll_x: 0
   scroll_y: 0
 110: !ruby/object:RPG::MapInfo
   expanded: false
   name: Gate Left Zephyrion
-  order: 104
+  order: 106
   parent_id: 93
   scroll_x: 0
   scroll_y: 0
