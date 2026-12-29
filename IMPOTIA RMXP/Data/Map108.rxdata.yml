@@ -1,8 +1,8 @@
 --- !ruby/object:RPG::Map
-autoplay_bgm: false
+autoplay_bgm: true
 autoplay_bgs: false
 bgm: !ruby/object:RPG::AudioFile
-  name: ''
+  name: zenith tents
   pitch: 100
   volume: 100
 bgs: !ruby/object:RPG::AudioFile
@@ -20,24 +20,24 @@ data: !ruby/object:Table
     0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 433 434 436 439 442 445 448 448 449 450 453 456 458 433 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
     0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 461 462 463 464 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 433 465 467 436 434 436 434 434 436 434 436 434 436 433 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
     0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 475 476 477 478 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 433 434 465 434 436 434 436 436 434 436 434 465 467 433 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 461 462 463 464 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
-    0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 486 487 488 489 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 433 436 467 465 467 465 467 467 465 467 465 467 436 433 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 475 476 477 478 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
-    0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 419 419 419 419 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 433 467 465 467 465 467 465 465 467 465 467 465 467 433 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 486 487 488 489 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 485 486 487 488 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 433 465 467 465 467 465 467 467 465 467 465 467 436 433 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 475 476 477 478 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 419 419 419 419 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 433 467 465 467 465 467 465 465 467 465 467 465 467 433 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 485 486 487 488 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
     0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 433 434 436 434 436 433 0 0 0 0 0 0 0 0 0 0 0 0 0 0 433 436 434 465 467 465 467 467 465 467 465 434 436 433 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 419 419 419 419 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
-    0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 433 436 434 465 434 433 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 433 433 433 433 419 512 512 419 433 433 433 433 433 0 0 0 0 0 0 0 0 0 0 0 0 0 0 433 434 436 434 436 433 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 433 436 434 465 434 433 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 433 433 433 433 419 510 510 419 433 433 433 433 433 0 0 0 0 0 0 0 0 0 0 0 0 0 0 433 434 436 434 436 433 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
     0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 433 467 465 467 465 433 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 433 433 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 433 436 434 465 434 433 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
     0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 433 465 467 465 434 433 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 433 467 465 467 465 433 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
-    0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 419 512 512 419 433 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 433 465 467 465 467 433 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
-    0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 433 433 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 419 512 512 419 433 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 419 510 510 419 433 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 433 465 467 465 467 433 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 433 433 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 419 510 510 419 433 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
     0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 433 433 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
     0 0 0 0 0 0 0 461 462 463 464 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 461 462 463 464 0 0
     0 0 0 0 0 0 0 475 476 477 478 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 475 476 477 478 0 0
-    0 0 0 0 0 0 0 486 487 488 489 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 486 487 488 489 0 0
+    0 0 0 0 0 0 0 485 486 487 488 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 485 486 487 488 0 0
     0 0 0 0 0 0 0 419 419 419 419 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 419 419 419 419 0 0
     0 0 0 0 0 0 433 434 436 434 436 433 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 433 434 436 434 436 433 0
     0 0 0 0 0 0 433 436 434 465 434 433 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 433 436 434 465 434 433 0
     0 0 0 0 0 0 433 467 465 467 465 433 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 433 467 465 467 465 433 0
     0 0 0 0 0 0 433 465 467 465 467 433 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 433 465 467 465 467 433 0
-    0 0 0 0 0 0 0 419 512 512 419 433 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 419 512 512 419 433 0
+    0 0 0 0 0 0 0 419 510 510 419 433 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 419 510 510 419 433 0
     0 0 0 0 0 0 0 0 433 433 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 433 433 0 0 0
     0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
     0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
@@ -50,25 +50,25 @@ data: !ruby/object:Table
     0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 420 421 423 425 426 427 427 428 429 424 431 432 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
     0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 435 437 440 443 446 446 446 446 451 454 438 459 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
     0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 466 0 468 469 470 470 470 470 471 472 473 474 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
-    0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 479 0 481 482 483 483 483 483 484 485 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
-    0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 490 0 0 0 0 0 0 0 0 0 0 459 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
-    0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 491 493 495 496 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 497 498 0 0 0 0 0 0 0 0 498 497 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
-    0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 499 501 503 504 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 505 506 0 0 0 0 0 0 0 0 506 505 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 491 493 495 496 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
-    0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 509 510 0 459 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 511 0 0 513 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 499 501 503 504 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
-    0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 516 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 517 518 0 519 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
-    0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 520 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
-    0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 511 0 0 513 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
-    0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 511 0 0 513 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 479 0 480 481 482 482 482 482 483 484 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 459 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 489 491 493 494 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 495 496 0 0 0 0 0 0 0 0 496 495 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 497 499 501 502 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 503 504 0 0 0 0 0 0 0 0 504 503 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 489 491 493 494 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 507 508 0 459 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 509 0 0 511 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 497 499 501 502 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 514 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 515 516 0 517 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 518 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 509 0 0 511 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 509 0 0 511 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
     0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
     0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
     0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
     0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
-    0 0 0 0 0 0 0 491 493 495 496 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 491 493 495 496 0 0
-    0 0 0 0 0 0 0 499 501 503 504 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 499 501 503 504 0 0
-    0 0 0 0 0 0 0 529 530 0 459 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 531 532 0 459 0 0
+    0 0 0 0 0 0 0 489 491 493 494 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 489 491 493 494 0 0
+    0 0 0 0 0 0 0 497 499 501 502 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 497 499 501 502 0 0
+    0 0 0 0 0 0 0 527 528 0 459 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 529 530 0 459 0 0
     0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
     0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
-    0 0 0 0 0 0 0 511 0 0 513 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 511 0 0 513 0 0
+    0 0 0 0 0 0 0 509 0 0 511 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 509 0 0 511 0 0
     0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
     0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
     0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
@@ -81,21 +81,21 @@ data: !ruby/object:Table
     0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 422 424 0 0 0 0 411 0 414 422 411 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
     0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 438 441 444 447 447 447 447 452 455 457 460 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
     0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
-    0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 480 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
-    0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
-    0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 492 494 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
-    0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 500 502 459 459 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 507 508 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
-    0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 514 515 459 459 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
     0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
     0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 490 492 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 498 500 459 459 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 505 506 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 512 513 459 459 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
     0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
     0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
     0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
     0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
     0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
     0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
-    0 0 0 0 0 0 0 521 522 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 523 524 0 0 0 0
-    0 0 0 0 0 0 0 525 526 459 459 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 527 528 459 459 0 0
+    0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    0 0 0 0 0 0 0 519 520 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 521 522 0 0 0 0
+    0 0 0 0 0 0 0 523 524 459 459 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 525 526 459 459 0 0
     0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
     0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
     0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
@@ -399,6 +399,202 @@ events:
         tile_id: 0
       list:
       - !ruby/object:RPG::EventCommand
+        code: 111
+        indent: 0
+        parameters:
+        - 1
+        - 131
+        - 0
+        - 1
+        - 1
+      - !ruby/object:RPG::EventCommand
+        code: 231
+        indent: 1
+        parameters:
+        - 1
+        - presentateur scaled
+        - 0
+        - 0
+        - -50
+        - 10
+        - 22
+        - 22
+        - 255
+        - 0
+      - !ruby/object:RPG::EventCommand
+        code: 101
+        indent: 1
+        parameters:
+        - !binary |-
+          OltuYW1lPU1jR3VpbGxdOlByw6lwYXJlIHRvbiDDqXF1aXBlIGF1IFBDLCBldCByZWpvaW5zIGxhIHRlbnRlIGF1IG5vcmQgb3Vlc3QgIQ==
+      - !ruby/object:RPG::EventCommand
+        code: 101
+        indent: 1
+        parameters:
+        - ":[name=McGuill]:Finis tes affaires puis va dormir, les combats commencent
+          demain !"
+      - !ruby/object:RPG::EventCommand
+        code: 235
+        indent: 1
+        parameters:
+        - 1
+      - !ruby/object:RPG::EventCommand
+        code: 115
+        indent: 1
+        parameters: []
+      - !ruby/object:RPG::EventCommand
+        code: 0
+        indent: 1
+        parameters: []
+      - !ruby/object:RPG::EventCommand
+        code: 412
+        indent: 0
+        parameters: []
+      - !ruby/object:RPG::EventCommand
+        code: 111
+        indent: 0
+        parameters:
+        - 12
+        - "$trainer.badge_obtained?(3)"
+      - !ruby/object:RPG::EventCommand
+        code: 231
+        indent: 1
+        parameters:
+        - 1
+        - presentateur scaled
+        - 0
+        - 0
+        - -50
+        - 10
+        - 22
+        - 22
+        - 255
+        - 0
+      - !ruby/object:RPG::EventCommand
+        code: 101
+        indent: 1
+        parameters:
+        - ":[name=McGuill]:Ah, un champion en herbe viens finalement !"
+      - !ruby/object:RPG::EventCommand
+        code: 101
+        indent: 1
+        parameters:
+        - !binary |-
+          OltuYW1lPU1jR3VpbGxdOlByw6lwYXJlIHRvbiDDqXF1aXBlIGF1IFBDLCBldCByZWpvaW5zIGxhIHRlbnRlIGF1IG5vcmQgb3Vlc3QgIQ==
+      - !ruby/object:RPG::EventCommand
+        code: 101
+        indent: 1
+        parameters:
+        - !binary |-
+          OltuYW1lPU1jR3VpbGxdOkVsbGUgZXN0IHJpZW4gcXUnw6AgdG9pICE=
+      - !ruby/object:RPG::EventCommand
+        code: 101
+        indent: 1
+        parameters:
+        - ":[name=McGuill]:Finis tes affaires puis va dormir, les combats commencent
+          demain !"
+      - !ruby/object:RPG::EventCommand
+        code: 235
+        indent: 1
+        parameters:
+        - 1
+      - !ruby/object:RPG::EventCommand
+        code: 122
+        indent: 1
+        parameters:
+        - 131
+        - 131
+        - 0
+        - 0
+        - 1
+      - !ruby/object:RPG::EventCommand
+        code: 0
+        indent: 1
+        parameters: []
+      - !ruby/object:RPG::EventCommand
+        code: 411
+        indent: 0
+        parameters: []
+      - !ruby/object:RPG::EventCommand
+        code: 231
+        indent: 1
+        parameters:
+        - 1
+        - presentateur scaled
+        - 0
+        - 0
+        - -50
+        - 10
+        - 22
+        - 22
+        - 255
+        - 0
+      - !ruby/object:RPG::EventCommand
+        code: 101
+        indent: 1
+        parameters:
+        - !binary |-
+          OltuYW1lPU1jR3VpbGxdOk9oIGplIHZvaXMgY2VwZW5kYW50IHF1ZSB2b3VzIG4nYXZleiBwYXMgbGUgYmFkZ2Ugw6JtZS4uLg==
+      - !ruby/object:RPG::EventCommand
+        code: 101
+        indent: 1
+        parameters:
+        - !binary |-
+          OltuYW1lPU1jR3VpbGxdOlZvdXMgZmVyaWV6IG1pZXV4IGQnYWxsZXIgY29tYmF0dHJlIFl2YXIgY2FyIGV0IG91aSBNZXNkYW1lc2V0IE1lc3NpZXVycywgSWwgeSBhIGRlcyBwb2vDqW1vbnMgZGUgcXVhbGl0w6kgaWNpICE=
+      - !ruby/object:RPG::EventCommand
+        code: 235
+        indent: 1
+        parameters:
+        - 1
+      - !ruby/object:RPG::EventCommand
+        code: 0
+        indent: 1
+        parameters: []
+      - !ruby/object:RPG::EventCommand
+        code: 412
+        indent: 0
+        parameters: []
+      - !ruby/object:RPG::EventCommand
+        code: 0
+        indent: 0
+        parameters: []
+      move_frequency: 3
+      move_route: !ruby/object:RPG::MoveRoute
+        list:
+        - !ruby/object:RPG::MoveCommand
+          code: 0
+          parameters: []
+        repeat: true
+        skippable: false
+      move_speed: 3
+      move_type: 0
+      step_anime: false
+      through: false
+      trigger: 0
+      walk_anime: true
+    - !ruby/object:RPG::Event::Page
+      always_on_top: false
+      condition: !ruby/object:RPG::Event::Page::Condition
+        self_switch_ch: A
+        self_switch_valid: true
+        switch1_id: 1
+        switch1_valid: false
+        switch2_id: 1
+        switch2_valid: false
+        variable_id: 1
+        variable_valid: false
+        variable_value: 0
+      direction_fix: false
+      graphic: !ruby/object:RPG::Event::Page::Graphic
+        blend_type: 0
+        character_hue: 0
+        character_name: presentateur_walk
+        direction: 2
+        opacity: 255
+        pattern: 0
+        tile_id: 0
+      list:
+      - !ruby/object:RPG::EventCommand
         code: 355
         indent: 0
         parameters:
@@ -421,6 +617,10 @@ events:
         parameters:
         - 20
       - !ruby/object:RPG::EventCommand
+        code: 0
+        indent: 2
+        parameters: []
+      - !ruby/object:RPG::EventCommand
         code: 411
         indent: 1
         parameters: []
@@ -434,6 +634,10 @@ events:
         indent: 2
         parameters:
         - Zenith::Organizer.follow_me
+      - !ruby/object:RPG::EventCommand
+        code: 0
+        indent: 2
+        parameters: []
       - !ruby/object:RPG::EventCommand
         code: 412
         indent: 1
@@ -485,38 +689,38 @@ events:
         - 21
         - !ruby/object:RPG::MoveRoute
           list:
-          - !ruby/object:RPG::MoveCommand
+          - &1 !ruby/object:RPG::MoveCommand
             code: 29
             parameters:
             - 6
-          - !ruby/object:RPG::MoveCommand
+          - &2 !ruby/object:RPG::MoveCommand
             code: 2
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &3 !ruby/object:RPG::MoveCommand
             code: 2
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &4 !ruby/object:RPG::MoveCommand
             code: 2
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &5 !ruby/object:RPG::MoveCommand
             code: 2
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &6 !ruby/object:RPG::MoveCommand
             code: 2
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &7 !ruby/object:RPG::MoveCommand
             code: 2
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &8 !ruby/object:RPG::MoveCommand
             code: 2
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &9 !ruby/object:RPG::MoveCommand
             code: 2
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &10 !ruby/object:RPG::MoveCommand
             code: 2
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &11 !ruby/object:RPG::MoveCommand
             code: 29
             parameters:
             - 3
@@ -525,6 +729,61 @@ events:
             parameters: []
           repeat: false
           skippable: false
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 3
+        parameters:
+        - *1
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 3
+        parameters:
+        - *2
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 3
+        parameters:
+        - *3
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 3
+        parameters:
+        - *4
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 3
+        parameters:
+        - *5
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 3
+        parameters:
+        - *6
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 3
+        parameters:
+        - *7
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 3
+        parameters:
+        - *8
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 3
+        parameters:
+        - *9
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 3
+        parameters:
+        - *10
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 3
+        parameters:
+        - *11
       - !ruby/object:RPG::EventCommand
         code: 210
         indent: 3
@@ -551,38 +810,38 @@ events:
         - 21
         - !ruby/object:RPG::MoveRoute
           list:
-          - !ruby/object:RPG::MoveCommand
+          - &12 !ruby/object:RPG::MoveCommand
             code: 29
             parameters:
             - 6
-          - !ruby/object:RPG::MoveCommand
+          - &13 !ruby/object:RPG::MoveCommand
             code: 3
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &14 !ruby/object:RPG::MoveCommand
             code: 3
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &15 !ruby/object:RPG::MoveCommand
             code: 3
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &16 !ruby/object:RPG::MoveCommand
             code: 3
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &17 !ruby/object:RPG::MoveCommand
             code: 3
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &18 !ruby/object:RPG::MoveCommand
             code: 3
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &19 !ruby/object:RPG::MoveCommand
             code: 3
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &20 !ruby/object:RPG::MoveCommand
             code: 3
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &21 !ruby/object:RPG::MoveCommand
             code: 3
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &22 !ruby/object:RPG::MoveCommand
             code: 29
             parameters:
             - 3
@@ -591,6 +850,61 @@ events:
             parameters: []
           repeat: false
           skippable: false
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 3
+        parameters:
+        - *12
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 3
+        parameters:
+        - *13
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 3
+        parameters:
+        - *14
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 3
+        parameters:
+        - *15
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 3
+        parameters:
+        - *16
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 3
+        parameters:
+        - *17
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 3
+        parameters:
+        - *18
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 3
+        parameters:
+        - *19
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 3
+        parameters:
+        - *20
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 3
+        parameters:
+        - *21
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 3
+        parameters:
+        - *22
       - !ruby/object:RPG::EventCommand
         code: 210
         indent: 3
@@ -673,7 +987,15 @@ events:
         indent: 4
         parameters: []
       - !ruby/object:RPG::EventCommand
+        code: 0
+        indent: 4
+        parameters: []
+      - !ruby/object:RPG::EventCommand
         code: 412
+        indent: 3
+        parameters: []
+      - !ruby/object:RPG::EventCommand
+        code: 0
         indent: 3
         parameters: []
       - !ruby/object:RPG::EventCommand
@@ -702,31 +1024,31 @@ events:
         - 21
         - !ruby/object:RPG::MoveRoute
           list:
-          - !ruby/object:RPG::MoveCommand
+          - &23 !ruby/object:RPG::MoveCommand
             code: 2
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &24 !ruby/object:RPG::MoveCommand
             code: 2
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &25 !ruby/object:RPG::MoveCommand
             code: 2
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &26 !ruby/object:RPG::MoveCommand
             code: 2
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &27 !ruby/object:RPG::MoveCommand
             code: 2
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &28 !ruby/object:RPG::MoveCommand
             code: 2
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &29 !ruby/object:RPG::MoveCommand
             code: 2
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &30 !ruby/object:RPG::MoveCommand
             code: 2
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &31 !ruby/object:RPG::MoveCommand
             code: 2
             parameters: []
           - !ruby/object:RPG::MoveCommand
@@ -734,6 +1056,51 @@ events:
             parameters: []
           repeat: false
           skippable: false
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 3
+        parameters:
+        - *23
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 3
+        parameters:
+        - *24
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 3
+        parameters:
+        - *25
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 3
+        parameters:
+        - *26
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 3
+        parameters:
+        - *27
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 3
+        parameters:
+        - *28
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 3
+        parameters:
+        - *29
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 3
+        parameters:
+        - *30
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 3
+        parameters:
+        - *31
       - !ruby/object:RPG::EventCommand
         code: 210
         indent: 3
@@ -765,31 +1132,31 @@ events:
         - 21
         - !ruby/object:RPG::MoveRoute
           list:
-          - !ruby/object:RPG::MoveCommand
+          - &32 !ruby/object:RPG::MoveCommand
             code: 3
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &33 !ruby/object:RPG::MoveCommand
             code: 3
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &34 !ruby/object:RPG::MoveCommand
             code: 3
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &35 !ruby/object:RPG::MoveCommand
             code: 3
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &36 !ruby/object:RPG::MoveCommand
             code: 3
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &37 !ruby/object:RPG::MoveCommand
             code: 3
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &38 !ruby/object:RPG::MoveCommand
             code: 3
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &39 !ruby/object:RPG::MoveCommand
             code: 3
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &40 !ruby/object:RPG::MoveCommand
             code: 3
             parameters: []
           - !ruby/object:RPG::MoveCommand
@@ -797,6 +1164,51 @@ events:
             parameters: []
           repeat: false
           skippable: false
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 3
+        parameters:
+        - *32
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 3
+        parameters:
+        - *33
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 3
+        parameters:
+        - *34
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 3
+        parameters:
+        - *35
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 3
+        parameters:
+        - *36
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 3
+        parameters:
+        - *37
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 3
+        parameters:
+        - *38
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 3
+        parameters:
+        - *39
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 3
+        parameters:
+        - *40
       - !ruby/object:RPG::EventCommand
         code: 210
         indent: 3
@@ -827,46 +1239,46 @@ events:
         - 20
         - !ruby/object:RPG::MoveRoute
           list:
-          - !ruby/object:RPG::MoveCommand
+          - &41 !ruby/object:RPG::MoveCommand
             code: 1
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &42 !ruby/object:RPG::MoveCommand
             code: 3
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &43 !ruby/object:RPG::MoveCommand
             code: 3
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &44 !ruby/object:RPG::MoveCommand
             code: 3
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &45 !ruby/object:RPG::MoveCommand
             code: 3
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &46 !ruby/object:RPG::MoveCommand
             code: 3
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &47 !ruby/object:RPG::MoveCommand
             code: 3
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &48 !ruby/object:RPG::MoveCommand
             code: 3
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &49 !ruby/object:RPG::MoveCommand
             code: 3
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &50 !ruby/object:RPG::MoveCommand
             code: 3
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &51 !ruby/object:RPG::MoveCommand
             code: 3
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &52 !ruby/object:RPG::MoveCommand
             code: 3
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &53 !ruby/object:RPG::MoveCommand
             code: 3
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &54 !ruby/object:RPG::MoveCommand
             code: 3
             parameters: []
           - !ruby/object:RPG::MoveCommand
@@ -874,6 +1286,76 @@ events:
             parameters: []
           repeat: false
           skippable: true
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 4
+        parameters:
+        - *41
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 4
+        parameters:
+        - *42
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 4
+        parameters:
+        - *43
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 4
+        parameters:
+        - *44
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 4
+        parameters:
+        - *45
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 4
+        parameters:
+        - *46
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 4
+        parameters:
+        - *47
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 4
+        parameters:
+        - *48
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 4
+        parameters:
+        - *49
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 4
+        parameters:
+        - *50
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 4
+        parameters:
+        - *51
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 4
+        parameters:
+        - *52
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 4
+        parameters:
+        - *53
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 4
+        parameters:
+        - *54
       - !ruby/object:RPG::EventCommand
         code: 210
         indent: 4
@@ -907,13 +1389,13 @@ events:
         - 20
         - !ruby/object:RPG::MoveRoute
           list:
-          - !ruby/object:RPG::MoveCommand
+          - &55 !ruby/object:RPG::MoveCommand
             code: 1
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &56 !ruby/object:RPG::MoveCommand
             code: 2
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &57 !ruby/object:RPG::MoveCommand
             code: 2
             parameters: []
           - !ruby/object:RPG::MoveCommand
@@ -921,6 +1403,21 @@ events:
             parameters: []
           repeat: false
           skippable: true
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 4
+        parameters:
+        - *55
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 4
+        parameters:
+        - *56
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 4
+        parameters:
+        - *57
       - !ruby/object:RPG::EventCommand
         code: 210
         indent: 4
@@ -970,13 +1467,13 @@ events:
         - 20
         - !ruby/object:RPG::MoveRoute
           list:
-          - !ruby/object:RPG::MoveCommand
+          - &58 !ruby/object:RPG::MoveCommand
             code: 3
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &59 !ruby/object:RPG::MoveCommand
             code: 3
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &60 !ruby/object:RPG::MoveCommand
             code: 4
             parameters: []
           - !ruby/object:RPG::MoveCommand
@@ -984,6 +1481,21 @@ events:
             parameters: []
           repeat: false
           skippable: true
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 4
+        parameters:
+        - *58
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 4
+        parameters:
+        - *59
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 4
+        parameters:
+        - *60
       - !ruby/object:RPG::EventCommand
         code: 210
         indent: 4
@@ -995,7 +1507,7 @@ events:
         - 20
         - !ruby/object:RPG::MoveRoute
           list:
-          - !ruby/object:RPG::MoveCommand
+          - &61 !ruby/object:RPG::MoveCommand
             code: 16
             parameters: []
           - !ruby/object:RPG::MoveCommand
@@ -1003,6 +1515,11 @@ events:
             parameters: []
           repeat: false
           skippable: true
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 4
+        parameters:
+        - *61
       - !ruby/object:RPG::EventCommand
         code: 210
         indent: 4
@@ -1043,46 +1560,46 @@ events:
         - 20
         - !ruby/object:RPG::MoveRoute
           list:
-          - !ruby/object:RPG::MoveCommand
+          - &62 !ruby/object:RPG::MoveCommand
             code: 1
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &63 !ruby/object:RPG::MoveCommand
             code: 3
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &64 !ruby/object:RPG::MoveCommand
             code: 3
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &65 !ruby/object:RPG::MoveCommand
             code: 3
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &66 !ruby/object:RPG::MoveCommand
             code: 3
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &67 !ruby/object:RPG::MoveCommand
             code: 3
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &68 !ruby/object:RPG::MoveCommand
             code: 3
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &69 !ruby/object:RPG::MoveCommand
             code: 3
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &70 !ruby/object:RPG::MoveCommand
             code: 3
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &71 !ruby/object:RPG::MoveCommand
             code: 3
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &72 !ruby/object:RPG::MoveCommand
             code: 3
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &73 !ruby/object:RPG::MoveCommand
             code: 3
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &74 !ruby/object:RPG::MoveCommand
             code: 3
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &75 !ruby/object:RPG::MoveCommand
             code: 3
             parameters: []
           - !ruby/object:RPG::MoveCommand
@@ -1090,6 +1607,76 @@ events:
             parameters: []
           repeat: false
           skippable: true
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 5
+        parameters:
+        - *62
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 5
+        parameters:
+        - *63
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 5
+        parameters:
+        - *64
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 5
+        parameters:
+        - *65
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 5
+        parameters:
+        - *66
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 5
+        parameters:
+        - *67
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 5
+        parameters:
+        - *68
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 5
+        parameters:
+        - *69
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 5
+        parameters:
+        - *70
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 5
+        parameters:
+        - *71
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 5
+        parameters:
+        - *72
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 5
+        parameters:
+        - *73
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 5
+        parameters:
+        - *74
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 5
+        parameters:
+        - *75
       - !ruby/object:RPG::EventCommand
         code: 210
         indent: 5
@@ -1112,7 +1699,15 @@ events:
         indent: 4
         parameters: []
       - !ruby/object:RPG::EventCommand
+        code: 0
+        indent: 4
+        parameters: []
+      - !ruby/object:RPG::EventCommand
         code: 412
+        indent: 3
+        parameters: []
+      - !ruby/object:RPG::EventCommand
+        code: 0
         indent: 3
         parameters: []
       - !ruby/object:RPG::EventCommand
@@ -1120,7 +1715,15 @@ events:
         indent: 2
         parameters: []
       - !ruby/object:RPG::EventCommand
+        code: 0
+        indent: 2
+        parameters: []
+      - !ruby/object:RPG::EventCommand
         code: 413
+        indent: 1
+        parameters: []
+      - !ruby/object:RPG::EventCommand
+        code: 0
         indent: 1
         parameters: []
       - !ruby/object:RPG::EventCommand
@@ -1180,38 +1783,38 @@ events:
         - 21
         - !ruby/object:RPG::MoveRoute
           list:
-          - !ruby/object:RPG::MoveCommand
+          - &76 !ruby/object:RPG::MoveCommand
             code: 29
             parameters:
             - 6
-          - !ruby/object:RPG::MoveCommand
+          - &77 !ruby/object:RPG::MoveCommand
             code: 2
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &78 !ruby/object:RPG::MoveCommand
             code: 2
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &79 !ruby/object:RPG::MoveCommand
             code: 2
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &80 !ruby/object:RPG::MoveCommand
             code: 2
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &81 !ruby/object:RPG::MoveCommand
             code: 2
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &82 !ruby/object:RPG::MoveCommand
             code: 2
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &83 !ruby/object:RPG::MoveCommand
             code: 2
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &84 !ruby/object:RPG::MoveCommand
             code: 2
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &85 !ruby/object:RPG::MoveCommand
             code: 2
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &86 !ruby/object:RPG::MoveCommand
             code: 29
             parameters:
             - 3
@@ -1220,6 +1823,61 @@ events:
             parameters: []
           repeat: false
           skippable: false
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 4
+        parameters:
+        - *76
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 4
+        parameters:
+        - *77
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 4
+        parameters:
+        - *78
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 4
+        parameters:
+        - *79
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 4
+        parameters:
+        - *80
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 4
+        parameters:
+        - *81
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 4
+        parameters:
+        - *82
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 4
+        parameters:
+        - *83
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 4
+        parameters:
+        - *84
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 4
+        parameters:
+        - *85
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 4
+        parameters:
+        - *86
       - !ruby/object:RPG::EventCommand
         code: 210
         indent: 4
@@ -1246,38 +1904,38 @@ events:
         - 21
         - !ruby/object:RPG::MoveRoute
           list:
-          - !ruby/object:RPG::MoveCommand
+          - &87 !ruby/object:RPG::MoveCommand
             code: 29
             parameters:
             - 6
-          - !ruby/object:RPG::MoveCommand
+          - &88 !ruby/object:RPG::MoveCommand
             code: 3
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &89 !ruby/object:RPG::MoveCommand
             code: 3
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &90 !ruby/object:RPG::MoveCommand
             code: 3
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &91 !ruby/object:RPG::MoveCommand
             code: 3
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &92 !ruby/object:RPG::MoveCommand
             code: 3
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &93 !ruby/object:RPG::MoveCommand
             code: 3
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &94 !ruby/object:RPG::MoveCommand
             code: 3
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &95 !ruby/object:RPG::MoveCommand
             code: 3
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &96 !ruby/object:RPG::MoveCommand
             code: 3
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &97 !ruby/object:RPG::MoveCommand
             code: 29
             parameters:
             - 3
@@ -1286,6 +1944,61 @@ events:
             parameters: []
           repeat: false
           skippable: false
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 4
+        parameters:
+        - *87
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 4
+        parameters:
+        - *88
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 4
+        parameters:
+        - *89
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 4
+        parameters:
+        - *90
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 4
+        parameters:
+        - *91
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 4
+        parameters:
+        - *92
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 4
+        parameters:
+        - *93
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 4
+        parameters:
+        - *94
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 4
+        parameters:
+        - *95
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 4
+        parameters:
+        - *96
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 4
+        parameters:
+        - *97
       - !ruby/object:RPG::EventCommand
         code: 210
         indent: 4
@@ -1368,7 +2081,15 @@ events:
         indent: 5
         parameters: []
       - !ruby/object:RPG::EventCommand
+        code: 0
+        indent: 5
+        parameters: []
+      - !ruby/object:RPG::EventCommand
         code: 412
+        indent: 4
+        parameters: []
+      - !ruby/object:RPG::EventCommand
+        code: 0
         indent: 4
         parameters: []
       - !ruby/object:RPG::EventCommand
@@ -1397,31 +2118,31 @@ events:
         - 21
         - !ruby/object:RPG::MoveRoute
           list:
-          - !ruby/object:RPG::MoveCommand
+          - &98 !ruby/object:RPG::MoveCommand
             code: 2
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &99 !ruby/object:RPG::MoveCommand
             code: 2
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &100 !ruby/object:RPG::MoveCommand
             code: 2
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &101 !ruby/object:RPG::MoveCommand
             code: 2
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &102 !ruby/object:RPG::MoveCommand
             code: 2
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &103 !ruby/object:RPG::MoveCommand
             code: 2
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &104 !ruby/object:RPG::MoveCommand
             code: 2
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &105 !ruby/object:RPG::MoveCommand
             code: 2
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &106 !ruby/object:RPG::MoveCommand
             code: 2
             parameters: []
           - !ruby/object:RPG::MoveCommand
@@ -1429,6 +2150,51 @@ events:
             parameters: []
           repeat: false
           skippable: false
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 4
+        parameters:
+        - *98
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 4
+        parameters:
+        - *99
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 4
+        parameters:
+        - *100
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 4
+        parameters:
+        - *101
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 4
+        parameters:
+        - *102
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 4
+        parameters:
+        - *103
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 4
+        parameters:
+        - *104
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 4
+        parameters:
+        - *105
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 4
+        parameters:
+        - *106
       - !ruby/object:RPG::EventCommand
         code: 210
         indent: 4
@@ -1460,31 +2226,31 @@ events:
         - 21
         - !ruby/object:RPG::MoveRoute
           list:
-          - !ruby/object:RPG::MoveCommand
+          - &107 !ruby/object:RPG::MoveCommand
             code: 3
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &108 !ruby/object:RPG::MoveCommand
             code: 3
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &109 !ruby/object:RPG::MoveCommand
             code: 3
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &110 !ruby/object:RPG::MoveCommand
             code: 3
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &111 !ruby/object:RPG::MoveCommand
             code: 3
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &112 !ruby/object:RPG::MoveCommand
             code: 3
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &113 !ruby/object:RPG::MoveCommand
             code: 3
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &114 !ruby/object:RPG::MoveCommand
             code: 3
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &115 !ruby/object:RPG::MoveCommand
             code: 3
             parameters: []
           - !ruby/object:RPG::MoveCommand
@@ -1492,6 +2258,51 @@ events:
             parameters: []
           repeat: false
           skippable: false
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 4
+        parameters:
+        - *107
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 4
+        parameters:
+        - *108
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 4
+        parameters:
+        - *109
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 4
+        parameters:
+        - *110
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 4
+        parameters:
+        - *111
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 4
+        parameters:
+        - *112
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 4
+        parameters:
+        - *113
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 4
+        parameters:
+        - *114
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 4
+        parameters:
+        - *115
       - !ruby/object:RPG::EventCommand
         code: 210
         indent: 4
@@ -1522,46 +2333,46 @@ events:
         - 20
         - !ruby/object:RPG::MoveRoute
           list:
-          - !ruby/object:RPG::MoveCommand
+          - &116 !ruby/object:RPG::MoveCommand
             code: 1
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &117 !ruby/object:RPG::MoveCommand
             code: 3
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &118 !ruby/object:RPG::MoveCommand
             code: 3
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &119 !ruby/object:RPG::MoveCommand
             code: 3
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &120 !ruby/object:RPG::MoveCommand
             code: 3
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &121 !ruby/object:RPG::MoveCommand
             code: 3
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &122 !ruby/object:RPG::MoveCommand
             code: 3
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &123 !ruby/object:RPG::MoveCommand
             code: 3
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &124 !ruby/object:RPG::MoveCommand
             code: 3
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &125 !ruby/object:RPG::MoveCommand
             code: 3
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &126 !ruby/object:RPG::MoveCommand
             code: 3
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &127 !ruby/object:RPG::MoveCommand
             code: 3
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &128 !ruby/object:RPG::MoveCommand
             code: 3
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &129 !ruby/object:RPG::MoveCommand
             code: 3
             parameters: []
           - !ruby/object:RPG::MoveCommand
@@ -1569,6 +2380,76 @@ events:
             parameters: []
           repeat: false
           skippable: true
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 5
+        parameters:
+        - *116
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 5
+        parameters:
+        - *117
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 5
+        parameters:
+        - *118
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 5
+        parameters:
+        - *119
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 5
+        parameters:
+        - *120
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 5
+        parameters:
+        - *121
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 5
+        parameters:
+        - *122
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 5
+        parameters:
+        - *123
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 5
+        parameters:
+        - *124
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 5
+        parameters:
+        - *125
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 5
+        parameters:
+        - *126
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 5
+        parameters:
+        - *127
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 5
+        parameters:
+        - *128
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 5
+        parameters:
+        - *129
       - !ruby/object:RPG::EventCommand
         code: 210
         indent: 5
@@ -1602,13 +2483,13 @@ events:
         - 20
         - !ruby/object:RPG::MoveRoute
           list:
-          - !ruby/object:RPG::MoveCommand
+          - &130 !ruby/object:RPG::MoveCommand
             code: 1
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &131 !ruby/object:RPG::MoveCommand
             code: 2
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &132 !ruby/object:RPG::MoveCommand
             code: 2
             parameters: []
           - !ruby/object:RPG::MoveCommand
@@ -1616,6 +2497,21 @@ events:
             parameters: []
           repeat: false
           skippable: true
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 5
+        parameters:
+        - *130
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 5
+        parameters:
+        - *131
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 5
+        parameters:
+        - *132
       - !ruby/object:RPG::EventCommand
         code: 210
         indent: 5
@@ -1665,13 +2561,13 @@ events:
         - 20
         - !ruby/object:RPG::MoveRoute
           list:
-          - !ruby/object:RPG::MoveCommand
+          - &133 !ruby/object:RPG::MoveCommand
             code: 3
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &134 !ruby/object:RPG::MoveCommand
             code: 3
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &135 !ruby/object:RPG::MoveCommand
             code: 4
             parameters: []
           - !ruby/object:RPG::MoveCommand
@@ -1679,6 +2575,21 @@ events:
             parameters: []
           repeat: false
           skippable: true
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 5
+        parameters:
+        - *133
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 5
+        parameters:
+        - *134
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 5
+        parameters:
+        - *135
       - !ruby/object:RPG::EventCommand
         code: 210
         indent: 5
@@ -1690,7 +2601,7 @@ events:
         - 20
         - !ruby/object:RPG::MoveRoute
           list:
-          - !ruby/object:RPG::MoveCommand
+          - &136 !ruby/object:RPG::MoveCommand
             code: 16
             parameters: []
           - !ruby/object:RPG::MoveCommand
@@ -1698,6 +2609,11 @@ events:
             parameters: []
           repeat: false
           skippable: true
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 5
+        parameters:
+        - *136
       - !ruby/object:RPG::EventCommand
         code: 210
         indent: 5
@@ -1738,46 +2654,46 @@ events:
         - 20
         - !ruby/object:RPG::MoveRoute
           list:
-          - !ruby/object:RPG::MoveCommand
+          - &137 !ruby/object:RPG::MoveCommand
             code: 1
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &138 !ruby/object:RPG::MoveCommand
             code: 3
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &139 !ruby/object:RPG::MoveCommand
             code: 3
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &140 !ruby/object:RPG::MoveCommand
             code: 3
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &141 !ruby/object:RPG::MoveCommand
             code: 3
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &142 !ruby/object:RPG::MoveCommand
             code: 3
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &143 !ruby/object:RPG::MoveCommand
             code: 3
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &144 !ruby/object:RPG::MoveCommand
             code: 3
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &145 !ruby/object:RPG::MoveCommand
             code: 3
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &146 !ruby/object:RPG::MoveCommand
             code: 3
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &147 !ruby/object:RPG::MoveCommand
             code: 3
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &148 !ruby/object:RPG::MoveCommand
             code: 3
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &149 !ruby/object:RPG::MoveCommand
             code: 3
             parameters: []
-          - !ruby/object:RPG::MoveCommand
+          - &150 !ruby/object:RPG::MoveCommand
             code: 3
             parameters: []
           - !ruby/object:RPG::MoveCommand
@@ -1785,6 +2701,76 @@ events:
             parameters: []
           repeat: false
           skippable: true
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 6
+        parameters:
+        - *137
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 6
+        parameters:
+        - *138
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 6
+        parameters:
+        - *139
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 6
+        parameters:
+        - *140
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 6
+        parameters:
+        - *141
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 6
+        parameters:
+        - *142
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 6
+        parameters:
+        - *143
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 6
+        parameters:
+        - *144
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 6
+        parameters:
+        - *145
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 6
+        parameters:
+        - *146
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 6
+        parameters:
+        - *147
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 6
+        parameters:
+        - *148
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 6
+        parameters:
+        - *149
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 6
+        parameters:
+        - *150
       - !ruby/object:RPG::EventCommand
         code: 210
         indent: 6
@@ -1807,7 +2793,15 @@ events:
         indent: 5
         parameters: []
       - !ruby/object:RPG::EventCommand
+        code: 0
+        indent: 5
+        parameters: []
+      - !ruby/object:RPG::EventCommand
         code: 412
+        indent: 4
+        parameters: []
+      - !ruby/object:RPG::EventCommand
+        code: 0
         indent: 4
         parameters: []
       - !ruby/object:RPG::EventCommand
@@ -1815,11 +2809,23 @@ events:
         indent: 3
         parameters: []
       - !ruby/object:RPG::EventCommand
+        code: 0
+        indent: 3
+        parameters: []
+      - !ruby/object:RPG::EventCommand
         code: 413
         indent: 2
         parameters: []
       - !ruby/object:RPG::EventCommand
+        code: 0
+        indent: 2
+        parameters: []
+      - !ruby/object:RPG::EventCommand
         code: 412
+        indent: 1
+        parameters: []
+      - !ruby/object:RPG::EventCommand
+        code: 0
         indent: 1
         parameters: []
       - !ruby/object:RPG::EventCommand
@@ -1959,6 +2965,69 @@ events:
         tile_id: 0
       list:
       - !ruby/object:RPG::EventCommand
+        code: 101
+        indent: 0
+        parameters:
+        - !binary |-
+          Qm9uam91ciwgYmllbnZlbnVlIMOgIGxhIGJvdXRpcXVlIGR1IFrDqW5pdGggISBJY2kgdm91cyBwb3V2ZXogZMOpcGVuc2VyIGxlcyBaUCBnYWduw6lzIGxvcnMgZGVzIHRvdXJub2lzIGRlIGRyZXNzZXVycyBxdWFsaWZpw6lzICE=
+      - !ruby/object:RPG::EventCommand
+        code: 123
+        indent: 0
+        parameters:
+        - A
+        - 0
+      - !ruby/object:RPG::EventCommand
+        code: 355
+        indent: 0
+        parameters:
+        - Zenith::Shop.open
+      - !ruby/object:RPG::EventCommand
+        code: 0
+        indent: 0
+        parameters: []
+      move_frequency: 3
+      move_route: !ruby/object:RPG::MoveRoute
+        list:
+        - !ruby/object:RPG::MoveCommand
+          code: 0
+          parameters: []
+        repeat: true
+        skippable: false
+      move_speed: 3
+      move_type: 0
+      step_anime: false
+      through: false
+      trigger: 0
+      walk_anime: true
+    - !ruby/object:RPG::Event::Page
+      always_on_top: false
+      condition: !ruby/object:RPG::Event::Page::Condition
+        self_switch_ch: A
+        self_switch_valid: true
+        switch1_id: 1
+        switch1_valid: false
+        switch2_id: 1
+        switch2_valid: false
+        variable_id: 1
+        variable_valid: false
+        variable_value: 0
+      direction_fix: false
+      graphic: !ruby/object:RPG::Event::Page::Graphic
+        blend_type: 0
+        character_hue: 0
+        character_name: employee_t2_2_walk
+        direction: 2
+        opacity: 255
+        pattern: 0
+        tile_id: 0
+      list:
+      - !ruby/object:RPG::EventCommand
+        code: 101
+        indent: 0
+        parameters:
+        - !binary |-
+          Qm9uam91ciwgYmllbnZlbnVlIMOgIGxhIGJvdXRpcXVlIGR1IFrDqW5pdGggIQ==
+      - !ruby/object:RPG::EventCommand
         code: 355
         indent: 0
         parameters:
@@ -1983,6 +3052,1288 @@ events:
       walk_anime: true
     x: 50
     y: 4
+  14: !ruby/object:RPG::Event
+    id: 14
+    name: Lit du joueur
+    pages:
+    - !ruby/object:RPG::Event::Page
+      always_on_top: false
+      condition: !ruby/object:RPG::Event::Page::Condition
+        self_switch_ch: A
+        self_switch_valid: false
+        switch1_id: 1
+        switch1_valid: false
+        switch2_id: 1
+        switch2_valid: false
+        variable_id: 1
+        variable_valid: false
+        variable_value: 0
+      direction_fix: false
+      graphic: !ruby/object:RPG::Event::Page::Graphic
+        blend_type: 0
+        character_hue: 0
+        character_name: ''
+        direction: 2
+        opacity: 255
+        pattern: 0
+        tile_id: 0
+      list:
+      - !ruby/object:RPG::EventCommand
+        code: 0
+        indent: 0
+        parameters: []
+      move_frequency: 3
+      move_route: !ruby/object:RPG::MoveRoute
+        list:
+        - !ruby/object:RPG::MoveCommand
+          code: 0
+          parameters: []
+        repeat: true
+        skippable: false
+      move_speed: 3
+      move_type: 0
+      step_anime: false
+      through: false
+      trigger: 0
+      walk_anime: true
+    - !ruby/object:RPG::Event::Page
+      always_on_top: false
+      condition: !ruby/object:RPG::Event::Page::Condition
+        self_switch_ch: A
+        self_switch_valid: false
+        switch1_id: 1
+        switch1_valid: false
+        switch2_id: 1
+        switch2_valid: false
+        variable_id: 131
+        variable_valid: true
+        variable_value: 1
+      direction_fix: false
+      graphic: !ruby/object:RPG::Event::Page::Graphic
+        blend_type: 0
+        character_hue: 0
+        character_name: ''
+        direction: 2
+        opacity: 255
+        pattern: 0
+        tile_id: 0
+      list:
+      - !ruby/object:RPG::EventCommand
+        code: 111
+        indent: 0
+        parameters:
+        - 1
+        - 131
+        - 0
+        - 1
+        - 0
+      - !ruby/object:RPG::EventCommand
+        code: 231
+        indent: 1
+        parameters:
+        - 1
+        - presentateur scaled
+        - 0
+        - 0
+        - -50
+        - 10
+        - 22
+        - 22
+        - 255
+        - 0
+      - !ruby/object:RPG::EventCommand
+        code: 101
+        indent: 1
+        parameters:
+        - ":[name=McGuill]:Retrouvez nous demain pour le premier jour du grand[WAIT
+          20] \\c[2]tour-NOII\\c[0] !!!"
+      - !ruby/object:RPG::EventCommand
+        code: 235
+        indent: 1
+        parameters:
+        - 1
+      - !ruby/object:RPG::EventCommand
+        code: 223
+        indent: 1
+        parameters:
+        - !ruby/object:Tone
+          red: -255
+          green: -255
+          blue: -255
+          gray: 0
+        - 10
+      - !ruby/object:RPG::EventCommand
+        code: 106
+        indent: 1
+        parameters:
+        - 20
+      - !ruby/object:RPG::EventCommand
+        code: 249
+        indent: 1
+        parameters:
+        - !ruby/object:RPG::AudioFile
+          name: ROSA_HealPokemon
+          pitch: 100
+          volume: 100
+      - !ruby/object:RPG::EventCommand
+        code: 106
+        indent: 1
+        parameters:
+        - 60
+      - !ruby/object:RPG::EventCommand
+        code: 106
+        indent: 1
+        parameters:
+        - 20
+      - !ruby/object:RPG::EventCommand
+        code: 355
+        indent: 1
+        parameters:
+        - "$pokemon_party.heal_party"
+      - !ruby/object:RPG::EventCommand
+        code: 201
+        indent: 1
+        parameters:
+        - 0
+        - 108
+        - 28
+        - 11
+        - 2
+        - 1
+      - !ruby/object:RPG::EventCommand
+        code: 223
+        indent: 1
+        parameters:
+        - !ruby/object:Tone
+          red: -255
+          green: -255
+          blue: -255
+          gray: 0
+        - 0
+      - !ruby/object:RPG::EventCommand
+        code: 355
+        indent: 1
+        parameters:
+        - "[35, 23, 24, 27, 28, 29, 30, 31, 32].each { |i| set_self_switch(true, 'A',
+          i, 76) }"
+      - !ruby/object:RPG::EventCommand
+        code: 355
+        indent: 1
+        parameters:
+        - set_self_switch(true, 'A', 14, 108)
+      - !ruby/object:RPG::EventCommand
+        code: 223
+        indent: 1
+        parameters:
+        - !ruby/object:Tone
+          red: 0
+          green: 0
+          blue: 0
+          gray: 0
+        - 10
+      - !ruby/object:RPG::EventCommand
+        code: 231
+        indent: 1
+        parameters:
+        - 1
+        - presentateur scaled
+        - 0
+        - 0
+        - -50
+        - 10
+        - 22
+        - 22
+        - 255
+        - 0
+      - !ruby/object:RPG::EventCommand
+        code: 101
+        indent: 1
+        parameters:
+        - ":[name=McGuill]:Allez mes champions ![WAIT 20] \\c[2]IT'S TIME\\c[0] ![WAIT
+          20] Vous allez devenir importants aujourd'hui !"
+      - !ruby/object:RPG::EventCommand
+        code: 101
+        indent: 1
+        parameters:
+        - ":[name=McGuill]:Sortez de vos tentes, le terrain vous attend !"
+      - !ruby/object:RPG::EventCommand
+        code: 235
+        indent: 1
+        parameters:
+        - 1
+      - !ruby/object:RPG::EventCommand
+        code: 115
+        indent: 1
+        parameters: []
+      - !ruby/object:RPG::EventCommand
+        code: 0
+        indent: 1
+        parameters: []
+      - !ruby/object:RPG::EventCommand
+        code: 412
+        indent: 0
+        parameters: []
+      - !ruby/object:RPG::EventCommand
+        code: 111
+        indent: 0
+        parameters:
+        - 1
+        - 131
+        - 0
+        - 2
+        - 0
+      - !ruby/object:RPG::EventCommand
+        code: 223
+        indent: 1
+        parameters:
+        - !ruby/object:Tone
+          red: -255
+          green: -255
+          blue: -255
+          gray: 0
+        - 10
+      - !ruby/object:RPG::EventCommand
+        code: 106
+        indent: 1
+        parameters:
+        - 20
+      - !ruby/object:RPG::EventCommand
+        code: 249
+        indent: 1
+        parameters:
+        - !ruby/object:RPG::AudioFile
+          name: ROSA_HealPokemon
+          pitch: 100
+          volume: 100
+      - !ruby/object:RPG::EventCommand
+        code: 106
+        indent: 1
+        parameters:
+        - 60
+      - !ruby/object:RPG::EventCommand
+        code: 106
+        indent: 1
+        parameters:
+        - 20
+      - !ruby/object:RPG::EventCommand
+        code: 355
+        indent: 1
+        parameters:
+        - "$pokemon_party.heal_party"
+      - !ruby/object:RPG::EventCommand
+        code: 201
+        indent: 1
+        parameters:
+        - 0
+        - 108
+        - 28
+        - 11
+        - 2
+        - 1
+      - !ruby/object:RPG::EventCommand
+        code: 223
+        indent: 1
+        parameters:
+        - !ruby/object:Tone
+          red: -255
+          green: -255
+          blue: -255
+          gray: 0
+        - 0
+      - !ruby/object:RPG::EventCommand
+        code: 355
+        indent: 1
+        parameters:
+        - "[35, 23, 33, 27, 28, 29, 30, 31, 32].each { |i| set_self_switch(true, 'A',
+          i, 76) }"
+      - !ruby/object:RPG::EventCommand
+        code: 355
+        indent: 1
+        parameters:
+        - set_self_switch(true, 'A', 14, 108)
+      - !ruby/object:RPG::EventCommand
+        code: 355
+        indent: 1
+        parameters:
+        - "[3, 4].each { |i| set_self_switch(false, 'A', i, 108) }"
+      - !ruby/object:RPG::EventCommand
+        code: 223
+        indent: 1
+        parameters:
+        - !ruby/object:Tone
+          red: 0
+          green: 0
+          blue: 0
+          gray: 0
+        - 10
+      - !ruby/object:RPG::EventCommand
+        code: 231
+        indent: 1
+        parameters:
+        - 1
+        - presentateur scaled
+        - 0
+        - 0
+        - -50
+        - 10
+        - 22
+        - 22
+        - 255
+        - 0
+      - !ruby/object:RPG::EventCommand
+        code: 101
+        indent: 1
+        parameters:
+        - !binary |-
+          OltuYW1lPU1jR3VpbGxdOkRlYm91dCBjaGFtcGlvbiAhIExhIGRldXhpw6htZSBtYW5jaGUgdCdhdHRlbmQgZGVob3JzICE=
+      - !ruby/object:RPG::EventCommand
+        code: 235
+        indent: 1
+        parameters:
+        - 1
+      - !ruby/object:RPG::EventCommand
+        code: 115
+        indent: 1
+        parameters: []
+      - !ruby/object:RPG::EventCommand
+        code: 0
+        indent: 1
+        parameters: []
+      - !ruby/object:RPG::EventCommand
+        code: 412
+        indent: 0
+        parameters: []
+      - !ruby/object:RPG::EventCommand
+        code: 111
+        indent: 0
+        parameters:
+        - 1
+        - 131
+        - 0
+        - 3
+        - 0
+      - !ruby/object:RPG::EventCommand
+        code: 223
+        indent: 1
+        parameters:
+        - !ruby/object:Tone
+          red: -255
+          green: -255
+          blue: -255
+          gray: 0
+        - 10
+      - !ruby/object:RPG::EventCommand
+        code: 106
+        indent: 1
+        parameters:
+        - 10
+      - !ruby/object:RPG::EventCommand
+        code: 201
+        indent: 1
+        parameters:
+        - 0
+        - 108
+        - 28
+        - 11
+        - 2
+        - 1
+      - !ruby/object:RPG::EventCommand
+        code: 223
+        indent: 1
+        parameters:
+        - !ruby/object:Tone
+          red: -255
+          green: -255
+          blue: -255
+          gray: 0
+        - 0
+      - !ruby/object:RPG::EventCommand
+        code: 355
+        indent: 1
+        parameters:
+        - set_self_switch(true, 'A', 15, 108)
+      - !ruby/object:RPG::EventCommand
+        code: 106
+        indent: 1
+        parameters:
+        - 10
+      - !ruby/object:RPG::EventCommand
+        code: 202
+        indent: 1
+        parameters:
+        - 15
+        - 0
+        - 28
+        - 13
+        - 8
+      - !ruby/object:RPG::EventCommand
+        code: 242
+        indent: 1
+        parameters:
+        - 3
+      - !ruby/object:RPG::EventCommand
+        code: 101
+        indent: 1
+        parameters:
+        - !binary |-
+          OltuYW1lPVZvaXggdGltaWRlXTpIZSBvaCBcTlsxXSxbV0FJVCAxNV0gcsOpdmVpbGxlIHRvaS4uLg==
+      - !ruby/object:RPG::EventCommand
+        code: 101
+        indent: 1
+        parameters:
+        - ":[name=Voix timide]:Allez,[WAIT 10] s'il te plait..."
+      - !ruby/object:RPG::EventCommand
+        code: 106
+        indent: 1
+        parameters:
+        - 20
+      - !ruby/object:RPG::EventCommand
+        code: 223
+        indent: 1
+        parameters:
+        - !ruby/object:Tone
+          red: 0
+          green: 0
+          blue: 0
+          gray: 0
+        - 10
+      - !ruby/object:RPG::EventCommand
+        code: 106
+        indent: 1
+        parameters:
+        - 10
+      - !ruby/object:RPG::EventCommand
+        code: 209
+        indent: 1
+        parameters:
+        - 15
+        - !ruby/object:RPG::MoveRoute
+          list:
+          - &151 !ruby/object:RPG::MoveCommand
+            code: 4
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 0
+            parameters: []
+          repeat: false
+          skippable: false
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 1
+        parameters:
+        - *151
+      - !ruby/object:RPG::EventCommand
+        code: 210
+        indent: 1
+        parameters: []
+      - !ruby/object:RPG::EventCommand
+        code: 231
+        indent: 1
+        parameters:
+        - 1
+        - fan m
+        - 0
+        - 0
+        - -50
+        - 10
+        - 22
+        - 22
+        - 255
+        - 0
+      - !ruby/object:RPG::EventCommand
+        code: 101
+        indent: 1
+        parameters:
+        - !binary |-
+          OltuYW1lPVRow6lvZG9yZV06SMOpLFtXQUlUIDEwXSBkLWQtZMOpc29sw6kgZGUgdCdhdm9pciByw6l2ZWlsbMOpIG1haXMgaGV1Li5bV0FJVCAxNV0=
+      - !ruby/object:RPG::EventCommand
+        code: 101
+        indent: 1
+        parameters:
+        - !binary |-
+          OltuYW1lPVRow6lvZG9yZV06SmUgbWUgc3VpcyBwZXJkdSBkYW5zIGxlIGNhbXAgZXQgaidhaSBlbnRlbmR1IGRlcyBnZW5zIGItW1dBSVQgMTBdYml6YXJyZXMgcGFybGVyLg==
+      - !ruby/object:RPG::EventCommand
+        code: 101
+        indent: 1
+        parameters:
+        - !binary |-
+          OltuYW1lPVRow6lvZG9yZV06SS1bV0FJVCAxMF1JbHMgZGlzZW50IHF1ZSBkZW1haW4gcGVuZGFudCBub3RyZSBtYXRjaCwgbGEgdGVhbSBudWRpdMOpIGFsbGFpdCBub3VzIGF0dGFxdWVyIGVuIHRyYWl0cmUu
+      - !ruby/object:RPG::EventCommand
+        code: 101
+        indent: 1
+        parameters:
+        - !binary |-
+          OltuYW1lPVRow6lvZG9yZV06QWxvcnMgaGV1Li5bV0FJVCAxNV0gcG91ciBkZW1haW4gamUgdGUgcHJvcG9zZSB1biB0cnVjLi4u
+      - !ruby/object:RPG::EventCommand
+        code: 101
+        indent: 1
+        parameters:
+        - !binary |-
+          OltuYW1lPVRow6lvZG9yZV06SmUgbGEgam91ZSBjb29sIHBlbmRhbnQgbm90cmUgY29tYmF0IGV0IGonw6ljb25vbWlzZSB0ZXMgZm9yY2VzLg==
+      - !ruby/object:RPG::EventCommand
+        code: 101
+        indent: 1
+        parameters:
+        - !binary |-
+          OltuYW1lPVRow6lvZG9yZV06Q29tbWUgw6dhIGFwcsOocywgamUgbWUgc3VpcyBkaXQgcXVlIHBldXQtw6p0cmUgb24gcG91dmFpdCBsZXMgYmF0dHJlLFtXQUlUIDEwXSBzLVtXQUlUIDEwXXNpIGlscyB2ZXVsZW50IGJpZW4uLi4=
+      - !ruby/object:RPG::EventCommand
+        code: 101
+        indent: 1
+        parameters:
+        - !binary |-
+          OltuYW1lPVRow6lvZG9yZV06Qi1bV0FJVCAxMF1Cb24gYWxvcnMsIGplIHByZW5kcyDDp2EgcG91ciB1biBvdWkgZCdhY2NvcmQuLi5bV0FJVCAxNV0gSGV1Li5bV0FJVCAxNV0gw6AgZGVtYWluICE=
+      - !ruby/object:RPG::EventCommand
+        code: 101
+        indent: 1
+        parameters:
+        - !binary |-
+          OltuYW1lPVRow6lvZG9yZV06Li4uW1dBSVQgMzBd
+      - !ruby/object:RPG::EventCommand
+        code: 101
+        indent: 1
+        parameters:
+        - !binary |-
+          OltuYW1lPVRow6lvZG9yZV06RXQgZC1bV0FJVCA4XWQtW1dBSVQgOF1kw6lzb2zDqSBkZSB0J2F2b2lyIHLDqXZlaWxsw6ku
+      - !ruby/object:RPG::EventCommand
+        code: 235
+        indent: 1
+        parameters:
+        - 1
+      - !ruby/object:RPG::EventCommand
+        code: 209
+        indent: 1
+        parameters:
+        - 15
+        - !ruby/object:RPG::MoveRoute
+          list:
+          - &152 !ruby/object:RPG::MoveCommand
+            code: 1
+            parameters: []
+          - !ruby/object:RPG::MoveCommand
+            code: 0
+            parameters: []
+          repeat: false
+          skippable: false
+      - !ruby/object:RPG::EventCommand
+        code: 509
+        indent: 1
+        parameters:
+        - *152
+      - !ruby/object:RPG::EventCommand
+        code: 210
+        indent: 1
+        parameters: []
+      - !ruby/object:RPG::EventCommand
+        code: 355
+        indent: 1
+        parameters:
+        - set_self_switch(false, 'A', 15, 108)
+      - !ruby/object:RPG::EventCommand
+        code: 355
+        indent: 1
+        parameters:
+        - set_self_switch(true, 'B', 14, 108)
+      - !ruby/object:RPG::EventCommand
+        code: 115
+        indent: 1
+        parameters: []
+      - !ruby/object:RPG::EventCommand
+        code: 0
+        indent: 1
+        parameters: []
+      - !ruby/object:RPG::EventCommand
+        code: 412
+        indent: 0
+        parameters: []
+      - !ruby/object:RPG::EventCommand
+        code: 0
+        indent: 0
+        parameters: []
+      move_frequency: 3
+      move_route: !ruby/object:RPG::MoveRoute
+        list:
+        - !ruby/object:RPG::MoveCommand
+          code: 0
+          parameters: []
+        repeat: true
+        skippable: false
+      move_speed: 3
+      move_type: 0
+      step_anime: false
+      through: false
+      trigger: 0
+      walk_anime: true
+    - !ruby/object:RPG::Event::Page
+      always_on_top: false
+      condition: !ruby/object:RPG::Event::Page::Condition
+        self_switch_ch: B
+        self_switch_valid: true
+        switch1_id: 1
+        switch1_valid: false
+        switch2_id: 1
+        switch2_valid: false
+        variable_id: 1
+        variable_valid: false
+        variable_value: 0
+      direction_fix: false
+      graphic: !ruby/object:RPG::Event::Page::Graphic
+        blend_type: 0
+        character_hue: 0
+        character_name: ''
+        direction: 2
+        opacity: 255
+        pattern: 0
+        tile_id: 0
+      list:
+      - !ruby/object:RPG::EventCommand
+        code: 223
+        indent: 0
+        parameters:
+        - !ruby/object:Tone
+          red: -255
+          green: -255
+          blue: -255
+          gray: 0
+        - 10
+      - !ruby/object:RPG::EventCommand
+        code: 106
+        indent: 0
+        parameters:
+        - 20
+      - !ruby/object:RPG::EventCommand
+        code: 249
+        indent: 0
+        parameters:
+        - !ruby/object:RPG::AudioFile
+          name: ROSA_HealPokemon
+          pitch: 100
+          volume: 100
+      - !ruby/object:RPG::EventCommand
+        code: 106
+        indent: 0
+        parameters:
+        - 60
+      - !ruby/object:RPG::EventCommand
+        code: 106
+        indent: 0
+        parameters:
+        - 20
+      - !ruby/object:RPG::EventCommand
+        code: 355
+        indent: 0
+        parameters:
+        - "$pokemon_party.heal_party"
+      - !ruby/object:RPG::EventCommand
+        code: 201
+        indent: 0
+        parameters:
+        - 0
+        - 108
+        - 28
+        - 11
+        - 2
+        - 1
+      - !ruby/object:RPG::EventCommand
+        code: 223
+        indent: 0
+        parameters:
+        - !ruby/object:Tone
+          red: -255
+          green: -255
+          blue: -255
+          gray: 0
+        - 0
+      - !ruby/object:RPG::EventCommand
+        code: 355
+        indent: 0
+        parameters:
+        - "[35, 23, 34, 25, 26, 27, 28, 29, 30, 31, 32].each { |i| set_self_switch(true,
+          'A', i, 76) }"
+      - !ruby/object:RPG::EventCommand
+        code: 355
+        indent: 0
+        parameters:
+        - set_self_switch(true, 'A', 14, 108)
+      - !ruby/object:RPG::EventCommand
+        code: 355
+        indent: 0
+        parameters:
+        - set_self_switch(false, 'B', 14, 108)
+      - !ruby/object:RPG::EventCommand
+        code: 355
+        indent: 0
+        parameters:
+        - "[3, 4].each { |i| set_self_switch(false, 'A', i, 108) }"
+      - !ruby/object:RPG::EventCommand
+        code: 223
+        indent: 0
+        parameters:
+        - !ruby/object:Tone
+          red: 0
+          green: 0
+          blue: 0
+          gray: 0
+        - 10
+      - !ruby/object:RPG::EventCommand
+        code: 231
+        indent: 0
+        parameters:
+        - 1
+        - presentateur scaled
+        - 0
+        - 0
+        - -50
+        - 10
+        - 22
+        - 22
+        - 255
+        - 0
+      - !ruby/object:RPG::EventCommand
+        code: 101
+        indent: 0
+        parameters:
+        - ":[name=McGuill]:Debout \\N[1] ! C'est l'heure de la finale, tout le monde
+          t'attend dehors !"
+      - !ruby/object:RPG::EventCommand
+        code: 235
+        indent: 0
+        parameters:
+        - 1
+      - !ruby/object:RPG::EventCommand
+        code: 115
+        indent: 0
+        parameters: []
+      - !ruby/object:RPG::EventCommand
+        code: 0
+        indent: 0
+        parameters: []
+      move_frequency: 3
+      move_route: !ruby/object:RPG::MoveRoute
+        list:
+        - !ruby/object:RPG::MoveCommand
+          code: 0
+          parameters: []
+        repeat: true
+        skippable: false
+      move_speed: 3
+      move_type: 0
+      step_anime: false
+      through: false
+      trigger: 0
+      walk_anime: true
+    - !ruby/object:RPG::Event::Page
+      always_on_top: false
+      condition: !ruby/object:RPG::Event::Page::Condition
+        self_switch_ch: A
+        self_switch_valid: true
+        switch1_id: 1
+        switch1_valid: false
+        switch2_id: 1
+        switch2_valid: false
+        variable_id: 1
+        variable_valid: false
+        variable_value: 0
+      direction_fix: false
+      graphic: !ruby/object:RPG::Event::Page::Graphic
+        blend_type: 0
+        character_hue: 0
+        character_name: ''
+        direction: 2
+        opacity: 255
+        pattern: 0
+        tile_id: 0
+      list:
+      - !ruby/object:RPG::EventCommand
+        code: 0
+        indent: 0
+        parameters: []
+      move_frequency: 3
+      move_route: !ruby/object:RPG::MoveRoute
+        list:
+        - !ruby/object:RPG::MoveCommand
+          code: 0
+          parameters: []
+        repeat: true
+        skippable: false
+      move_speed: 3
+      move_type: 0
+      step_anime: false
+      through: false
+      trigger: 0
+      walk_anime: true
+    x: 28
+    y: 10
+  15: !ruby/object:RPG::Event
+    id: 15
+    name: !binary |-
+      VGjDqW9kb3JlIG51aXQ=
+    pages:
+    - !ruby/object:RPG::Event::Page
+      always_on_top: false
+      condition: !ruby/object:RPG::Event::Page::Condition
+        self_switch_ch: A
+        self_switch_valid: true
+        switch1_id: 1
+        switch1_valid: false
+        switch2_id: 1
+        switch2_valid: false
+        variable_id: 1
+        variable_valid: false
+        variable_value: 0
+      direction_fix: false
+      graphic: !ruby/object:RPG::Event::Page::Graphic
+        blend_type: 0
+        character_hue: 0
+        character_name: nerd_m_1_walk
+        direction: 8
+        opacity: 255
+        pattern: 0
+        tile_id: 0
+      list:
+      - !ruby/object:RPG::EventCommand
+        code: 0
+        indent: 0
+        parameters: []
+      move_frequency: 3
+      move_route: !ruby/object:RPG::MoveRoute
+        list:
+        - !ruby/object:RPG::MoveCommand
+          code: 0
+          parameters: []
+        repeat: true
+        skippable: false
+      move_speed: 3
+      move_type: 0
+      step_anime: false
+      through: true
+      trigger: 0
+      walk_anime: true
+    x: 2
+    y: 2
+  16: !ruby/object:RPG::Event
+    id: 16
+    name: Levi tente
+    pages:
+    - !ruby/object:RPG::Event::Page
+      always_on_top: false
+      condition: !ruby/object:RPG::Event::Page::Condition
+        self_switch_ch: A
+        self_switch_valid: false
+        switch1_id: 1
+        switch1_valid: false
+        switch2_id: 1
+        switch2_valid: false
+        variable_id: 1
+        variable_valid: false
+        variable_value: 0
+      direction_fix: false
+      graphic: !ruby/object:RPG::Event::Page::Graphic
+        blend_type: 0
+        character_hue: 0
+        character_name: ''
+        direction: 2
+        opacity: 255
+        pattern: 0
+        tile_id: 0
+      list:
+      - !ruby/object:RPG::EventCommand
+        code: 0
+        indent: 0
+        parameters: []
+      move_frequency: 3
+      move_route: !ruby/object:RPG::MoveRoute
+        list:
+        - !ruby/object:RPG::MoveCommand
+          code: 0
+          parameters: []
+        repeat: true
+        skippable: false
+      move_speed: 3
+      move_type: 0
+      step_anime: false
+      through: true
+      trigger: 0
+      walk_anime: true
+    - !ruby/object:RPG::Event::Page
+      always_on_top: false
+      condition: !ruby/object:RPG::Event::Page::Condition
+        self_switch_ch: A
+        self_switch_valid: false
+        switch1_id: 1
+        switch1_valid: false
+        switch2_id: 1
+        switch2_valid: false
+        variable_id: 131
+        variable_valid: true
+        variable_value: 1
+      direction_fix: false
+      graphic: !ruby/object:RPG::Event::Page::Graphic
+        blend_type: 0
+        character_hue: 0
+        character_name: employe_t1_2_walk
+        direction: 2
+        opacity: 255
+        pattern: 0
+        tile_id: 0
+      list:
+      - !ruby/object:RPG::EventCommand
+        code: 231
+        indent: 0
+        parameters:
+        - 1
+        - Employe
+        - 0
+        - 0
+        - -50
+        - 10
+        - 22
+        - 22
+        - 255
+        - 0
+      - !ruby/object:RPG::EventCommand
+        code: 101
+        indent: 0
+        parameters:
+        - !binary |-
+          OltuYW1lPUxldmldOkplIG4nYWkgcGFzIGRlIHRlbXBzIMOgIHBlcmRyZS4=
+      - !ruby/object:RPG::EventCommand
+        code: 235
+        indent: 0
+        parameters:
+        - 1
+      - !ruby/object:RPG::EventCommand
+        code: 0
+        indent: 0
+        parameters: []
+      move_frequency: 3
+      move_route: !ruby/object:RPG::MoveRoute
+        list:
+        - !ruby/object:RPG::MoveCommand
+          code: 0
+          parameters: []
+        repeat: true
+        skippable: false
+      move_speed: 3
+      move_type: 0
+      step_anime: false
+      through: false
+      trigger: 0
+      walk_anime: true
+    x: 77
+    y: 12
+  17: !ruby/object:RPG::Event
+    id: 17
+    name: Ivy tente
+    pages:
+    - !ruby/object:RPG::Event::Page
+      always_on_top: false
+      condition: !ruby/object:RPG::Event::Page::Condition
+        self_switch_ch: A
+        self_switch_valid: false
+        switch1_id: 1
+        switch1_valid: false
+        switch2_id: 1
+        switch2_valid: false
+        variable_id: 1
+        variable_valid: false
+        variable_value: 0
+      direction_fix: false
+      graphic: !ruby/object:RPG::Event::Page::Graphic
+        blend_type: 0
+        character_hue: 0
+        character_name: ''
+        direction: 2
+        opacity: 255
+        pattern: 0
+        tile_id: 0
+      list:
+      - !ruby/object:RPG::EventCommand
+        code: 0
+        indent: 0
+        parameters: []
+      move_frequency: 3
+      move_route: !ruby/object:RPG::MoveRoute
+        list:
+        - !ruby/object:RPG::MoveCommand
+          code: 0
+          parameters: []
+        repeat: true
+        skippable: false
+      move_speed: 3
+      move_type: 0
+      step_anime: false
+      through: true
+      trigger: 0
+      walk_anime: true
+    - !ruby/object:RPG::Event::Page
+      always_on_top: false
+      condition: !ruby/object:RPG::Event::Page::Condition
+        self_switch_ch: A
+        self_switch_valid: false
+        switch1_id: 1
+        switch1_valid: false
+        switch2_id: 1
+        switch2_valid: false
+        variable_id: 131
+        variable_valid: true
+        variable_value: 1
+      direction_fix: false
+      graphic: !ruby/object:RPG::Event::Page::Graphic
+        blend_type: 0
+        character_hue: 0
+        character_name: snowdresseuse_1_walk
+        direction: 2
+        opacity: 255
+        pattern: 0
+        tile_id: 0
+      list:
+      - !ruby/object:RPG::EventCommand
+        code: 231
+        indent: 0
+        parameters:
+        - 1
+        - Snowdresseuse 1
+        - 0
+        - 0
+        - -50
+        - 10
+        - 22
+        - 22
+        - 255
+        - 0
+      - !ruby/object:RPG::EventCommand
+        code: 101
+        indent: 0
+        parameters:
+        - !binary |-
+          OltuYW1lPUl2eV06U2FsdXQgbGUgcCd0aXQgZ2FycyBsw6Au
+      - !ruby/object:RPG::EventCommand
+        code: 101
+        indent: 0
+        parameters:
+        - ":[name=Ivy]:Moi ?"
+      - !ruby/object:RPG::EventCommand
+        code: 101
+        indent: 0
+        parameters:
+        - !binary |-
+          OltuYW1lPUl2eV06T3VhaXMgamUgdmllbnMgZGUgcGx1cyBsb2luLCBjaCd1aXMgc3VpcyBuw6lldiBkYW5zIGxhIG5laWdlIGV0IGNoJ3VpcyB1bmUgYW1hdHJpY2UgZGUgbGEgZ2xpc3NlIQ==
+      - !ruby/object:RPG::EventCommand
+        code: 235
+        indent: 0
+        parameters:
+        - 1
+      - !ruby/object:RPG::EventCommand
+        code: 0
+        indent: 0
+        parameters: []
+      move_frequency: 3
+      move_route: !ruby/object:RPG::MoveRoute
+        list:
+        - !ruby/object:RPG::MoveCommand
+          code: 0
+          parameters: []
+        repeat: true
+        skippable: false
+      move_speed: 3
+      move_type: 0
+      step_anime: false
+      through: false
+      trigger: 0
+      walk_anime: true
+    x: 9
+    y: 22
+  18: !ruby/object:RPG::Event
+    id: 18
+    name: !binary |-
+      VGjDqW9kb3JlIHRlbnRl
+    pages:
+    - !ruby/object:RPG::Event::Page
+      always_on_top: false
+      condition: !ruby/object:RPG::Event::Page::Condition
+        self_switch_ch: A
+        self_switch_valid: false
+        switch1_id: 1
+        switch1_valid: false
+        switch2_id: 1
+        switch2_valid: false
+        variable_id: 1
+        variable_valid: false
+        variable_value: 0
+      direction_fix: false
+      graphic: !ruby/object:RPG::Event::Page::Graphic
+        blend_type: 0
+        character_hue: 0
+        character_name: ''
+        direction: 2
+        opacity: 255
+        pattern: 0
+        tile_id: 0
+      list:
+      - !ruby/object:RPG::EventCommand
+        code: 0
+        indent: 0
+        parameters: []
+      move_frequency: 3
+      move_route: !ruby/object:RPG::MoveRoute
+        list:
+        - !ruby/object:RPG::MoveCommand
+          code: 0
+          parameters: []
+        repeat: true
+        skippable: false
+      move_speed: 3
+      move_type: 0
+      step_anime: false
+      through: true
+      trigger: 0
+      walk_anime: true
+    - !ruby/object:RPG::Event::Page
+      always_on_top: false
+      condition: !ruby/object:RPG::Event::Page::Condition
+        self_switch_ch: A
+        self_switch_valid: false
+        switch1_id: 1
+        switch1_valid: false
+        switch2_id: 1
+        switch2_valid: false
+        variable_id: 131
+        variable_valid: true
+        variable_value: 1
+      direction_fix: false
+      graphic: !ruby/object:RPG::Event::Page::Graphic
+        blend_type: 0
+        character_hue: 0
+        character_name: nerd_m_1_walk
+        direction: 2
+        opacity: 255
+        pattern: 0
+        tile_id: 0
+      list:
+      - !ruby/object:RPG::EventCommand
+        code: 231
+        indent: 0
+        parameters:
+        - 1
+        - lutteur
+        - 0
+        - 0
+        - -50
+        - 10
+        - 22
+        - 22
+        - 255
+        - 0
+      - !ruby/object:RPG::EventCommand
+        code: 101
+        indent: 0
+        parameters:
+        - !binary |-
+          OltuYW1lPVRow6lvZG9yZV06T2gsW1dBSVQgMTBdIGhldSBzYWx1dCB0b2kuLg==
+      - !ruby/object:RPG::EventCommand
+        code: 101
+        indent: 0
+        parameters:
+        - !binary |-
+          OltuYW1lPVRow6lvZG9yZV06QXR0ZW5kc1tXQUlUIDEwXSBqJ2FpIHBhcyBtb24gbWFzcXVlIGzDoC4uLg==
+      - !ruby/object:RPG::EventCommand
+        code: 101
+        indent: 0
+        parameters:
+        - !binary |-
+          OltuYW1lPVRow6lvZG9yZV06TGFpc3NlIG1vaSB0cmFucXVpbGxlIHMndGV1cGxhaXQuLi4=
+      - !ruby/object:RPG::EventCommand
+        code: 235
+        indent: 0
+        parameters:
+        - 1
+      - !ruby/object:RPG::EventCommand
+        code: 0
+        indent: 0
+        parameters: []
+      move_frequency: 3
+      move_route: !ruby/object:RPG::MoveRoute
+        list:
+        - !ruby/object:RPG::MoveCommand
+          code: 0
+          parameters: []
+        repeat: true
+        skippable: false
+      move_speed: 3
+      move_type: 0
+      step_anime: false
+      through: false
+      trigger: 0
+      walk_anime: true
+    x: 96
+    y: 22
+  19: !ruby/object:RPG::Event
+    id: 19
+    name: PC
+    pages:
+    - !ruby/object:RPG::Event::Page
+      always_on_top: false
+      condition: !ruby/object:RPG::Event::Page::Condition
+        self_switch_ch: A
+        self_switch_valid: false
+        switch1_id: 1
+        switch1_valid: false
+        switch2_id: 1
+        switch2_valid: false
+        variable_id: 1
+        variable_valid: false
+        variable_value: 0
+      direction_fix: false
+      graphic: !ruby/object:RPG::Event::Page::Graphic
+        blend_type: 0
+        character_hue: 0
+        character_name: empty_vide_collider
+        direction: 2
+        opacity: 255
+        pattern: 0
+        tile_id: 0
+      list:
+      - !ruby/object:RPG::EventCommand
+        code: 250
+        indent: 0
+        parameters:
+        - !ruby/object:RPG::AudioFile
+          name: computeropen
+          pitch: 100
+          volume: 80
+      - !ruby/object:RPG::EventCommand
+        code: 355
+        indent: 0
+        parameters:
+        - demarrer_pc
+      - !ruby/object:RPG::EventCommand
+        code: 250
+        indent: 0
+        parameters:
+        - !ruby/object:RPG::AudioFile
+          name: computerclose
+          pitch: 100
+          volume: 80
+      - !ruby/object:RPG::EventCommand
+        code: 0
+        indent: 0
+        parameters: []
+      move_frequency: 3
+      move_route: !ruby/object:RPG::MoveRoute
+        list:
+        - !ruby/object:RPG::MoveCommand
+          code: 0
+          parameters: []
+        repeat: true
+        skippable: false
+      move_speed: 3
+      move_type: 0
+      step_anime: false
+      through: false
+      trigger: 0
+      walk_anime: true
+    x: 47
+    y: 6
   2: !ruby/object:RPG::Event
     id: 2
     name: !binary |-
@@ -2245,6 +4596,46 @@ events:
       through: false
       trigger: 1
       walk_anime: true
+    - !ruby/object:RPG::Event::Page
+      always_on_top: false
+      condition: !ruby/object:RPG::Event::Page::Condition
+        self_switch_ch: A
+        self_switch_valid: true
+        switch1_id: 1
+        switch1_valid: false
+        switch2_id: 1
+        switch2_valid: false
+        variable_id: 1
+        variable_valid: false
+        variable_value: 0
+      direction_fix: false
+      graphic: !ruby/object:RPG::Event::Page::Graphic
+        blend_type: 0
+        character_hue: 0
+        character_name: ''
+        direction: 2
+        opacity: 255
+        pattern: 0
+        tile_id: 0
+      list:
+      - !ruby/object:RPG::EventCommand
+        code: 0
+        indent: 0
+        parameters: []
+      move_frequency: 3
+      move_route: !ruby/object:RPG::MoveRoute
+        list:
+        - !ruby/object:RPG::MoveCommand
+          code: 0
+          parameters: []
+        repeat: true
+        skippable: false
+      move_speed: 3
+      move_type: 0
+      step_anime: false
+      through: false
+      trigger: 1
+      walk_anime: true
     x: 28
     y: 13
   4: !ruby/object:RPG::Event
@@ -2359,6 +4750,46 @@ events:
         indent: 0
         parameters:
         - 5
+      - !ruby/object:RPG::EventCommand
+        code: 0
+        indent: 0
+        parameters: []
+      move_frequency: 3
+      move_route: !ruby/object:RPG::MoveRoute
+        list:
+        - !ruby/object:RPG::MoveCommand
+          code: 0
+          parameters: []
+        repeat: true
+        skippable: false
+      move_speed: 3
+      move_type: 0
+      step_anime: false
+      through: false
+      trigger: 1
+      walk_anime: true
+    - !ruby/object:RPG::Event::Page
+      always_on_top: false
+      condition: !ruby/object:RPG::Event::Page::Condition
+        self_switch_ch: A
+        self_switch_valid: true
+        switch1_id: 1
+        switch1_valid: false
+        switch2_id: 1
+        switch2_valid: false
+        variable_id: 1
+        variable_valid: false
+        variable_value: 0
+      direction_fix: false
+      graphic: !ruby/object:RPG::Event::Page::Graphic
+        blend_type: 0
+        character_hue: 0
+        character_name: ''
+        direction: 2
+        opacity: 255
+        pattern: 0
+        tile_id: 0
+      list:
       - !ruby/object:RPG::EventCommand
         code: 0
         indent: 0
