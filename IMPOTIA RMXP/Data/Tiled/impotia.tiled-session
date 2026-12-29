@@ -3,12 +3,12 @@
         "height": 4300,
         "width": 2
     },
-    "activeFile": "",
+    "activeFile": "Maps/arene zephyrion.tmx",
     "automapping.whileDrawing": true,
     "expandedProjectPaths": [
+        ".",
         "Tilesets",
         "Maps",
-        ".",
         "PNG to tmx"
     ],
     "file.lastUsedOpenFilter": "All Files (*)",
@@ -811,7 +811,7 @@
             "scale": 0.75,
             "selectedLayer": 29,
             "viewCenter": {
-                "x": 886,
+                "x": 782,
                 "y": 512
             }
         },
@@ -819,8 +819,8 @@
             "scale": 1.5,
             "selectedLayer": 28,
             "viewCenter": {
-                "x": 309,
-                "y": 444
+                "x": 308.33333333333326,
+                "y": 442.66666666666663
             }
         },
         "Maps/arene de laboursol.tmx": {
@@ -829,6 +829,14 @@
             "viewCenter": {
                 "x": 857,
                 "y": 780
+            }
+        },
+        "Maps/arene zephyrion.tmx": {
+            "scale": 1.5,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 531.6666666666666,
+                "y": 399.33333333333326
             }
         },
         "Maps/bike_shop_lumi.tmx": {
@@ -971,8 +979,8 @@
             "scale": 3,
             "selectedLayer": 4,
             "viewCenter": {
-                "x": 352.16666666666663,
-                "y": 219.33333333333331
+                "x": 800,
+                "y": 799.8333333333333
             }
         },
         "Maps/mermesa_pokeshop.tmx": {
@@ -1482,8 +1490,8 @@
             "scale": 2,
             "selectedLayer": 28,
             "viewCenter": {
-                "x": 1694.25,
-                "y": 298
+                "x": 1592.5,
+                "y": 580.75
             }
         },
         "Maps/zenith_interiors.tmx": {
@@ -2056,21 +2064,24 @@
     "map.lastUsedFormat": "tmx",
     "map.width": 50,
     "openFiles": [
+        "Maps/zenith interiors.tmx",
+        "Maps/mermesa_pokecenter.tmx",
+        "Maps/arene zephyrion.tmx"
     ],
     "project": "impotia.tiled-project",
     "recentFiles": [
-        "Maps/Laboursol.tmx",
+        "Maps/zenith interiors.tmx",
+        "Maps/mermesa_pokecenter.tmx",
+        "Maps/arene zephyrion.tmx",
+        "Maps/arene de laboursol pt2.tmx",
         "Maps/arene de laboursol pt1.tmx",
+        "Maps/Laboursol.tmx",
         "Maps/rm_42_route_01.tmx",
         "Maps/Ombroises.tmx",
-        "Maps/arene de laboursol pt2.tmx",
         "Maps/arene de laboursol.tmx",
         "Maps/lumi_interior_offices.tmx",
         "Maps/whitesnakes_interiors_floor_0.tmx",
-        "Maps/verdentia_interiors.tmx",
-        "Maps/Labo abandonné.tmx",
-        "Maps/Somegon.tmx",
-        "Maps/Passage corouca.tmx"
+        "Maps/verdentia_interiors.tmx"
     ],
     "tileset.lastUsedFilter": "Tiled tileset files (*.tsx *.xml)",
     "tileset.lastUsedFormat": "tsx"
